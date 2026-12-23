@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "SonaMillor",
+  "short_name": "SonaMillor",
+  "lang": "ca-valencia",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#74D5FE",
+  "theme_color": "#74D5FE",
+  "icons": [
+    {"src":"./icones/sonamillor-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icones/sonamillor-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icones/sonamillor-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

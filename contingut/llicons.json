@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "gnv": {
+      "title": "Gramàtica normativa valenciana (AVL, 2006), cap. 1–3",
+      "url": "https://www.avl.gva.es/gnv/",
+      "use": "referència normativa; contingut de mostra pendent de revisió"
+    },
+    "dogv": {
+      "title": "Acord 34/2021, DOGV 9216",
+      "url": "https://dogv.gva.es/datos/2021/11/16/pdf/2021_11215.pdf"
+    },
+    "harmonia": {
+      "title": "IEC · Harmonies",
+      "url": "https://sf.iec.cat/apunts_llengua/harmonies/"
+    },
+    "oral": {
+      "title": "AVL · L’estàndard oral valencià",
+      "url": "https://petrer.es/wp-content/uploads/2019/05/Pronunciacin_estndar_es.pdf"
+    }
+  },
+  "lessons": [
+    {
+      "id": "vocals",
+      "title": {
+        "va": "Vocals obertes i tancades",
+        "es": "Vocales abiertas y cerradas",
+        "en": "Open and close vowels"
+      },
+      "objective": {
+        "va": "Compara l’obertura en la síl·laba tònica.",
+        "es": "Compara la abertura en la sílaba tónica.",
+        "en": "Compare vowel openness in the stressed syllable."
+      },
+      "hint": {
+        "va": "Obri un poc més la boca per a practicar la vocal oberta.",
+        "es": "Abre un poco más la boca para practicar la vocal abierta.",
+        "en": "Open your mouth a little wider to practise the open vowel."
+      },
+      "words": [
+        "mel",
+        "més",
+        "cor",
+        "dolç"
+      ],
+      "phrases": [
+        "Posa mel al pa.",
+        "En vols més?",
+        "Té bon cor.",
+        "El te és dolç."
+      ],
+      "focus": "[i e ɛ a ɔ o u] · [e]–[ɛ] · [o]–[ɔ]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {
+        "mel": "mel",
+        "més": "més",
+        "cor": "cor",
+        "dolç": "dolç"
+      },
+      "bank": [
+        {
+          "items": [
+            [
+              "mel",
+              "[ˈmɛl]",
+              "mel"
+            ],
+            [
+              "més",
+              "[ˈmes]",
+              "més"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina paraula té la e oberta?",
+            "es": "¿Qué palabra tiene la e abierta?",
+            "en": "Which word has an open e?"
+          },
+          "hint": {
+            "va": "La [e] de més és més tancada. La [ɛ] de mel és més oberta, com un somriure més gran.",
+            "es": "La [e] de més es más cerrada. La [ɛ] de mel es más abierta, como una sonrisa más grande.",
+            "en": "The [e] in més is closer. The [ɛ] in mel is more open, like a wider smile."
+          },
+          "transfer": "Posa mel al pa.",
+          "id": "vocals-0",
+          "minimal": false
+        },
+        {
+          "items": [
+            [
+              "deu",
+              "[dɛw]",
+              "10"
+            ],
+            [
+              "déu",
+              "[dew]",
+              "Zeus"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina paraula té la e oberta?",
+            "es": "¿Qué palabra tiene la e abierta?",
+            "en": "Which word has an open e?"
+          },
+          "hint": {
+            "va": "En el numeral, abaixa un poc més la mandíbula. Mantín el final [w].",
+            "es": "En el numeral, baja un poco más la mandíbula. Mantén el final [w].",
+            "en": "Lower your jaw a little more for the number. Keep the final [w]."
+          },
+          "transfer": "El déu té deu temples.",
+          "id": "vocals-1",
+          "minimal": true
+        },
+        {
+          "items": [
+            [
+              "sou",
+              "[sɔw]",
+              "el sou"
+            ],
+            [
+              "sou",
+              "[sow]",
+              "vosaltres sou"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "Quina forma té la o tancada?",
+            "es": "¿Qué forma tiene la o cerrada?",
+            "en": "Which form has a close o?"
+          },
+          "hint": {
+            "va": "En el verb, eleva un poc la llengua. En el nom, obri més la boca.",
+            "es": "En el verbo, eleva un poco la lengua. En el nombre, abre más la boca.",
+            "en": "Raise your tongue slightly for the verb. Open your mouth more for the noun."
+          },
+          "transfer": "Vosaltres sou els primers a cobrar el sou.",
+          "id": "vocals-2",
+          "minimal": true
+        }
+      ],
+      "practiceWord": "mel"
+    },
+    {
+      "id": "sonoritat",
+      "title": {
+        "va": "Consonants sonores i sordes",
+        "es": "Consonantes sonoras y sordas",
+        "en": "Voiced and voiceless consonants"
+      },
+      "objective": {
+        "va": "Observa els contrastos de sonoritat.",
+        "es": "Observa los contrastes de sonoridad.",
+        "en": "Explore voicing contrasts."
+      },
+      "hint": {
+        "va": "Posa lleugerament els dits a la gola i busca la vibració.",
+        "es": "Pon suavemente los dedos en la garganta y busca la vibración.",
+        "en": "Rest your fingers lightly on your throat and feel for vibration."
+      },
+      "words": [
+        "caça",
+        "casa",
+        "cotxe",
+        "fetge",
+        "dos amics"
+      ],
+      "phrases": [
+        "Torna a casa.",
+        "El cotxe ja està ací."
+      ],
+      "focus": "[s]–[z] · [tʃ]–[dʒ]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "caça",
+              "[ˈkasa]",
+              "la caça"
+            ],
+            [
+              "casa",
+              "[ˈkaza]",
+              "la casa"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "On vibra la gola durant la consonant central?",
+            "es": "¿Dónde vibra la garganta durante la consonante central?",
+            "en": "Which middle consonant makes your throat vibrate?"
+          },
+          "hint": {
+            "va": "Allarga [z] en casa i compara-la amb [s] en caça. Les vocals també vibren.",
+            "es": "Alarga [z] en casa y compárala con [s] en caça. Las vocales también vibran.",
+            "en": "Hold [z] in casa and compare it with [s] in caça. Vowels also vibrate."
+          },
+          "transfer": "Parlem de la caça a casa.",
+          "id": "sonoritat-1",
+          "minimal": true
+        },
+        {
+          "items": [
+            [
+              "cotxe",
+              "[tʃ]",
+              "tx"
+            ],
+            [
+              "fetge",
+              "[dʒ]",
+              "tg"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina africada és sorda?",
+            "es": "¿Qué africada es sorda?",
+            "en": "Which affricate is voiceless?"
+          },
+          "hint": {
+            "va": "Fes un tancament breu i deixa eixir l’aire amb fricció. Ací comparem segments, no paraules mínimes.",
+            "es": "Haz un cierre breve y suelta el aire con fricción. Comparamos segmentos, no un par mínimo.",
+            "en": "Close briefly and release with friction. These words are not a minimal pair."
+          },
+          "transfer": "El cotxe passa per la platja.",
+          "id": "sonoritat-2",
+          "minimal": false
+        }
+      ],
+      "practiceWord": "cotxe",
+      "practiceImage": "cotxe"
+    },
+    {
+      "id": "palatals",
+      "title": {
+        "va": "TJ/TG, LL i I",
+        "es": "TJ/TG, LL e I",
+        "en": "TJ/TG, LL and I"
+      },
+      "objective": {
+        "va": "Distingix l’africada, la lateral palatal, la vocal i la semivocal.",
+        "es": "Distingue la africada, la lateral palatal, la vocal y la semivocal.",
+        "en": "Distinguish the affricate, palatal lateral, vowel and glide."
+      },
+      "hint": {
+        "va": "Per a [ʎ], prova d’acostar la part central de la llengua al paladar. El símbol [j] de l’AFI representa una semivocal en «aire» i té un valor distint de la lletra j.",
+        "es": "Para [ʎ], acerca la parte central de la lengua al paladar. El símbolo [j] del AFI representa una semivocal en «aire» y tiene un valor distinto de la letra j.",
+        "en": "For [ʎ], bring the middle of your tongue towards the palate. IPA [j] marks a glide in «aire» and differs from the letter j."
+      },
+      "words": [
+        "platja",
+        "viatge",
+        "lluna",
+        "palla",
+        "pi",
+        "aire",
+        "ull",
+        "all",
+        "cavall"
+      ],
+      "phrases": [
+        "Tanca l’ull dret.",
+        "Talla l’all ben fi.",
+        "El cavall blanc corre."
+      ],
+      "focus": "[dʒ] · [ʎ] · [i] · [j]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "platja",
+              "[dʒ]",
+              "tj"
+            ],
+            [
+              "palla",
+              "[ʎ]",
+              "ll"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "Quin so deixa passar l’aire pels costats de la llengua?",
+            "es": "¿Qué sonido deja pasar el aire por los lados de la lengua?",
+            "en": "Which sound lets air pass along the sides of the tongue?"
+          },
+          "hint": {
+            "va": "Per a [ʎ], recolza el centre de la llengua al paladar. En [dʒ] hi ha una interrupció breu.",
+            "es": "Para [ʎ], apoya el centro de la lengua en el paladar. En [dʒ] hay un cierre breve.",
+            "en": "For [ʎ], press the middle of your tongue against your palate. In [dʒ] there is a brief closure."
+          },
+          "transfer": "Hi ha palla a la platja.",
+          "id": "palatals-1",
+          "minimal": false
+        },
+        {
+          "items": [
+            [
+              "aire",
+              "[j]",
+              "ai"
+            ],
+            [
+              "pi",
+              "[i]",
+              "i"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "En quin mot la i forma un diftong amb la a?",
+            "es": "¿En qué palabra la i forma diptongo con la a?",
+            "en": "Where does i form a diphthong with a?"
+          },
+          "hint": {
+            "va": "Digues ai sense tallar el moviment. En pi, [i] és el nucli de la síl·laba.",
+            "es": "Di ai sin cortar el movimiento. En pi, [i] es el núcleo de la sílaba.",
+            "en": "Say ai in one movement. In pi, [i] is the syllable nucleus."
+          },
+          "transfer": "El pi es mou amb l’aire.",
+          "id": "palatals-2",
+          "minimal": false
+        },
+        {
+          "items": [
+            [
+              "all",
+              "[aʎ]",
+              "all"
+            ],
+            [
+              "lluna",
+              "[ˈʎuna]",
+              "lluna"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quin mot acaba amb la lateral palatal?",
+            "es": "¿Qué palabra termina en lateral palatal?",
+            "en": "Which word ends in a palatal lateral?"
+          },
+          "hint": {
+            "va": "Acaba all amb la llengua al paladar, sense afegir una vocal. Prova també ull i cavall.",
+            "es": "Termina all con la lengua en el paladar, sin añadir una vocal. Prueba también ull y cavall.",
+            "en": "End all with your tongue against the palate. Avoid adding a vowel. Try ull and cavall too."
+          },
+          "transfer": "Talla l’all ben fi.",
+          "id": "palatals-3",
+          "minimal": false
+        }
+      ],
+      "practiceWord": "cavall"
+    },
+    {
+      "id": "enllac",
+      "title": {
+        "va": "Parla enllaçada",
+        "es": "Habla encadenada",
+        "en": "Connected speech"
+      },
+      "objective": {
+        "va": "Practica el ritme i observa què canvia amb una pausa.",
+        "es": "Practica el ritmo y observa qué cambia con una pausa.",
+        "en": "Practise rhythm and notice how a pause changes the phrase."
+      },
+      "hint": {
+        "va": "Digues «dos‿amics» d’una tirada. Torna a dir-ho amb una pausa entre els mots.",
+        "es": "Di «dos‿amics» de corrido. Repítelo con una pausa entre las palabras.",
+        "en": "Say «dos‿amics» in one go. Repeat with a pause between the words."
+      },
+      "words": [
+        "no ho sé",
+        "mitja hora",
+        "dos‿amics"
+      ],
+      "phrases": [
+        "Tinc dos amics ací.",
+        "Tinc tres amigues ací."
+      ],
+      "focus": null,
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "dos | amics",
+              "[s]",
+              "dos … amics"
+            ],
+            [
+              "dos amics",
+              "[z]",
+              "dos‿amics"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "En quin cas se sonoritza la s final?",
+            "es": "¿En qué caso se sonoriza la s final?",
+            "en": "When does the final s become voiced?"
+          },
+          "hint": {
+            "va": "Enllaça la s amb la vocal següent sense pausa. Compara-ho amb dos dit aïlladament.",
+            "es": "Enlaza la s con la vocal siguiente sin pausa. Compara con dos aislado.",
+            "en": "Link s to the next vowel without pausing. Compare with dos in isolation."
+          },
+          "transfer": "Tinc tres amigues ací.",
+          "id": "enllac-1",
+          "minimal": false
+        }
+      ],
+      "practiceWord": "dos‿amics"
+    },
+    {
+      "id": "parlars",
+      "title": {
+        "va": "Parla local",
+        "es": "Habla local",
+        "en": "Local varieties"
+      },
+      "objective": {
+        "va": "Explora la diversitat de parlars. La producció dels trets locals és opcional.",
+        "es": "Explora la diversidad de hablas. Producir los rasgos locales es opcional.",
+        "en": "Explore regional speech. Producing local features is optional."
+      },
+      "hint": {
+        "va": "Escolta què canvia entre veus i què es manté en el significat quan hi haja mostres documentades.",
+        "es": "Escucha qué cambia entre voces y qué se mantiene en el significado cuando haya grabaciones documentadas.",
+        "en": "When documented recordings are available, notice what changes between voices and what keeps the same meaning."
+      },
+      "words": [
+        "terra",
+        "pilota"
+      ],
+      "phrases": [
+        "La pilota és a terra."
+      ],
+      "focus": null,
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "variants",
+      "sources": [
+        "gnv",
+        "oral",
+        "harmonia"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [
+        "Benidorm",
+        "Marina Baixa"
+      ],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "terra",
+              "[ˈtɛrɛ]",
+              "terr[ɛ]"
+            ],
+            [
+              "terra",
+              "[ˈtɛra]",
+              "terr[a]"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "On es repetix el timbre de la vocal tònica?",
+            "es": "¿Dónde se repite el timbre de la vocal tónica?",
+            "en": "Which ending echoes the stressed vowel?"
+          },
+          "hint": {
+            "va": "En alguns parlars meridionals, la [ɛ] tònica influïx en la vocal final. Les dos formes conserven el significat.",
+            "es": "En algunas hablas meridionales, la [ɛ] tónica influye en la vocal final. Ambas formas conservan el significado.",
+            "en": "In some southern varieties, stressed [ɛ] affects the final vowel. Both forms have the same meaning."
+          },
+          "transfer": "La terra està humida.",
+          "id": "parlars-1",
+          "minimal": false
+        },
+        {
+          "items": [
+            [
+              "pilota",
+              "[piˈlɔta]",
+              "pilot[a]"
+            ],
+            [
+              "pilota",
+              "[piˈlɔtɔ]",
+              "pilot[ɔ]"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "Quina forma presenta harmonia vocàlica?",
+            "es": "¿Qué forma presenta armonía vocálica?",
+            "en": "Which form shows vowel harmony?"
+          },
+          "hint": {
+            "va": "La [ɔ] tònica pot estendre’s al final. Identifica el tret sense haver de reproduir-lo.",
+            "es": "La [ɔ] tónica puede extenderse al final. Identifica el rasgo sin tener que imitarlo.",
+            "en": "Stressed [ɔ] can spread to the ending. Recognise the feature without having to imitate it."
+          },
+          "transfer": "La pilota és a terra.",
+          "id": "parlars-2",
+          "minimal": false
+        }
+      ],
+      "subtitle": {
+        "va": "Marina Baixa i altres",
+        "es": "Marina Baixa y otras",
+        "en": "Marina Baixa and beyond"
+      },
+      "practiceWord": "pilota"
+    }
+  ]
+}
