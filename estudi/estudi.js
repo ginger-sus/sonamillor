@@ -27,6 +27,11 @@ const visibles = () => blocs.filter(b => b.id !== 'parlars' || persona()?.harmon
 const saltada = f => persona().saltades?.includes(f.id);
 const pendents = b => b.files.filter(f => !fetes.has(f.id) && !saltada(f));
 const següentBloc = () => { const v = visibles().filter(b => pendents(b).length); return v.find(b => b.id === PRIMER) ?? v[0]; };
+/* Massa fluixa: menys d'una octava part del volum habitual d'esta veu. */
+function fluixa(id, pic) {
+  const pics = [...fetes.values()].filter(p => p.id !== id && p.pic).map(p => p.pic).sort((a, b) => a - b);
+  return pics.length >= 5 && pic < pics[pics.length >> 1] * .12;
+}
 async function recarrega() {
   fetes = new Map((conf.activa ? await preses(conf.activa) : []).map(p => [p.id, p]));
   /* Les preses anteriors a esta comprovació es miren una vegada. Si tenen un tall, es tornen a demanar. */
@@ -36,6 +41,7 @@ async function recarrega() {
     if (tall(x, freq)) { await esborra(p.veu, p.id); fetes.delete(p.id); roïnes.push(p.text); }
     else await guarda({...p, mirada:true});
   }
+  for (const p of [...fetes.values()].filter(p => p.pic && fluixa(p.id, p.pic))) { await esborra(p.veu, p.id); fetes.delete(p.id); roïnes.push(p.text); }
 }
 
 /* ---------- Pantalles ---------- */
@@ -63,7 +69,7 @@ function inici() {
   const b = següentBloc(), altres = Object.entries(conf.persones).filter(([k]) => k !== conf.activa);
   pinta(`<h1>Hola, ${net(persona().nom)}</h1>
   <p class="compte"><progress max="${total}" value="${n}" aria-label="Gravacions fetes"></progress><span>${n} de ${total}</span></p>
-  ${roïnes.length ? `<p class="targeta" role="status"><strong>Cal repetir ${roïnes.map(x => '«' + net(x) + '»').join(', ')}.</strong> El micròfon es va tallar un instant. No és culpa teua.</p>` : ''}
+  ${roïnes.length ? `<p class="targeta" role="status"><strong>Cal repetir ${roïnes.map(x => '«' + net(x) + '»').join(', ')}.</strong> No es ${roïnes.length > 1 ? 'van' : 'va'} gravar bé.</p>` : ''}
   ${b ? `<button class="gran" data-fes="grava" data-bloc="${b.id}">${n ? 'Continua' : 'Comença'}<small>Bloc ${b.número}. ${net(b.títol)}: ${pendents(b).length === 1 ? 'en falta 1' : 'en falten ' + pendents(b).length}</small></button>`
     : '<p class="targeta èxit"><strong>Ja ho tens tot gravat.</strong> Prova-ho en l’app i envia-ho.</p>'}
   ${n ? `<div class="dos"><button data-fes="prova">Escolta’t en l’app</button><button data-fes="envia">Envia les gravacions</button></div>` : ''}
@@ -164,13 +170,14 @@ const toca = blob => new Promise(bé => {
   veuSona.play().catch(() => bé());
 });
 const espera = ms => new Promise(r => setTimeout(r, ms));
-function motiu(r) {
+function motiu(r, id) {
   if (r.motiu === 'res') return 'No t’he sentit. Acosta’t un poc i torna a llegir.';
   if (r.motiu === 'soroll') return 'Hi ha massa soroll i no sé quan acabes. Busca un lloc més silenciós.';
   const pic = r.x.reduce((m, v) => Math.max(m, Math.abs(v)), 0); r.pic = pic;
   if (r.durada < 120) return 'Només he sentit un colp. Torna a llegir.';
   if (tall(r.x, ctx.sampleRate)) return 'El micròfon s’ha tallat un instant. Torna a llegir.';
   if (pic > .985) return 'Ha sonat massa fort. Allunya’t un poc i repetix.';
+  if (fluixa(id, pic)) return 'S’ha sentit molt fluix. Acosta’t un poc i repetix.';
   if (r.veu < soroll * 3) return 'Hi ha massa soroll de fons. Busca un lloc més silenciós i repetix.';
   return '';
 }
@@ -230,7 +237,7 @@ async function una(b, f, i, total, meu) {
       const r = await escolta(f.text.includes('…') ? 1700 : 750, meu);
       if (mort() || r.motiu === 'eixida') return 'ix';
       nivell(0);
-      const mal = motiu(r);
+      const mal = motiu(r, f.id);
       if (mal) { $('#avís').textContent = mal; estat('prepara'); await espera(1600); continue; }
       $('#avís').textContent = r.pic > .95 ? 'Guardada. Si pots, separa’t un poc més del micròfon.' : '';
       const presa = {veu:conf.activa, id:f.id, text:f.text, blob:wav(r.x, ctx.sampleRate), pic:r.pic, soroll, mirada:true, data:new Date().toISOString()};

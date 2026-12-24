@@ -1,4 +1,4 @@
-const shell = 'pronunciacio-shell-v12';
+const shell = 'pronunciacio-shell-v13';
 const packets = 'pronunciacio-packets-v1';
 const root = new URL('./', self.location);
 const assets = [
