@@ -31,7 +31,7 @@ export async function takes(mode, action) {
   });
 }
 const allowedAudio = /^\.\/audio\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+\.(?:mp3|wav|ogg|m4a|webm)$/;
-export const usableSample = s => allowedAudio.test(s?.file ?? '') &&
+export const usableSample = s => s?.local ? s.file.startsWith('blob:') : allowedAudio.test(s?.file ?? '') &&
   Boolean(s.rights?.trim() && s.transcript?.trim() && (s.locality?.trim() || s.variety?.trim()));
 export function approved(lesson) {
   const { review, samples, questions } = lesson;

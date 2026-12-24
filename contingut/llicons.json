@@ -157,13 +157,13 @@
               "id": "vocals-1-A",
               "text": "deu",
               "ipa": "[dɛw]",
-              "note": "el número 10"
+              "note": "el número 10, amb e oberta"
             },
             {
               "id": "vocals-1-B",
               "text": "déu",
               "ipa": "[dew]",
-              "note": "Zeus"
+              "note": "Zeus, amb e tancada"
             }
           ]
         },
@@ -202,13 +202,13 @@
               "id": "vocals-3-A",
               "text": "set",
               "ipa": "[sɛt]",
-              "note": "el número 7"
+              "note": "el número 7, amb e oberta"
             },
             {
               "id": "vocals-3-B",
               "text": "set",
               "ipa": "[set]",
-              "note": "tinc set"
+              "note": "tinc set, amb e tancada"
             }
           ]
         },
@@ -247,7 +247,7 @@
               "id": "vocals-4-A",
               "text": "terra",
               "ipa": "[ˈtɛra]",
-              "note": ""
+              "note": "amb a final"
             },
             {
               "id": "vocals-4-B",
@@ -403,13 +403,13 @@
               "id": "vocals-6-A",
               "text": "dona",
               "ipa": "[ˈdɔna]",
-              "note": "la dona"
+              "note": "la dona, amb o oberta"
             },
             {
               "id": "vocals-6-B",
               "text": "dóna",
               "ipa": "[ˈdona]",
-              "note": "ella dóna"
+              "note": "ella dóna, amb o tancada"
             }
           ]
         },
@@ -448,13 +448,13 @@
               "id": "vocals-2-A",
               "text": "sou",
               "ipa": "[sɔw]",
-              "note": "el sou, els diners"
+              "note": "els diners, amb o oberta"
             },
             {
               "id": "vocals-2-B",
               "text": "sou",
               "ipa": "[sow]",
-              "note": "vosaltres sou"
+              "note": "vosaltres sou, amb o tancada"
             }
           ]
         },
@@ -493,13 +493,13 @@
               "id": "vocals-7-A",
               "text": "pilota",
               "ipa": "[piˈlɔta]",
-              "note": ""
+              "note": "amb a final"
             },
             {
               "id": "vocals-7-B",
               "text": "bota",
               "ipa": "[ˈbota]",
-              "note": ""
+              "note": "de calçar"
             }
           ]
         }
@@ -603,13 +603,13 @@
               "id": "sonoritat-1-A",
               "text": "caça",
               "ipa": "[ˈkasa]",
-              "note": ""
+              "note": "s sorda"
             },
             {
               "id": "sonoritat-1-B",
               "text": "casa",
               "ipa": "[ˈkaza]",
-              "note": ""
+              "note": "s sonora"
             }
           ]
         },
@@ -648,7 +648,7 @@
               "id": "sonoritat-3-A",
               "text": "zero",
               "ipa": "[ˈzɛɾo]",
-              "note": ""
+              "note": "comença vibrant"
             }
           ]
         },
@@ -687,7 +687,7 @@
               "id": "sonoritat-4-A",
               "text": "comissió",
               "ipa": "[komisiˈo]",
-              "note": ""
+              "note": "ss sorda"
             }
           ]
         },
@@ -726,7 +726,7 @@
               "id": "sonoritat-5-A",
               "text": "analitzar",
               "ipa": "[analiˈzaɾ]",
-              "note": ""
+              "note": "z simple, sense d"
             }
           ]
         }
@@ -830,13 +830,13 @@
               "id": "labials-1-A",
               "text": "vell",
               "ipa": "[veʎ]",
-              "note": ""
+              "note": "v: dents i llavi"
             },
             {
               "id": "labials-1-B",
               "text": "bell",
               "ipa": "[beʎ]",
-              "note": ""
+              "note": "b: els dos llavis"
             }
           ]
         },
@@ -875,13 +875,13 @@
               "id": "labials-2-A",
               "text": "vena",
               "ipa": "[ˈvena]",
-              "note": ""
+              "note": "v: dents i llavi"
             },
             {
               "id": "labials-2-B",
               "text": "bena",
               "ipa": "[ˈbena]",
-              "note": ""
+              "note": "b: els dos llavis"
             }
           ]
         },
@@ -920,7 +920,7 @@
               "id": "labials-3-A",
               "text": "viure",
               "ipa": "[ˈviwɾe]",
-              "note": ""
+              "note": "v: dents i llavi"
             }
           ]
         },
@@ -959,7 +959,7 @@
               "id": "labials-4-A",
               "text": "parlaves",
               "ipa": "[paɾˈlaves]",
-              "note": ""
+              "note": "sona la v"
             }
           ]
         }
@@ -1065,13 +1065,13 @@
               "id": "sonoritat-2-A",
               "text": "cotxe",
               "ipa": "[ˈkotʃe]",
-              "note": ""
+              "note": "tx sorda"
             },
             {
               "id": "sonoritat-2-B",
               "text": "fetge",
               "ipa": "[ˈfedʒe]",
-              "note": ""
+              "note": "tg sonora"
             }
           ]
         },
@@ -1110,7 +1110,7 @@
               "id": "africades-1-A",
               "text": "gelat",
               "ipa": "[dʒeˈlat]",
-              "note": ""
+              "note": "g sonora des del principi"
             }
           ]
         },
@@ -1149,7 +1149,7 @@
               "id": "africades-2-A",
               "text": "caixa",
               "ipa": "[ˈkajʃa]",
-              "note": ""
+              "note": "amb la i"
             }
           ]
         },
@@ -1188,7 +1188,7 @@
               "id": "africades-3-A",
               "text": "Xàtiva",
               "ipa": "[ˈʃativa]",
-              "note": ""
+              "note": "sense cap vocal davant"
             }
           ]
         }
@@ -1384,7 +1384,7 @@
               "id": "palatals-4-A",
               "text": "cavall",
               "ipa": "[kaˈvaʎ]",
-              "note": ""
+              "note": "aguanta la ll final"
             }
           ]
         },
@@ -1423,7 +1423,7 @@
               "id": "palatals-5-A",
               "text": "ja",
               "ipa": "[ja]",
-              "note": ""
+              "note": "com en iaia"
             }
           ]
         }
@@ -1530,7 +1530,7 @@
               "id": "ela-1-A",
               "text": "sal",
               "ipa": "[saɫ]",
-              "note": ""
+              "note": "ela velar"
             }
           ]
         },
@@ -1569,13 +1569,13 @@
               "id": "ela-2-A",
               "text": "mal",
               "ipa": "[maɫ]",
-              "note": ""
+              "note": "ela velar"
             },
             {
               "id": "ela-2-B",
               "text": "mall",
               "ipa": "[maʎ]",
-              "note": ""
+              "note": "ll final, un martell gran"
             }
           ]
         },
@@ -1614,7 +1614,7 @@
               "id": "ela-3-A",
               "text": "ametla",
               "ipa": "[aˈmella]",
-              "note": ""
+              "note": "ela llarga, sense t"
             }
           ]
         },
@@ -1653,7 +1653,7 @@
               "id": "ela-4-A",
               "text": "bitllet",
               "ipa": "[biˈʎet]",
-              "note": ""
+              "note": "una sola ll"
             }
           ]
         },
@@ -1692,7 +1692,7 @@
               "id": "ela-5-A",
               "text": "novel·la",
               "ipa": "[noˈvɛla]",
-              "note": ""
+              "note": "ela simple"
             }
           ]
         }
@@ -1794,14 +1794,14 @@
             {
               "id": "enllac-1-A",
               "text": "dos … amics",
-              "ipa": "[s]",
-              "note": "amb pausa"
+              "ipa": "[dos]",
+              "note": "amb una pausa clara, s sorda"
             },
             {
               "id": "enllac-1-B",
               "text": "dos amics",
-              "ipa": "[z]",
-              "note": "tot seguit"
+              "ipa": "[doz aˈmiks]",
+              "note": "tot seguit, s sonora"
             }
           ]
         },
@@ -1840,13 +1840,13 @@
               "id": "enllac-2-A",
               "text": "roig encés",
               "ipa": "[ˈrɔdʒ enˈses]",
-              "note": ""
+              "note": "tot seguit"
             },
             {
               "id": "enllac-2-B",
               "text": "roig",
               "ipa": "[rɔtʃ]",
-              "note": ""
+              "note": "sola"
             }
           ]
         },
@@ -1885,13 +1885,13 @@
               "id": "enllac-3-A",
               "text": "peix al forn",
               "ipa": "[ˈpejʒ al ˈfoɾn]",
-              "note": ""
+              "note": "tot seguit"
             },
             {
               "id": "enllac-3-B",
               "text": "peix fregit",
               "ipa": "[ˈpejʃ fɾeˈdʒit]",
-              "note": ""
+              "note": "tot seguit"
             }
           ]
         },
@@ -1930,13 +1930,13 @@
               "id": "enllac-4-A",
               "text": "mig any",
               "ipa": "[ˈmidʒ ˈaɲ]",
-              "note": ""
+              "note": "tot seguit"
             },
             {
               "id": "enllac-4-B",
               "text": "mig quilo",
               "ipa": "[ˈmitʃ ˈkilo]",
-              "note": ""
+              "note": "tot seguit"
             }
           ]
         }
@@ -2041,7 +2041,7 @@
               "id": "contacte-1-A",
               "text": "una escala",
               "ipa": "[ˌunasˈkala]",
-              "note": ""
+              "note": "tot seguit: unascala"
             }
           ]
         },
@@ -2080,7 +2080,7 @@
               "id": "contacte-2-A",
               "text": "no ho sé",
               "ipa": "[now ˈse]",
-              "note": ""
+              "note": "dos síl·labes: nou sé"
             }
           ]
         },
@@ -2119,13 +2119,13 @@
               "id": "contacte-3-A",
               "text": "club d’amics",
               "ipa": "[ˈklub daˈmiks]",
-              "note": ""
+              "note": "b sonora"
             },
             {
               "id": "contacte-3-B",
               "text": "club animat",
               "ipa": "[ˈklup aniˈmat]",
-              "note": ""
+              "note": "p sorda"
             }
           ]
         },
@@ -2164,7 +2164,7 @@
               "id": "contacte-4-A",
               "text": "quant és",
               "ipa": "[ˈkwant ˈes]",
-              "note": ""
+              "note": "sona la t"
             }
           ]
         },
@@ -2203,7 +2203,7 @@
               "id": "contacte-5-A",
               "text": "portar-li",
               "ipa": "[poɾˈtaɾli]",
-              "note": ""
+              "note": "sona la r"
             }
           ]
         }
@@ -2312,7 +2312,7 @@
               "id": "dubtes-1-A",
               "text": "prendre",
               "ipa": "[ˈpendɾe]",
-              "note": ""
+              "note": "pendre, sense la primera r"
             }
           ]
         },
@@ -2441,7 +2441,7 @@
               "id": "dubtes-4-A",
               "text": "Josep",
               "ipa": "[dʒuˈzɛp]",
-              "note": ""
+              "note": "u, s sonora i e oberta"
             }
           ]
         },
@@ -2525,7 +2525,7 @@
               "id": "dubtes-6-A",
               "text": "Vicentet",
               "ipa": "[visenˈtet]",
-              "note": ""
+              "note": "força en -tet"
             }
           ]
         }

@@ -1,4 +1,9 @@
 const rows = {
+  studioTitle: 'Estudi de gravació|Estudio de grabación|Recording studio',
+  studioText: 'Grava les veus de referència. L’estudi et diu què has de llegir i ho guarda tot sol.|Graba las voces de referencia. El estudio te dice qué leer y lo guarda todo solo.|Record the reference voices. The studio tells you what to read and saves it for you.',
+  studioOn: 'Estàs sentint les teues gravacions de prova. Només sonen en este dispositiu.|Estás oyendo tus grabaciones de prueba. Solo suenan en este dispositivo.|You are hearing your own trial recordings. They play only on this device.',
+  studioOpen: 'Obri l’estudi|Abre el estudio|Open the studio',
+  studioOff: 'Deixa d’usar-les|Deja de usarlas|Stop using them',
   hearModel: 'Escolta el model|Escucha el modelo|Hear the model',
   modelAfter: 'Respon i escolta|Responde y escucha|Answer, then listen',
   oralStandard: 'L’estàndard oral valencià|L’estàndard oral valencià|L’estàndard oral valencià',

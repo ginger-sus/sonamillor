@@ -1,4 +1,4 @@
-const shell = 'pronunciacio-shell-v10';
+const shell = 'pronunciacio-shell-v11';
 const packets = 'pronunciacio-packets-v1';
 const root = new URL('./', self.location);
 const assets = [
@@ -8,7 +8,8 @@ const assets = [
   './imatges/penyiscola.webp', './imatges/morella.webp', './imatges/calp.webp', './imatges/personatges.webp', './imatges/logotip.webp',
   './lletra/fredoka.woff2', './lletra/noto-base.woff2', './lletra/noto-afi.woff2',
   './imatges/benidorm.webp', './imatges/boca.webp', './imatges/orella.webp', './imatges/bafarada.webp', './imatges/cadena.webp', './imatges/palmeres.webp', './imatges/mapa.webp', './imatges/pista.webp', './imatges/cotxe.webp', './imatges/gat.webp', './imatges/h1.webp', './imatges/h2.webp', './imatges/h3.webp', './imatges/h4.webp', './imatges/corona.webp', './imatges/medalla.webp', './imatges/crono.webp',
-  './contingut/llicons.json'
+  './contingut/llicons.json',
+  './estudi/', './estudi/estudi.css', './estudi/estudi.js', './estudi/captura.js', './estudi/magatzem.js', './estudi/so.js'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(shell).then(cache => cache.addAll(assets.map(url => new Request(url,{cache:'reload'})))).then(() => self.skipWaiting()));
@@ -43,7 +44,7 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET' || !req.url.startsWith(root.href)) return;
   const location = req.url.slice(root.href.length);
   if (req.mode === 'navigate') {
-    event.respondWith(caches.open(shell).then(cache => cache.match(root)).then(res => res ?? fetch(req)));
+    event.respondWith(caches.open(shell).then(cache => cache.match(location.startsWith('estudi/') ? new URL('./estudi/', root) : root)).then(res => res ?? fetch(req)));
   } else if (audioPath.test(location)) {
     event.respondWith((async () => {
       const cached = await (await caches.open(packets)).match(req);

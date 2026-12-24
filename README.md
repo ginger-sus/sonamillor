@@ -18,6 +18,7 @@ Inici, Itinerari, Exercici, Practica i compara i Progrés seguixen la maqueta m�
 
 - **Estrelles i percentatge.** Cada mòdul té tres estrelles. Una per resoldre les preguntes, una per practicar en veu alta i una per acabar el mòdul. No puntuen la pronunciació.
 - **Veu en els exercicis.** Cada pregunta porta `takes`, amb el text i el nom de cada gravació. Si `audio` és `contrast`, la persona escolta i tria què ha sentit. Si és `model`, escolta la forma bona després de respondre. `eines/incorpora_veus.py` comprova els noms, convertix els fitxers i omple `samples`. Les veus sonen quan la lliçó està aprovada.
+- **Estudi.** `estudi/` guia la gravació de les veus, les retalla, les anomena i les guarda en IndexedDB. L’app les pot reproduir en el mateix dispositiu abans de la revisió. **Envia les gravacions** crea un únic paquet per a `eines/incorpora_veus.py`.
 - **Lletra.** Fredoka per a la interfície i Noto Sans per a les transcripcions fonètiques, servides des de `lletra/` amb llicència OFL.
 
 ## Inventari de contingut

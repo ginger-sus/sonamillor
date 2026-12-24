@@ -1,6 +1,7 @@
 import './banc.js';
 import { translate } from './textos.js';
 import { paisatges, triaPaisatge } from './paisatges.js';
+import { preses } from './estudi/magatzem.js';
 import { approved, usableSample, read, write, reset, defaults, takes } from './dades.js';
 
 const worker = (() => { try { return navigator.serviceWorker; } catch { return undefined; } })();
@@ -226,6 +227,27 @@ function family(id) {
   <img class="family-art" src="./imatges/${entry.art}.webp" alt="">`;
 }
 
+/* Les veus de l’estudi sonen només en este dispositiu, abans de la revisió. */
+const playable = (lesson,sample) => sample.local || lesson.review.status === 'approved';
+const trialKey = 'sonamillor-veus-prova';
+let trialVoice = null;
+async function loadTrialVoice() {
+  try {
+    const voice = localStorage.getItem(trialKey);
+    if (!voice) return;
+    const files = new Map((await preses(voice)).map(entry => [entry.id,URL.createObjectURL(entry.blob)]));
+    if (!files.size) return;
+    trialVoice = voice;
+    for (const lesson of catalogue.lessons) {
+      const local = [
+        ...lesson.bank.flatMap(q => q.takes.map(take => ({id:'local-' + take.id,file:files.get(take.id),role:'quiz',bank:take.id,transcript:take.text}))),
+        ...lesson.reference.map((entry,i) => ({id:'local-ref-' + lesson.id + i,file:files.get(entry.id),role:'reference',transcript:entry.text}))
+      ].filter(sample => sample.file).map(sample => ({...sample,local:true}));
+      lesson.samples = [...local,...lesson.samples];
+    }
+  } catch { /* Sense veus locals, l’app continua igual. */ }
+}
+
 /* Un recorregut és una seqüència de preguntes i pràctiques en veu alta. */
 let run = null;
 function startRun(page) {
@@ -252,8 +274,8 @@ function startRun(page) {
   for (const step of run.steps) {
     if (step.kind !== 'question') continue;
     step.order = Math.random() < .5 ? [0,1] : [1,0];
-    const clips = ['A','B'].map(side => step.lesson.review.status === 'approved' &&
-      step.lesson.samples.find(sample => sample.bank === step.q.id + '-' + side && usableSample(sample)));
+    const clips = ['A','B'].map(side => step.lesson.samples.find(sample =>
+      sample.bank === step.q.id + '-' + side && usableSample(sample) && playable(step.lesson,sample)));
     /* «contrast»: es pregunta què ha sonat. «model»: s’escolta la forma bona després de respondre. */
     const listening = step.q.audio === 'contrast' && clips.every(Boolean);
     step.answer = listening ? Math.floor(Math.random() * 2) : step.q.answer;
@@ -303,8 +325,8 @@ function questionStep(step) {
 }
 function voiceStep(step) {
   const {lesson,text,phrase} = step;
-  const reference = lesson.review.status === 'approved' &&
-    lesson.samples.find(sample => sample.role !== 'quiz' && usableSample(sample) && sample.transcript === text);
+  const reference = lesson.samples.find(sample => sample.role !== 'quiz' && usableSample(sample) &&
+    playable(lesson,sample) && sample.transcript === text);
   step.sound = reference || null;
   return `<div class="say"><div class="bubble ${phrase ? 'phrase' : ''}"><p>${t(phrase ? 'repeatPhrase' : 'repeatWord')}</p><strong lang="ca-valencia">${escape(text)}</strong></div>
       <img src="./imatges/${step.image ?? artOf(lesson)}.webp" alt=""></div>
@@ -503,7 +525,8 @@ function progress() {
   <img class="cat" src="./imatges/gat.webp" alt="">`;
 }
 function settings() {
-  return `<h1>${t('profile')}</h1><div class="actions quick">${nav('yourProgress','progress','secondary')}${nav('diagnose','diagnose','secondary')}${nav('discover','discover','secondary')}${installEvent ? button('install','install') : ''}</div><div class="workbench">
+  return `<h1>${t('profile')}</h1><div class="actions quick">${nav('yourProgress','progress','secondary')}${nav('diagnose','diagnose','secondary')}${nav('discover','discover','secondary')}${installEvent ? button('install','install') : ''}</div>
+    <section class="panel studio"><h2>${t('studioTitle')}</h2><p>${t(trialVoice ? 'studioOn' : 'studioText')}</p><div class="actions"><a class="secondary" href="./estudi/">${t('studioOpen')}</a>${trialVoice ? button('studioOff','trial-off') : ''}</div></section><div class="workbench">
     <section class="panel"><h2>${t('settings')}</h2>
       ${select('uiLang','lang',langOptions)}${select('helpLang','help',langOptions)}${select('firstLang','first',firstOptions)}
       ${pathControl()}${checkbox('ipa','ipa')}${checkbox('rewards','rewards')}${checkbox('motion','motion')}${checkbox('reminders','reminders')}
@@ -698,6 +721,7 @@ document.addEventListener('click', async event => {
   try {
     switch (action) {
       case 'achievement': say('ach' + value); break;
+      case 'trial-off': localStorage.removeItem(trialKey); window.location.reload(); break;
       case 'profile':
         state.first = value;
         state.last = null;
@@ -847,6 +871,7 @@ async function init() {
     const response = await fetch('./contingut/llicons.json');
     if (!response.ok) throw new Error('catalogue');
     catalogue = await response.json();
+    await loadTrialVoice();
   } catch {
     render();
     return;

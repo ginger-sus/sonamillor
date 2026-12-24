@@ -1,16 +1,26 @@
 #!/usr/bin/env python3
 """Incorpora gravacions a SonaMillor a partir del nom dels fitxers.
 
+  python3 eines/incorpora_veus.py SonaMillor_nom.zip        (paquet de l’estudi)
   python3 eines/incorpora_veus.py CARPETA --veu veu1 --localitat Benidorm --drets "Autorització signada, 2027-01-15"
 
 Comprova els noms amb el guió, convertix a MP3 (cal ffmpeg) i omple «samples».
 No aprova cap lliçó: les veus sonen quan una persona revisora posa review.status = "approved".
 """
-import argparse, json, pathlib, re, subprocess, sys
+import argparse, json, pathlib, re, subprocess, sys, tempfile, zipfile
 arrel = pathlib.Path(__file__).resolve().parent.parent
 a = argparse.ArgumentParser()
-a.add_argument('carpeta'); a.add_argument('--veu', required=True); a.add_argument('--localitat', required=True); a.add_argument('--drets', required=True)
+a.add_argument('carpeta'); a.add_argument('--veu'); a.add_argument('--localitat'); a.add_argument('--drets')
 o = a.parse_args()
+if o.carpeta.endswith('.zip'):
+    temporal = tempfile.TemporaryDirectory()
+    with zipfile.ZipFile(o.carpeta) as z:
+        noms = [n for n in z.namelist() if re.fullmatch(r'[A-Za-z0-9_-]+\.wav|fitxa\.json', n)]
+        for n in noms: z.extract(n, temporal.name)
+    o.carpeta = temporal.name
+    fitxa = json.loads((pathlib.Path(o.carpeta) / 'fitxa.json').read_text(encoding='utf-8'))
+    for camp in ('veu', 'localitat', 'drets'): setattr(o, camp, getattr(o, camp) or fitxa[camp])
+if not (o.veu and o.localitat and o.drets): sys.exit('Falten --veu, --localitat i --drets')
 if not re.fullmatch(r'[a-z0-9_-]+', o.veu): sys.exit('--veu: usa minúscules sense accents, números i guionets')
 cataleg = arrel / 'contingut/llicons.json'
 d = json.loads(cataleg.read_text(encoding='utf-8'))
