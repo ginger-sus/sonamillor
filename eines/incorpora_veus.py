@@ -28,9 +28,14 @@ fitxers = {f.stem.lower(): f for f in pathlib.Path(o.carpeta).iterdir() if f.suf
 esperats = {p['id'].lower() for l in d['lessons'] for q in l['bank'] for p in q['takes']} | {r['id'].lower() for l in d['lessons'] for r in l['reference']}
 sobren = sorted(set(fitxers) - esperats)
 if sobren: sys.exit('Noms que no són al guió: ' + ', '.join(sobren))
+def guany(f):
+    """Iguala el volum de la part parlada, sense passar de -1,5 dB de pic."""
+    d = subprocess.run(['ffmpeg', '-i', str(f), '-af', 'silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_threshold=-45dB,volumedetect', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    mitjana, pic = (float(re.search(k + r'_volume: (-?[\d.]+) dB', d)[1]) for k in ('mean', 'max'))
+    return f'volume={min(-19 - mitjana, 4.5 - pic):.1f}dB,alimiter=limit=0.84:level=false'
 desti = arrel / 'audio' / o.veu; desti.mkdir(parents=True, exist_ok=True)
 for nom, f in fitxers.items():
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(f), '-ac', '1', '-ar', '44100', '-af', 'loudnorm=I=-18:TP=-2', '-b:a', '96k', str(desti / (nom + '.mp3'))], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(f), '-ac', '1', '-ar', '44100', '-af', guany(f), '-b:a', '96k', str(desti / (nom + '.mp3'))], check=True)
 def mostra(nom, text, **mes):
     return dict(file=f'./audio/{o.veu}/{nom.lower()}.mp3', transcript=text, locality=o.localitat, rights=o.drets, speakerId=o.veu, **mes)
 for l in d['lessons']:

@@ -8,6 +8,21 @@ export function wav(mostres, freq) {
   mostres.forEach((x,i) => v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, x)) * 32767, true));
   return new Blob([v.buffer], {type:'audio/wav'});
 }
+/* Tall del micròfon: silenci absolut de més de 5 ms, amb veu forta just abans i just després. */
+export function tall(x, freq) {
+  const fort = (a, b) => { for (let i = Math.max(0, a); i < Math.min(x.length, b); i++) if (Math.abs(x[i]) > .1) return true; return false; };
+  const veí = Math.round(freq * .004), mínim = freq * .005;
+  for (let i = 0, zeros = 0; i <= x.length; i++) {
+    if (i < x.length && Math.abs(x[i]) < 2e-5) { zeros++; continue; }
+    if (zeros >= mínim && fort(i - zeros - veí, i - zeros) && fort(i, i + veí)) return true;
+    zeros = 0;
+  }
+  return false;
+}
+export async function mostresWav(blob) {
+  const b = await blob.arrayBuffer();
+  return {x:Float32Array.from(new Int16Array(b, 44), v => v / 32768), freq:new DataView(b).getUint32(24, true)};
+}
 const taula = Uint32Array.from({length:256}, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ n >>> 1 : n >>> 1; return n; });
 const crc = bytes => { let c = -1; for (const b of bytes) c = taula[(c ^ b) & 255] ^ c >>> 8; return (c ^ -1) >>> 0; };
 /* ZIP sense compressió: un sol fitxer amb totes les gravacions. */
