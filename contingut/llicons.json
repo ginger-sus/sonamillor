@@ -2525,7 +2525,13 @@
               "id": "dubtes-6-A",
               "text": "Vicentet",
               "ipa": "[visenˈtet]",
-              "note": "força en -tet"
+              "note": "amb e: Vicentet"
+            },
+            {
+              "id": "dubtes-6-B",
+              "text": "Vicentet",
+              "ipa": "[visanˈtet]",
+              "note": "amb a: Visantet"
             }
           ]
         }
