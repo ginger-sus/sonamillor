@@ -22,15 +22,17 @@ Inici, Itinerari, Exercici, Practica i compara i Progrés seguixen la maqueta m�
 
 ## Inventari de contingut
 
-| Mòdul | Fitxa disponible en el prototip | Material per a completar |
-|---|---|---|
-| Vocals obertes i tancades | Set símbols vocàlics, exemples «mel», «més», «cor» i «dolç», i frases. Els exemples de la fitxa són monosíl·labs i es destaquen sencers. | Verificació de cada mot, contrastos en context i preses humanes diferents per a l’aprenentatge i la transferència. |
-| Sordes i sonores | «caça», «casa», «cotxe» i «fetge», una pista de vibració i un exemple d’enllaç. | Preses, contrast de sonoritat revisat i exercicis de sonorització entre mots. |
-| TJ/TG, LL i I | «platja», «viatge», «lluna», «palla», «pi» i «aire». «ull», «all» i «cavall» també apareixen en frases. | Transcripcions, mostres identificades i seqüència específica per a detectar substitucions i vocals de suport. |
-| Parla enllaçada | «no ho sé», «mitja hora» i «dos‿amics», amb una proposta de lectura amb pausa. | Preses lenta, natural i amb pausa, més documentació de les realitzacions seleccionades. |
-| Parla local | «terra» i «pilota» per a preparar el treball de camp. Benidorm i la Marina Baixa són punts d’investigació. | Documentació dialectal, procedència verificable i parelles comparables amb harmonia i sense. També calen veus de diversos territoris per a un mateix enunciat. |
+| Mòdul | Lliçons |
+|---|---|
+| Vocals obertes i tancades | E oberta i tancada · O oberta i tancada |
+| Consonants sonores i sordes | S sorda i sonora · V i B |
+| TJ/TG, LL i I | TJ/TG, TX i X · LL i I · La ela i els grups TL, TLL i L·L |
+| Parla enllaçada | S, X i -IG enllaçades · Paraules que es toquen |
+| Parla local | Dubtes freqüents · Harmonies i parlars |
 
-Les cinc fitxes estan pendents de revisió lingüística i de gravació de referència. L’inventari editable és `contingut/llicons.json`. La font normativa de consulta és la *Gramàtica normativa valenciana*, especialment els capítols 1–3. La gramàtica orienta les fitxes i cada realització concreta requereix contrast amb la presa. [Gramàtica normativa valenciana](https://www.avl.gva.es/gnv/) · [Acord 34/2021, DOGV 9216](https://dogv.gva.es/datos/2021/11/16/pdf/2021_11215.pdf)
+Cada pregunta porta `avl` i `ref`. `p` indica propi de l’estàndard, `a` acceptable on és natural, `n` que l’altra opció no és recomanable, `e` recomanat pel *Llibre d’estil* i buit, sense suport normatiu localitzat. `EOV` remet a *L’estàndard oral valencià* i al número d’apartat. `itineraries` ordena les lliçons segons la llengua de partida.
+
+Les onze lliçons estan pendents de revisió lingüística i de gravació de referència. L’inventari editable és `contingut/llicons.json`. La font normativa de consulta és la *Gramàtica normativa valenciana*, especialment els capítols 1–3. La gramàtica orienta les fitxes i cada realització concreta requereix contrast amb la presa. [Gramàtica normativa valenciana](https://www.avl.gva.es/gnv/) · [Acord 34/2021, DOGV 9216](https://dogv.gva.es/datos/2021/11/16/pdf/2021_11215.pdf)
 
 ## Incorpora una lliçó amb gravacions i variants
 
@@ -50,7 +52,7 @@ Les cinc fitxes estan pendents de revisió lingüística i de gravació de refer
 
 ## Drets i sostenibilitat
 
-El lliurament conté codi web sense dependències d’execució, textos de mostra originals, personatges i paisatges il·lustrats amb IA, i la gràfica vectorial de SonaMillor. La gramàtica i les fonts turístiques enllaçades són referències externes de consulta. Les vistes són interpretacions artístiques d’Peníscola, Morella i Calp. Cal triar i documentar les llicències de distribució del codi i dels materials amb la titularitat abans d’una publicació pública. Cada presa necessita el seu permís de reutilització documentat. L’accés al prototip és gratuït.
+El lliurament conté codi web sense dependències d’execució, textos de mostra originals, personatges i paisatges il·lustrats amb IA, i la gràfica vectorial de SonaMillor. La gramàtica i les fonts turístiques enllaçades són referències externes de consulta. Les vistes són interpretacions artístiques de Benidorm, Peníscola, Morella i Calp. Cal triar i documentar les llicències de distribució del codi i dels materials amb la titularitat abans d’una publicació pública. Cada presa necessita el seu permís de reutilització documentat. L’accés al prototip és gratuït.
 
 Estimació preliminar de feina per al pilot, sense pressupost de proveïdor:
 

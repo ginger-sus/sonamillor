@@ -17,39 +17,46 @@
     "oral": {
       "title": "AVL · L’estàndard oral valencià",
       "url": "https://petrer.es/wp-content/uploads/2019/05/Pronunciacin_estndar_es.pdf"
+    },
+    "estil": {
+      "title": "AVL · Llibre d’estil per als mitjans audiovisuals en valencià",
+      "url": "https://www.avl.gva.es/documents/31987/58581/MANUALS_02"
     }
   },
   "lessons": [
     {
       "id": "vocals",
       "title": {
-        "va": "Vocals obertes i tancades",
-        "es": "Vocales abiertas y cerradas",
-        "en": "Open and close vowels"
+        "va": "E oberta i e tancada",
+        "es": "E abierta y e cerrada",
+        "en": "Open and close e"
       },
       "objective": {
-        "va": "Compara l’obertura en la síl·laba tònica.",
-        "es": "Compara la abertura en la sílaba tónica.",
-        "en": "Compare vowel openness in the stressed syllable."
+        "va": "Distingix [ɛ] i [e] en la síl·laba tònica.",
+        "es": "Distingue [ɛ] y [e] en la sílaba tónica.",
+        "en": "Tell [ɛ] from [e] in the stressed syllable."
       },
       "hint": {
-        "va": "Obri un poc més la boca per a practicar la vocal oberta.",
-        "es": "Abre un poco más la boca para practicar la vocal abierta.",
-        "en": "Open your mouth a little wider to practise the open vowel."
+        "va": "Per a la e oberta, abaixa un poc més la mandíbula. El castellà només té una e, semblant a la tancada.",
+        "es": "Para la e abierta, baja un poco más la mandíbula. El castellano solo tiene una e, parecida a la cerrada.",
+        "en": "For open e, lower your jaw a little more. Spanish has a single e, close to the close one."
       },
       "words": [
         "mel",
+        "set",
+        "deu",
+        "terra",
+        "preu",
+        "verd",
         "més",
-        "cor",
-        "dolç"
+        "València"
       ],
       "phrases": [
         "Posa mel al pa.",
-        "En vols més?",
-        "Té bon cor.",
-        "El te és dolç."
+        "Són les set i tinc set.",
+        "El preu és de deu euros."
       ],
-      "focus": "[i e ɛ a ɔ o u] · [e]–[ɛ] · [o]–[ɔ]",
+      "focus": "[ɛ] · [e]",
       "review": {
         "status": "pending",
         "reviewer": null,
@@ -68,23 +75,18 @@
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
-      "stress": {
-        "mel": "mel",
-        "més": "més",
-        "cor": "cor",
-        "dolç": "dolç"
-      },
+      "stress": {},
       "bank": [
         {
           "items": [
             [
               "mel",
-              "[ˈmɛl]",
+              "[mɛl]",
               "mel"
             ],
             [
               "més",
-              "[ˈmes]",
+              "[mes]",
               "més"
             ]
           ],
@@ -101,7 +103,9 @@
           },
           "transfer": "Posa mel al pa.",
           "id": "vocals-0",
-          "minimal": false
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 2.1.2"
         },
         {
           "items": [
@@ -129,7 +133,185 @@
           },
           "transfer": "El déu té deu temples.",
           "id": "vocals-1",
-          "minimal": true
+          "minimal": true,
+          "avl": "p",
+          "ref": "EOV 2.1.3.1"
+        },
+        {
+          "items": [
+            [
+              "set",
+              "[sɛt]",
+              "el 7"
+            ],
+            [
+              "set",
+              "[set]",
+              "tinc set"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quin set té la e oberta?",
+            "es": "¿Qué set tiene la e abierta?",
+            "en": "Which set has an open e?"
+          },
+          "hint": {
+            "va": "El número s’obri i la set de beure es tanca. S’escriuen igual: només ho diu la vocal.",
+            "es": "El número se abre y la sed se cierra. Se escriben igual: solo lo dice la vocal.",
+            "en": "The number is open and thirst is close. Same spelling: only the vowel tells."
+          },
+          "transfer": "A les set tinc set.",
+          "id": "vocals-3",
+          "minimal": true,
+          "avl": "p",
+          "ref": "EOV 2.1.2"
+        },
+        {
+          "items": [
+            [
+              "terra",
+              "[ˈtɛra]",
+              "terra"
+            ],
+            [
+              "València",
+              "[vaˈlensia]",
+              "València"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "En quina paraula la e tònica és tancada?",
+            "es": "¿En qué palabra la e tónica es cerrada?",
+            "en": "Which stressed e is close?"
+          },
+          "hint": {
+            "va": "València, què, perquè i època porten accent obert però sonen amb e tancada. Davant de rr, com en terra, la e sol ser oberta.",
+            "es": "València, què, perquè y època llevan acento abierto pero suenan con e cerrada. Ante rr, como en terra, suele ser abierta.",
+            "en": "València, què, perquè and època carry a grave accent but sound close. Before rr, as in terra, e is usually open."
+          },
+          "transfer": "València és la meua terra.",
+          "id": "vocals-4",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 2.1.3.1"
+        }
+      ],
+      "practiceWord": "mel"
+    },
+    {
+      "id": "vocals-o",
+      "title": {
+        "va": "O oberta i o tancada",
+        "es": "O abierta y o cerrada",
+        "en": "Open and close o"
+      },
+      "objective": {
+        "va": "Distingix [ɔ] i [o] en la síl·laba tònica.",
+        "es": "Distingue [ɔ] y [o] en la sílaba tónica.",
+        "en": "Tell [ɔ] from [o] in the stressed syllable."
+      },
+      "hint": {
+        "va": "Per a la o oberta, obri més la boca i arredonix menys els llavis.",
+        "es": "Para la o abierta, abre más la boca y redondea menos los labios.",
+        "en": "For open o, open your mouth more and round your lips less."
+      },
+      "words": [
+        "porta",
+        "cor",
+        "dona",
+        "cosa",
+        "arròs",
+        "dolç",
+        "bota",
+        "sou"
+      ],
+      "phrases": [
+        "Tanca la porta.",
+        "La dona dóna arròs dolç.",
+        "Vosaltres sou els primers a cobrar el sou."
+      ],
+      "focus": "[ɔ] · [o]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "cor",
+              "[kɔɾ]",
+              "cor"
+            ],
+            [
+              "dolç",
+              "[dols]",
+              "dolç"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina paraula té la o oberta?",
+            "es": "¿Qué palabra tiene la o abierta?",
+            "en": "Which word has an open o?"
+          },
+          "hint": {
+            "va": "En cor, abaixa la mandíbula. En dolç, tanca un poc i arredonix els llavis.",
+            "es": "En cor, baja la mandíbula. En dolç, cierra un poco y redondea los labios.",
+            "en": "Lower your jaw for cor. For dolç, close slightly and round your lips."
+          },
+          "transfer": "Té bon cor.",
+          "id": "vocals-5",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 2.1.2"
+        },
+        {
+          "items": [
+            [
+              "dona",
+              "[ˈdɔna]",
+              "la dona"
+            ],
+            [
+              "dóna",
+              "[ˈdona]",
+              "ella dóna"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina forma té la o oberta?",
+            "es": "¿Qué forma tiene la o abierta?",
+            "en": "Which form has an open o?"
+          },
+          "hint": {
+            "va": "El nom s’obri i el verb es tanca.",
+            "es": "El nombre se abre y el verbo se cierra.",
+            "en": "The noun is open and the verb is close."
+          },
+          "transfer": "La dona dóna les gràcies.",
+          "id": "vocals-6",
+          "minimal": true,
+          "avl": "p",
+          "ref": "EOV 2.1.2"
         },
         {
           "items": [
@@ -157,40 +339,75 @@
           },
           "transfer": "Vosaltres sou els primers a cobrar el sou.",
           "id": "vocals-2",
-          "minimal": true
+          "minimal": true,
+          "avl": "p",
+          "ref": "EOV 2.1.3.2"
+        },
+        {
+          "items": [
+            [
+              "pilota",
+              "[piˈlɔta]",
+              "pilota"
+            ],
+            [
+              "bota",
+              "[ˈbota]",
+              "bota"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "Quina paraula se n’ix de la regla i té la o tancada?",
+            "es": "¿Qué palabra se sale de la regla y tiene la o cerrada?",
+            "en": "Which word breaks the pattern and has a close o?"
+          },
+          "hint": {
+            "va": "Les paraules en -ota solen tindre la o oberta, com pilota. La bota de calçar n’és una excepció.",
+            "es": "Las palabras en -ota suelen tener la o abierta, como pilota. La bota de calzar es una excepción.",
+            "en": "Words in -ota usually have an open o, like pilota. Bota (boot) is an exception."
+          },
+          "transfer": "La pilota toca la bota.",
+          "id": "vocals-7",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 2.1.3.2"
         }
       ],
-      "practiceWord": "mel"
+      "practiceWord": "porta"
     },
     {
       "id": "sonoritat",
       "title": {
-        "va": "Consonants sonores i sordes",
-        "es": "Consonantes sonoras y sordas",
-        "en": "Voiced and voiceless consonants"
+        "va": "S sorda i s sonora",
+        "es": "S sorda y s sonora",
+        "en": "Voiceless and voiced s"
       },
       "objective": {
-        "va": "Observa els contrastos de sonoritat.",
-        "es": "Observa los contrastes de sonoridad.",
-        "en": "Explore voicing contrasts."
+        "va": "Fes vibrar la gola en [z] i no en [s].",
+        "es": "Haz vibrar la garganta en [z] y no en [s].",
+        "en": "Make your throat vibrate for [z], not for [s]."
       },
       "hint": {
-        "va": "Posa lleugerament els dits a la gola i busca la vibració.",
-        "es": "Pon suavemente los dedos en la garganta y busca la vibración.",
-        "en": "Rest your fingers lightly on your throat and feel for vibration."
+        "va": "Imita una abella: zzz. Posa els dits a la gola i busca la vibració.",
+        "es": "Imita una abeja: zzz. Pon los dedos en la garganta y busca la vibración.",
+        "en": "Buzz like a bee: zzz. Rest your fingers on your throat and feel the vibration."
       },
       "words": [
         "caça",
         "casa",
-        "cotxe",
-        "fetge",
-        "dos amics"
+        "zero",
+        "onze",
+        "posar",
+        "comissió",
+        "analitzar"
       ],
       "phrases": [
         "Torna a casa.",
-        "El cotxe ja està ací."
+        "Posa onze zeros.",
+        "La comissió analitza la proposta."
       ],
-      "focus": "[s]–[z] · [tʃ]–[dʒ]",
+      "focus": "[s] · [z]",
       "review": {
         "status": "pending",
         "reviewer": null,
@@ -237,8 +454,332 @@
           },
           "transfer": "Parlem de la caça a casa.",
           "id": "sonoritat-1",
-          "minimal": true
+          "minimal": true,
+          "avl": "n",
+          "ref": "EOV 3.2.3.2"
         },
+        {
+          "items": [
+            [
+              "zero",
+              "[ˈzɛɾo]",
+              "com en casa"
+            ],
+            [
+              "zero",
+              "[ˈsɛɾo]",
+              "com en caça"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com comença zero?",
+            "es": "¿Cómo empieza zero?",
+            "en": "How does zero begin?"
+          },
+          "hint": {
+            "va": "La z valenciana sempre vibra: zero, onze, dotze. No és la z castellana ni una s sorda.",
+            "es": "La z valenciana siempre vibra: zero, onze, dotze. No es la z castellana ni una s sorda.",
+            "en": "Valencian z is always voiced: zero, onze, dotze. It is neither Spanish z nor voiceless s."
+          },
+          "transfer": "Compta de zero a onze.",
+          "id": "sonoritat-3",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.3.2"
+        },
+        {
+          "items": [
+            [
+              "comissió",
+              "[komisiˈo]",
+              "sense vibrar"
+            ],
+            [
+              "comissió",
+              "[komiziˈo]",
+              "vibrant"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com sona la ss de comissió?",
+            "es": "¿Cómo suena la ss de comissió?",
+            "en": "How does ss sound in comissió?"
+          },
+          "hint": {
+            "va": "La ss és sempre sorda. Vigila l’excés contrari: no faces sonores totes les esses.",
+            "es": "La ss es siempre sorda. Cuidado con el exceso contrario: no hagas sonoras todas las eses.",
+            "en": "Double s is always voiceless. Avoid the opposite slip of voicing every s."
+          },
+          "transfer": "La comissió es reunix a casa.",
+          "id": "sonoritat-4",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.3.2"
+        },
+        {
+          "items": [
+            [
+              "analitzar",
+              "[analiˈzaɾ]",
+              "z, com casa"
+            ],
+            [
+              "analitzar",
+              "[analidˈzaɾ]",
+              "dz, com dotze"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com sona -itzar en l’estàndard?",
+            "es": "¿Cómo suena -itzar en el estándar?",
+            "en": "How does -itzar sound in the standard?"
+          },
+          "hint": {
+            "va": "Encara que s’escriu tz, en els verbs en -itzar es pronuncia una [z] simple.",
+            "es": "Aunque se escribe tz, en los verbos en -itzar se pronuncia una [z] simple.",
+            "en": "Though spelled tz, verbs in -itzar have a plain [z]."
+          },
+          "transfer": "Cal analitzar i organitzar les dades.",
+          "id": "sonoritat-5",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 3.2.3.1"
+        }
+      ],
+      "practiceWord": "casa"
+    },
+    {
+      "id": "labials",
+      "title": {
+        "va": "V i B",
+        "es": "V y B",
+        "en": "V and B"
+      },
+      "objective": {
+        "va": "Separa la v, amb dents i llavi, de la b, amb els dos llavis.",
+        "es": "Separa la v, con dientes y labio, de la b, con los dos labios.",
+        "en": "Keep v (teeth and lip) apart from b (both lips)."
+      },
+      "hint": {
+        "va": "Per a la v, recolza les dents de dalt en el llavi de baix i deixa eixir l’aire vibrant.",
+        "es": "Para la v, apoya los dientes de arriba en el labio de abajo y deja salir el aire vibrando.",
+        "en": "For v, rest your top teeth on your lower lip and let the air buzz."
+      },
+      "words": [
+        "vell",
+        "bell",
+        "vena",
+        "bena",
+        "viure",
+        "cova",
+        "parlaves"
+      ],
+      "phrases": [
+        "Vicent ven el bar vell.",
+        "Viure bé val molt.",
+        "Tu parlaves amb la veïna."
+      ],
+      "focus": "[v] · [b]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "vell",
+              "[v]",
+              "vell"
+            ],
+            [
+              "bell",
+              "[b]",
+              "bell"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina paraula es diu amb les dents en el llavi?",
+            "es": "¿Qué palabra se dice con los dientes en el labio?",
+            "en": "Which word needs your teeth on your lip?"
+          },
+          "hint": {
+            "va": "Vell vol dir de molts anys i bell, bonic. La diferència és només la primera consonant.",
+            "es": "Vell significa viejo y bell, bello. La diferencia es solo la primera consonante.",
+            "en": "Vell means old and bell means beautiful. Only the first consonant differs."
+          },
+          "transfer": "És un castell vell i bell.",
+          "id": "labials-1",
+          "minimal": true,
+          "avl": "e",
+          "ref": "Llibre d’estil"
+        },
+        {
+          "items": [
+            [
+              "vena",
+              "[v]",
+              "vena"
+            ],
+            [
+              "bena",
+              "[b]",
+              "bena"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "Quina paraula ajunta els dos llavis?",
+            "es": "¿Qué palabra junta los dos labios?",
+            "en": "Which word brings both lips together?"
+          },
+          "hint": {
+            "va": "La bena cobrix una ferida i la vena porta sang.",
+            "es": "La bena (venda) cubre una herida y la vena lleva sangre.",
+            "en": "A bena is a bandage and a vena is a vein."
+          },
+          "transfer": "Posa la bena damunt de la vena.",
+          "id": "labials-2",
+          "minimal": true,
+          "avl": "e",
+          "ref": "Llibre d’estil"
+        },
+        {
+          "items": [
+            [
+              "viure",
+              "[ˈviwɾe]",
+              "distingir v i b"
+            ],
+            [
+              "viure",
+              "[ˈbiwɾe]",
+              "dir-ho tot amb b"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Què és preferible en l’estàndard?",
+            "es": "¿Qué es preferible en el estándar?",
+            "en": "Which is preferable in the standard?"
+          },
+          "hint": {
+            "va": "Dir-ho tot amb b és acceptable en els parlars on és natural, però és preferible mantindre la distinció.",
+            "es": "Decirlo todo con b es aceptable en las hablas donde es natural, pero es preferible mantener la distinción.",
+            "en": "Using b for both is accepted where it is native, but keeping the contrast is preferred."
+          },
+          "transfer": "Vull viure a la vora de la mar.",
+          "id": "labials-3",
+          "minimal": false,
+          "avl": "a",
+          "ref": "EOV 3.2.2.1"
+        },
+        {
+          "items": [
+            [
+              "parlaves",
+              "[paɾˈlaves]",
+              "parlaves"
+            ],
+            [
+              "parlaves",
+              "[paɾˈlaes]",
+              "parlaes"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com es diu tu parlaves en l’estàndard?",
+            "es": "¿Cómo se dice tu parlaves en el estándar?",
+            "en": "How is tu parlaves said in the standard?"
+          },
+          "hint": {
+            "va": "La v de l’imperfet es manté: cantaves, parlàvem.",
+            "es": "La v del imperfecto se mantiene: cantaves, parlàvem.",
+            "en": "Keep the v of the imperfect: cantaves, parlàvem."
+          },
+          "transfer": "Tu parlaves i jo escoltava.",
+          "id": "labials-4",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.2.2"
+        }
+      ],
+      "practiceWord": "vell"
+    },
+    {
+      "id": "africades",
+      "title": {
+        "va": "TJ/TG, TX i X",
+        "es": "TJ/TG, TX y X",
+        "en": "TJ/TG, TX and X"
+      },
+      "objective": {
+        "va": "Distingix [dʒ] de platja, [tʃ] de cotxe i [ʃ] de caixa.",
+        "es": "Distingue [dʒ] de platja, [tʃ] de cotxe y [ʃ] de caixa.",
+        "en": "Tell [dʒ] in platja, [tʃ] in cotxe and [ʃ] in caixa apart."
+      },
+      "hint": {
+        "va": "En [dʒ] i [tʃ] hi ha un tancament breu. En [dʒ] vibra la gola. En [ʃ] l’aire ix sense parar, com quan demanes silenci.",
+        "es": "En [dʒ] y [tʃ] hay un cierre breve. En [dʒ] vibra la garganta. En [ʃ] el aire sale sin parar, como al pedir silencio.",
+        "en": "[dʒ] and [tʃ] start with a brief closure; [dʒ] is voiced. [ʃ] flows like asking for silence."
+      },
+      "words": [
+        "cotxe",
+        "fetge",
+        "platja",
+        "gelat",
+        "jugar",
+        "viatge",
+        "caixa",
+        "peix",
+        "Xàtiva"
+      ],
+      "phrases": [
+        "El cotxe està a la platja.",
+        "Un gelat i a jugar.",
+        "La caixa de peix és de Xàtiva."
+      ],
+      "focus": "[dʒ] · [tʃ] · [ʃ]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
         {
           "items": [
             [
@@ -265,7 +806,99 @@
           },
           "transfer": "El cotxe passa per la platja.",
           "id": "sonoritat-2",
-          "minimal": false
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.4.3"
+        },
+        {
+          "items": [
+            [
+              "gelat",
+              "[dʒeˈlat]",
+              "com en platja"
+            ],
+            [
+              "gelat",
+              "[tʃeˈlat]",
+              "com en cotxe"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com comença gelat en l’estàndard?",
+            "es": "¿Cómo empieza gelat en el estándar?",
+            "en": "How does gelat begin in the standard?"
+          },
+          "hint": {
+            "va": "La g davant de e i i, i la j, són sonores: gelat, gent, jugar. Fes vibrar la gola des del principi.",
+            "es": "La g ante e, i, y la j son sonoras: gelat, gent, jugar. Haz vibrar la garganta desde el principio.",
+            "en": "G before e or i, and j, are voiced: gelat, gent, jugar. Voice it from the start."
+          },
+          "transfer": "Vols un gelat de taronja?",
+          "id": "africades-1",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.4.3"
+        },
+        {
+          "items": [
+            [
+              "caixa",
+              "[ˈkajʃa]",
+              "ix, com peix"
+            ],
+            [
+              "caixa",
+              "[ˈkajsa]",
+              "is, amb una s"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quin so té la ix de caixa?",
+            "es": "¿Qué sonido tiene la ix de caixa?",
+            "en": "What sound does ix have in caixa?"
+          },
+          "hint": {
+            "va": "El castellà no té [ʃ] i sovint es canvia per una s. Tira la llengua arrere i avança els llavis.",
+            "es": "El castellano no tiene [ʃ] y a menudo se cambia por una s. Lleva la lengua atrás y adelanta los labios.",
+            "en": "Spanish lacks [ʃ], so learners often use s. Pull your tongue back and push your lips forward."
+          },
+          "transfer": "Abaixa la caixa de peix.",
+          "id": "africades-2",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.4.3"
+        },
+        {
+          "items": [
+            [
+              "Xàtiva",
+              "[ˈʃativa]",
+              "Xàtiva"
+            ],
+            [
+              "Xàtiva",
+              "[ajˈʃativa]",
+              "Aixàtiva"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com comença Xàtiva en l’estàndard?",
+            "es": "¿Cómo empieza Xàtiva en el estándar?",
+            "en": "How does Xàtiva begin in the standard?"
+          },
+          "hint": {
+            "va": "Comença directament amb [ʃ], sense cap vocal de suport davant.",
+            "es": "Empieza directamente con [ʃ], sin ninguna vocal de apoyo delante.",
+            "en": "Start straight on [ʃ], with no helping vowel before it."
+          },
+          "transfer": "Anem a Xàtiva demà.",
+          "id": "africades-3",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.4.3"
         }
       ],
       "practiceWord": "cotxe",
@@ -274,37 +907,36 @@
     {
       "id": "palatals",
       "title": {
-        "va": "TJ/TG, LL i I",
-        "es": "TJ/TG, LL e I",
-        "en": "TJ/TG, LL and I"
+        "va": "LL i I",
+        "es": "LL e I",
+        "en": "LL and I"
       },
       "objective": {
-        "va": "Distingix l’africada, la lateral palatal, la vocal i la semivocal.",
-        "es": "Distingue la africada, la lateral palatal, la vocal y la semivocal.",
-        "en": "Distinguish the affricate, palatal lateral, vowel and glide."
+        "va": "Pronuncia [ʎ] sense convertir-la en i.",
+        "es": "Pronuncia [ʎ] sin convertirla en i.",
+        "en": "Say [ʎ] without turning it into i."
       },
       "hint": {
-        "va": "Per a [ʎ], prova d’acostar la part central de la llengua al paladar. El símbol [j] de l’AFI representa una semivocal en «aire» i té un valor distint de la lletra j.",
-        "es": "Para [ʎ], acerca la parte central de la lengua al paladar. El símbolo [j] del AFI representa una semivocal en «aire» y tiene un valor distinto de la letra j.",
-        "en": "For [ʎ], bring the middle of your tongue towards the palate. IPA [j] marks a glide in «aire» and differs from the letter j."
+        "va": "Recolza el centre de la llengua al paladar i deixa eixir l’aire pels costats.",
+        "es": "Apoya el centro de la lengua en el paladar y deja salir el aire por los lados.",
+        "en": "Press the middle of your tongue on your palate and let air out at the sides."
       },
       "words": [
-        "platja",
-        "viatge",
         "lluna",
         "palla",
-        "pi",
-        "aire",
+        "llop",
         "ull",
         "all",
-        "cavall"
+        "cavall",
+        "ja",
+        "jo"
       ],
       "phrases": [
+        "El cavall blanc corre.",
         "Tanca l’ull dret.",
-        "Talla l’all ben fi.",
-        "El cavall blanc corre."
+        "Jo ja he vist la lluna."
       ],
-      "focus": "[dʒ] · [ʎ] · [i] · [j]",
+      "focus": "[ʎ] · [j]",
       "review": {
         "status": "pending",
         "reviewer": null,
@@ -351,35 +983,9 @@
           },
           "transfer": "Hi ha palla a la platja.",
           "id": "palatals-1",
-          "minimal": false
-        },
-        {
-          "items": [
-            [
-              "aire",
-              "[j]",
-              "ai"
-            ],
-            [
-              "pi",
-              "[i]",
-              "i"
-            ]
-          ],
-          "answer": 0,
-          "prompt": {
-            "va": "En quin mot la i forma un diftong amb la a?",
-            "es": "¿En qué palabra la i forma diptongo con la a?",
-            "en": "Where does i form a diphthong with a?"
-          },
-          "hint": {
-            "va": "Digues ai sense tallar el moviment. En pi, [i] és el nucli de la síl·laba.",
-            "es": "Di ai sin cortar el movimiento. En pi, [i] es el núcleo de la sílaba.",
-            "en": "Say ai in one movement. In pi, [i] is the syllable nucleus."
-          },
-          "transfer": "El pi es mou amb l’aire.",
-          "id": "palatals-2",
-          "minimal": false
+          "minimal": false,
+          "avl": "",
+          "ref": "Descripció articulatòria"
         },
         {
           "items": [
@@ -407,38 +1013,312 @@
           },
           "transfer": "Talla l’all ben fi.",
           "id": "palatals-3",
-          "minimal": false
+          "minimal": false,
+          "avl": "",
+          "ref": "Descripció articulatòria"
+        },
+        {
+          "items": [
+            [
+              "cavall",
+              "[kaˈvaʎ]",
+              "cavall"
+            ],
+            [
+              "cavall",
+              "[kaˈvaj]",
+              "cavai"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com acaba cavall en l’estàndard?",
+            "es": "¿Cómo acaba cavall en el estándar?",
+            "en": "How does cavall end in the standard?"
+          },
+          "hint": {
+            "va": "Acaba amb la llengua encara al paladar. Si la soltes massa prompte, sona una i.",
+            "es": "Termina con la lengua todavía en el paladar. Si la sueltas demasiado pronto, suena una i.",
+            "en": "Finish with your tongue still on the palate. Release too soon and it becomes i."
+          },
+          "transfer": "El cavall ha menjat palla.",
+          "id": "palatals-4",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 3.2.5.3"
+        },
+        {
+          "items": [
+            [
+              "ja",
+              "[ja]",
+              "com en iaia"
+            ],
+            [
+              "ja",
+              "[dʒa]",
+              "com en platja"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com sona ja en l’estàndard valencià?",
+            "es": "¿Cómo suena ja en el estándar valenciano?",
+            "en": "How does ja sound in standard Valencian?"
+          },
+          "hint": {
+            "va": "Ja i jo són especials: la j sona [j]. En jugar o jove torna a ser [dʒ].",
+            "es": "Ja y jo son especiales: la j suena [j]. En jugar o jove vuelve a ser [dʒ].",
+            "en": "Ja and jo are special: j is [j]. In jugar or jove it is [dʒ] again."
+          },
+          "transfer": "Jo ja he acabat.",
+          "id": "palatals-5",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 3.2.4.1"
         }
       ],
       "practiceWord": "cavall"
     },
     {
-      "id": "enllac",
+      "id": "ela",
       "title": {
-        "va": "Parla enllaçada",
-        "es": "Habla encadenada",
-        "en": "Connected speech"
+        "va": "La ela i els grups TL, TLL i L·L",
+        "es": "La ele y los grupos TL, TLL y L·L",
+        "en": "L and the groups TL, TLL and L·L"
       },
       "objective": {
-        "va": "Practica el ritme i observa què canvia amb una pausa.",
-        "es": "Practica el ritmo y observa qué cambia con una pausa.",
-        "en": "Practise rhythm and notice how a pause changes the phrase."
+        "va": "Dona ressonància a la ela i simplifica els grups que ho demanen.",
+        "es": "Da resonancia a la ele y simplifica los grupos que lo piden.",
+        "en": "Give l its dark resonance and simplify the groups that call for it."
       },
       "hint": {
-        "va": "Digues «dos‿amics» d’una tirada. Torna a dir-ho amb una pausa entre els mots.",
-        "es": "Di «dos‿amics» de corrido. Repítelo con una pausa entre las palabras.",
-        "en": "Say «dos‿amics» in one go. Repeat with a pause between the words."
+        "va": "Toca les dents o els alvèols amb la punta i enfonsa el centre de la llengua, com si volgueres dir una u.",
+        "es": "Toca los dientes o los alvéolos con la punta y hunde el centro de la lengua, como si quisieras decir una u.",
+        "en": "Touch your teeth or ridge with the tip and hollow your tongue, as if about to say u."
       },
       "words": [
-        "no ho sé",
-        "mitja hora",
-        "dos‿amics"
+        "sal",
+        "mal",
+        "pardal",
+        "balda",
+        "perla",
+        "ametla",
+        "guatla",
+        "bitllet",
+        "novel·la"
+      ],
+      "phrases": [
+        "El pardal vola molt alt.",
+        "Posa sal a les ametles.",
+        "Tinc el bitllet dins de la novel·la."
+      ],
+      "focus": "[ɫ] · [ll] · [ʎ]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral",
+        "estil"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "sal",
+              "[saɫ]",
+              "amb eco de u"
+            ],
+            [
+              "sal",
+              "[sal]",
+              "plana i clara"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina ela recomana l’AVL per a sal?",
+            "es": "¿Qué ele recomienda la AVL para sal?",
+            "en": "Which l does the AVL recommend in sal?"
+          },
+          "hint": {
+            "va": "La ela valenciana té ressonància velar i es nota més a final de paraula. La castellana és més clara.",
+            "es": "La ele valenciana tiene resonancia velar y se nota más a final de palabra. La castellana es más clara.",
+            "en": "Valencian l is dark, most clearly at the end of a word. Spanish l is lighter."
+          },
+          "transfer": "Falta sal i mel.",
+          "id": "ela-1",
+          "minimal": false,
+          "avl": "e",
+          "ref": "Llibre d’estil"
+        },
+        {
+          "items": [
+            [
+              "mal",
+              "[maɫ]",
+              "mal"
+            ],
+            [
+              "mall",
+              "[maʎ]",
+              "mall"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "Quina paraula acaba amb la llengua al paladar?",
+            "es": "¿Qué palabra acaba con la lengua en el paladar?",
+            "en": "Which word ends with your tongue on the palate?"
+          },
+          "hint": {
+            "va": "Mal acaba en ela velar. Mall, un martell gran, acaba en [ʎ].",
+            "es": "Mal acaba en ele velar. Mall, un martillo grande, acaba en [ʎ].",
+            "en": "Mal ends in dark l. Mall, a big hammer, ends in [ʎ]."
+          },
+          "transfer": "El mall no va mal.",
+          "id": "ela-2",
+          "minimal": true,
+          "avl": "",
+          "ref": "Descripció articulatòria"
+        },
+        {
+          "items": [
+            [
+              "ametla",
+              "[aˈmella]",
+              "ela llarga"
+            ],
+            [
+              "ametla",
+              "[aˈmetla]",
+              "t + l"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina pronúncia d’ametla és pròpia de l’estàndard?",
+            "es": "¿Qué pronunciación de ametla es propia del estándar?",
+            "en": "Which ametla belongs to the standard?"
+          },
+          "hint": {
+            "va": "En paraules com ametla o guatla, la t no sona. L’AVL preferix la ela llarga i també admet la simple.",
+            "es": "En palabras como ametla o guatla, la t no suena. La AVL prefiere la ele larga y también admite la simple.",
+            "en": "In words like ametla or guatla the t is silent. The AVL prefers a long l and also accepts a single one."
+          },
+          "transfer": "Menja una ametla.",
+          "id": "ela-3",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 3.2.5.1"
+        },
+        {
+          "items": [
+            [
+              "bitllet",
+              "[biˈʎet]",
+              "una sola ll"
+            ],
+            [
+              "bitllet",
+              "[bitˈʎet]",
+              "t + ll"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com sona tll en bitllet?",
+            "es": "¿Cómo suena tll en bitllet?",
+            "en": "How does tll sound in bitllet?"
+          },
+          "hint": {
+            "va": "El grup tll es pronuncia com una [ʎ] simple: bitllet, ratlla.",
+            "es": "El grupo tll se pronuncia como una [ʎ] simple: bitllet, ratlla.",
+            "en": "The group tll is a single [ʎ]: bitllet, ratlla."
+          },
+          "transfer": "He perdut el bitllet.",
+          "id": "ela-4",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 3.2.5.1"
+        },
+        {
+          "items": [
+            [
+              "novel·la",
+              "[noˈvɛla]",
+              "una ela simple"
+            ],
+            [
+              "novel·la",
+              "[noˈvɛʎa]",
+              "com ll"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com sona l·l normalment en valencià?",
+            "es": "¿Cómo suena l·l normalmente en valenciano?",
+            "en": "How is l·l usually said in Valencian?"
+          },
+          "hint": {
+            "va": "L’ela geminada no és una ll. En l’estàndard sona simple i només s’allarga en registres molt formals.",
+            "es": "La ele geminada no es una ll. En el estándar suena simple y solo se alarga en registros muy formales.",
+            "en": "L·l is not ll. In the standard it is a single l, lengthened only in very formal speech."
+          },
+          "transfer": "Llig una novel·la.",
+          "id": "ela-5",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 3.2.5.1"
+        }
+      ],
+      "practiceWord": "pardal"
+    },
+    {
+      "id": "enllac",
+      "title": {
+        "va": "S, X i -IG enllaçades",
+        "es": "S, X e -IG enlazadas",
+        "en": "Linking S, X and -IG"
+      },
+      "objective": {
+        "va": "Fes sonora la consonant final davant de vocal o consonant sonora.",
+        "es": "Haz sonora la consonante final ante vocal o consonante sonora.",
+        "en": "Voice the final consonant before a vowel or voiced consonant."
+      },
+      "hint": {
+        "va": "Digues «dos‿amics» d’una tirada. Si pares entre les paraules, la s torna a ser sorda.",
+        "es": "Di «dos‿amics» de un tirón. Si paras entre las palabras, la s vuelve a ser sorda.",
+        "en": "Say «dos‿amics» in one go. If you pause, the s turns voiceless again."
+      },
+      "words": [
+        "dos‿amics",
+        "tres‿hores",
+        "peix‿al forn",
+        "roig‿encés",
+        "mig‿any"
       ],
       "phrases": [
         "Tinc dos amics ací.",
-        "Tinc tres amigues ací."
+        "Vull peix al forn.",
+        "El roig encés destaca.",
+        "Queda mig any."
       ],
-      "focus": null,
+      "focus": "[s]→[z] · [ʃ]→[ʒ] · [tʃ]→[dʒ]",
       "review": {
         "status": "pending",
         "reviewer": null,
@@ -485,36 +1365,579 @@
           },
           "transfer": "Tinc tres amigues ací.",
           "id": "enllac-1",
-          "minimal": false
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 4.2.2"
+        },
+        {
+          "items": [
+            [
+              "roig encés",
+              "[ˈrɔdʒ enˈses]",
+              "roig encés"
+            ],
+            [
+              "roig",
+              "[rɔtʃ]",
+              "roig, sol"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "On sona [dʒ] la -ig de roig?",
+            "es": "¿Dónde suena [dʒ] la -ig de roig?",
+            "en": "Where is the -ig in roig [dʒ]?"
+          },
+          "hint": {
+            "va": "Sola o davant de pausa, -ig sona [tʃ]. Davant de vocal es fa sonora: [dʒ].",
+            "es": "Sola o ante pausa, -ig suena [tʃ]. Ante vocal se hace sonora: [dʒ].",
+            "en": "Alone or before a pause, -ig is [tʃ]. Before a vowel it is voiced: [dʒ]."
+          },
+          "transfer": "El roig encés destaca.",
+          "id": "enllac-2",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 4.2.2"
+        },
+        {
+          "items": [
+            [
+              "peix al forn",
+              "[ˈpejʒ al ˈfoɾn]",
+              "peix al forn"
+            ],
+            [
+              "peix fregit",
+              "[ˈpejʃ fɾeˈdʒit]",
+              "peix fregit"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "En quin plat la ix sona [ʒ]?",
+            "es": "¿En qué plato la ix suena [ʒ]?",
+            "en": "In which dish is ix [ʒ]?"
+          },
+          "hint": {
+            "va": "Ací apareix la [ʒ]: és una [ʃ] amb vibració. Davant de f, que és sorda, no vibra.",
+            "es": "Aquí aparece la [ʒ]: es una [ʃ] con vibración. Ante f, que es sorda, no vibra.",
+            "en": "Here [ʒ] appears: a voiced [ʃ]. Before voiceless f there is no voicing."
+          },
+          "transfer": "Vull peix al forn.",
+          "id": "enllac-3",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 4.2.2"
+        },
+        {
+          "items": [
+            [
+              "mig any",
+              "[ˈmidʒ ˈaɲ]",
+              "mig any"
+            ],
+            [
+              "mig quilo",
+              "[ˈmitʃ ˈkilo]",
+              "mig quilo"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "En quina expressió la -ig es manté sorda?",
+            "es": "¿En qué expresión la -ig se mantiene sorda?",
+            "en": "In which phrase does -ig stay voiceless?"
+          },
+          "hint": {
+            "va": "La q és sorda i no fa vibrar la consonant anterior. La vocal de any, sí.",
+            "es": "La q es sorda y no hace vibrar la consonante anterior. La vocal de any, sí.",
+            "en": "Voiceless q does not trigger voicing. The vowel in any does."
+          },
+          "transfer": "Compra mig quilo cada mig any.",
+          "id": "enllac-4",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 4.2.2"
         }
       ],
       "practiceWord": "dos‿amics"
     },
     {
-      "id": "parlars",
+      "id": "contacte",
       "title": {
-        "va": "Parla local",
-        "es": "Habla local",
-        "en": "Local varieties"
+        "va": "Paraules que es toquen",
+        "es": "Palabras que se tocan",
+        "en": "Words in contact"
       },
       "objective": {
-        "va": "Explora la diversitat de parlars. La producció dels trets locals és opcional.",
-        "es": "Explora la diversidad de hablas. Producir los rasgos locales es opcional.",
-        "en": "Explore regional speech. Producing local features is optional."
+        "va": "Enllaça vocals i consonants sense perdre les que han de sonar.",
+        "es": "Enlaza vocales y consonantes sin perder las que deben sonar.",
+        "en": "Link vowels and consonants without losing the ones that must sound."
       },
       "hint": {
-        "va": "Escolta què canvia entre veus i què es manté en el significat quan hi haja mostres documentades.",
-        "es": "Escucha qué cambia entre voces y qué se mantiene en el significado cuando haya grabaciones documentadas.",
-        "en": "When documented recordings are available, notice what changes between voices and what keeps the same meaning."
+        "va": "Llig el grup com si fora una sola paraula. Després comprova que no t’has menjat cap consonant.",
+        "es": "Lee el grupo como si fuera una sola palabra. Después comprueba que no te has comido ninguna consonante.",
+        "en": "Read the group as one word. Then check that no consonant went missing."
+      },
+      "words": [
+        "una‿escala",
+        "mitja‿hora",
+        "onze‿anys",
+        "no ho sé",
+        "club d’amics",
+        "quant és",
+        "portar-li"
+      ],
+      "phrases": [
+        "Puja per una escala.",
+        "No ho sé.",
+        "Falta mitja hora.",
+        "Has de portar-li la llista."
+      ],
+      "focus": "V+V · [p]→[b]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "una escala",
+              "[ˌunasˈkala]",
+              "unascala"
+            ],
+            [
+              "una | escala",
+              "[ˈuna esˈkala]",
+              "una … escala"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com sona una escala en la parla fluida?",
+            "es": "¿Cómo suena una escala en el habla fluida?",
+            "en": "How does una escala sound in fluent speech?"
+          },
+          "hint": {
+            "va": "Les dos vocals àtones en contacte es reduïxen a una. Igual en onze anys i mitja hora.",
+            "es": "Las dos vocales átonas en contacto se reducen a una. Igual en onze anys y mitja hora.",
+            "en": "Two unstressed vowels in contact merge into one, as in onze anys and mitja hora."
+          },
+          "transfer": "Puja per una escala.",
+          "id": "contacte-1",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 4.1"
+        },
+        {
+          "items": [
+            [
+              "no ho sé",
+              "[now ˈse]",
+              "2 síl·labes"
+            ],
+            [
+              "no ho sé",
+              "[no o ˈse]",
+              "3 síl·labes"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quantes síl·labes té no ho sé dit de seguida?",
+            "es": "¿Cuántas sílabas tiene no ho sé dicho de corrido?",
+            "en": "How many syllables does fluent no ho sé have?"
+          },
+          "hint": {
+            "va": "No i ho es fonen en una sola síl·laba: [now].",
+            "es": "No y ho se funden en una sola sílaba: [now].",
+            "en": "No and ho merge into one syllable: [now]."
+          },
+          "transfer": "No ho sé i no hi ha res.",
+          "id": "contacte-2",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 4.1"
+        },
+        {
+          "items": [
+            [
+              "club d’amics",
+              "[klub]",
+              "club d’amics"
+            ],
+            [
+              "club animat",
+              "[klup]",
+              "club animat"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "On sona [b] la b final de club?",
+            "es": "¿Dónde suena [b] la b final de club?",
+            "en": "Where is the final b of club [b]?"
+          },
+          "hint": {
+            "va": "Les oclusives finals només es fan sonores davant de consonant sonora. Davant de vocal seguixen sordes, al contrari que les esses.",
+            "es": "Las oclusivas finales solo se hacen sonoras ante consonante sonora. Ante vocal siguen sordas, al revés que las eses.",
+            "en": "Final stops voice only before a voiced consonant. Before a vowel they stay voiceless, unlike s."
+          },
+          "transfer": "És un club d’amics.",
+          "id": "contacte-3",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 4.2.1"
+        },
+        {
+          "items": [
+            [
+              "quant és",
+              "[ˈkwant ˈes]",
+              "quant és"
+            ],
+            [
+              "quant és",
+              "[ˈkwan ˈes]",
+              "quan és"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com es pronuncia quant és en l’estàndard?",
+            "es": "¿Cómo se pronuncia quant és en el estándar?",
+            "en": "How is quant és said in the standard?"
+          },
+          "hint": {
+            "va": "Davant de vocal, la t final ha de sonar. Si la perds, pareix quan és.",
+            "es": "Ante vocal, la t final debe sonar. Si la pierdes, parece quan és.",
+            "en": "Before a vowel the final t must sound. Without it, you hear quan és."
+          },
+          "transfer": "Quant és tot?",
+          "id": "contacte-4",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 4.2.1"
+        },
+        {
+          "items": [
+            [
+              "portar-li",
+              "[poɾˈtaɾli]",
+              "portar-li"
+            ],
+            [
+              "portar-li",
+              "[poɾˈtali]",
+              "portà-li"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Què fa la r de portar davant de li?",
+            "es": "¿Qué hace la r de portar ante li?",
+            "en": "What happens to the r of portar before li?"
+          },
+          "hint": {
+            "va": "La r de l’infinitiu sona davant del pronom: portar-li, canviar-lo.",
+            "es": "La r del infinitivo suena ante el pronombre: portar-li, canviar-lo.",
+            "en": "Keep the infinitive r before a pronoun: portar-li, canviar-lo."
+          },
+          "transfer": "Has de portar-li la llista.",
+          "id": "contacte-5",
+          "minimal": false,
+          "avl": "n",
+          "ref": "EOV 4.2.3"
+        }
+      ],
+      "practiceWord": "una‿escala"
+    },
+    {
+      "id": "dubtes",
+      "title": {
+        "va": "Dubtes freqüents",
+        "es": "Dudas frecuentes",
+        "en": "Common doubts"
+      },
+      "objective": {
+        "va": "Resol paraules que no sonen com s’escriuen.",
+        "es": "Resuelve palabras que no suenan como se escriben.",
+        "en": "Sort out words that do not sound as spelled."
+      },
+      "hint": {
+        "va": "En moltes d’estes paraules hi ha més d’una pronúncia pròpia. Tria’n una i mantín-la.",
+        "es": "En muchas de estas palabras hay más de una pronunciación propia. Elige una y mantenla.",
+        "en": "Many of these words have more than one standard form. Pick one and stay with it."
+      },
+      "words": [
+        "arbre",
+        "prendre",
+        "perdre",
+        "diners",
+        "llençol",
+        "lleuger",
+        "sencer",
+        "Josep",
+        "Joan",
+        "escala",
+        "Vicentet"
+      ],
+      "phrases": [
+        "L’arbre fa ombra.",
+        "Josep ha de prendre el llençol de Vicentet.",
+        "Joan ha perdut els diners sencers."
+      ],
+      "focus": "(r) · e~a · o→[u]",
+      "review": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "ipa": null
+      },
+      "kind": "model",
+      "sources": [
+        "gnv",
+        "oral",
+        "estil"
+      ],
+      "variety": null,
+      "locality": null,
+      "investigation": [],
+      "samples": [],
+      "questions": [],
+      "acceptedVariants": [],
+      "estimatedMinutes": "3–5",
+      "stress": {},
+      "bank": [
+        {
+          "items": [
+            [
+              "prendre",
+              "[ˈpendɾe]",
+              "pendre"
+            ],
+            [
+              "prendre",
+              "[ˈpɾendɾe]",
+              "prendre"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Quina pronúncia de prendre recull l’AVL com a pròpia?",
+            "es": "¿Qué pronunciación de prendre recoge la AVL como propia?",
+            "en": "Which prendre does the AVL give as standard?"
+          },
+          "hint": {
+            "va": "La primera r s’escriu però no sona. Passa igual en els compostos: emprendre, sorprendre.",
+            "es": "La primera r se escribe pero no suena. Pasa igual en los compuestos: emprendre, sorprendre.",
+            "en": "The first r is written but silent, as in emprendre and sorprendre."
+          },
+          "transfer": "Vaig a prendre un café.",
+          "id": "dubtes-1",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 3.2.6.1"
+        },
+        {
+          "items": [
+            [
+              "arbre",
+              "[ˈaɾbɾe] o [ˈabɾe]",
+              "arbre o abre"
+            ],
+            [
+              "arbre",
+              "[ˈaɾbɾe]",
+              "només arbre"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com es pot dir arbre en l’estàndard?",
+            "es": "¿Cómo se puede decir arbre en el estándar?",
+            "en": "How can arbre be said in the standard?"
+          },
+          "hint": {
+            "va": "La primera r pot sonar o no. També en marbre, perdre, diners i dimarts.",
+            "es": "La primera r puede sonar o no. También en marbre, perdre, diners y dimarts.",
+            "en": "The first r is optional, as in marbre, perdre, diners and dimarts."
+          },
+          "transfer": "L’arbre fa ombra.",
+          "id": "dubtes-2",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 3.2.6.1"
+        },
+        {
+          "items": [
+            [
+              "llençol",
+              "[ʎenˈsɔl] o [ʎanˈsɔl]",
+              "llençol o llançol"
+            ],
+            [
+              "llençol",
+              "[ʎenˈsɔl]",
+              "només llençol"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com pot sonar la primera vocal de llençol?",
+            "es": "¿Cómo puede sonar la primera vocal de llençol?",
+            "en": "How can the first vowel of llençol sound?"
+          },
+          "hint": {
+            "va": "La e àtona pot sonar [e] o [a]. També en lleuger, sencer, terròs i albergina.",
+            "es": "La e átona puede sonar [e] o [a]. También en lleuger, sencer, terròs y albergina.",
+            "en": "Unstressed e can be [e] or [a], as in lleuger, sencer, terròs and albergina."
+          },
+          "transfer": "El llençol és blanc.",
+          "id": "dubtes-3",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 2.2.3.1"
+        },
+        {
+          "items": [
+            [
+              "Josep",
+              "[dʒuˈzɛp]",
+              "Jusep, amb s sonora"
+            ],
+            [
+              "Josep",
+              "[dʒoˈsep]",
+              "Josep, amb s sorda"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com sona Josep en l’estàndard valencià?",
+            "es": "¿Cómo suena Josep en el estándar valenciano?",
+            "en": "How does Josep sound in standard Valencian?"
+          },
+          "hint": {
+            "va": "La o sona [u], la s vibra i la e és oberta. En Joan, la o també sona [u].",
+            "es": "La o suena [u], la s vibra y la e es abierta. En Joan, la o también suena [u].",
+            "en": "The o is [u], s is voiced and e is open. The o of Joan is [u] too."
+          },
+          "transfer": "Josep i Joan són amics.",
+          "id": "dubtes-4",
+          "minimal": false,
+          "avl": "p",
+          "ref": "EOV 2.2.3.1"
+        },
+        {
+          "items": [
+            [
+              "escala",
+              "[esˈkala] o [asˈkala]",
+              "escala o ascala"
+            ],
+            [
+              "escala",
+              "[esˈkala]",
+              "només escala"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "Com pot començar escala quan va sola?",
+            "es": "¿Cómo puede empezar escala cuando va sola?",
+            "en": "How can escala begin on its own?"
+          },
+          "hint": {
+            "va": "L’AVL admet [e] i [a] en paraules que comencen per en-, em- i es-, com encendre o estimar. Escala no ix citada pel nom: hi apliquem la regla general.",
+            "es": "La AVL admite [e] y [a] en palabras que empiezan por en-, em- y es-, como encendre o estimar. Escala no aparece citada: aplicamos la regla general.",
+            "en": "The AVL accepts [e] and [a] in words starting en-, em- and es-, like encendre or estimar. Escala is not named: we apply the general rule."
+          },
+          "transfer": "L’escala és alta.",
+          "id": "dubtes-5",
+          "minimal": false,
+          "avl": "e",
+          "ref": "Llibre d’estil"
+        },
+        {
+          "items": [
+            [
+              "Vicentet",
+              "[visenˈtet]",
+              "vicenTET"
+            ],
+            [
+              "Vicentet",
+              "[viˈsentet]",
+              "viCENtet"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "On va la força en Vicentet?",
+            "es": "¿Dónde va la fuerza en Vicentet?",
+            "en": "Where is the stress in Vicentet?"
+          },
+          "hint": {
+            "va": "El diminutiu porta la força a -tet i la c sona [s]. En la parla espontània també es pot sentir [a] en la segona síl·laba: ho tenim pendent de documentar.",
+            "es": "El diminutivo lleva la fuerza a -tet y la c suena [s]. En el habla espontánea también puede oírse [a] en la segunda sílaba: está pendiente de documentar.",
+            "en": "The diminutive moves stress to -tet and c is [s]. You may also hear [a] in the second syllable: we have yet to document it."
+          },
+          "transfer": "Vicentet puja a l’escala.",
+          "id": "dubtes-6",
+          "minimal": false,
+          "avl": "",
+          "ref": "Pendent de documentar"
+        }
+      ],
+      "practiceWord": "arbre"
+    },
+    {
+      "id": "parlars",
+      "title": {
+        "va": "Harmonies i parlars",
+        "es": "Armonías y hablas",
+        "en": "Vowel harmony and local speech"
+      },
+      "objective": {
+        "va": "Reconeix trets locals. Produir-los és opcional.",
+        "es": "Reconoce rasgos locales. Producirlos es opcional.",
+        "en": "Recognise local features. Producing them is optional."
+      },
+      "hint": {
+        "va": "En l’harmonia, la a final copia la vocal oberta de la síl·laba forta.",
+        "es": "En la armonía, la a final copia la vocal abierta de la sílaba fuerte.",
+        "en": "In vowel harmony, final a copies the open vowel of the stressed syllable."
       },
       "words": [
         "terra",
-        "pilota"
+        "serra",
+        "tela",
+        "pilota",
+        "vora",
+        "caixa"
       ],
       "phrases": [
-        "La pilota és a terra."
+        "La pilota és a terra.",
+        "La tela és a la vora de la serra."
       ],
-      "focus": null,
+      "focus": "[ɛ…ɛ] · [ɔ…ɔ]",
       "review": {
         "status": "pending",
         "reviewer": null,
@@ -525,6 +1948,7 @@
       "sources": [
         "gnv",
         "oral",
+        "estil",
         "harmonia"
       ],
       "variety": null,
@@ -565,7 +1989,9 @@
           },
           "transfer": "La terra està humida.",
           "id": "parlars-1",
-          "minimal": false
+          "minimal": false,
+          "avl": "a",
+          "ref": "EOV 2.2.3.2"
         },
         {
           "items": [
@@ -593,15 +2019,186 @@
           },
           "transfer": "La pilota és a terra.",
           "id": "parlars-2",
-          "minimal": false
+          "minimal": false,
+          "avl": "a",
+          "ref": "EOV 2.2.3.2"
+        },
+        {
+          "items": [
+            [
+              "harmonia",
+              "[ˈtɛlɛ]",
+              "on és natural"
+            ],
+            [
+              "harmonia",
+              "[ˈtɛlɛ]",
+              "a tot arreu"
+            ]
+          ],
+          "answer": 0,
+          "prompt": {
+            "va": "On és acceptable l’harmonia vocàlica segons l’AVL?",
+            "es": "¿Dónde es aceptable la armonía vocálica según la AVL?",
+            "en": "Where does the AVL accept vowel harmony?"
+          },
+          "hint": {
+            "va": "És acceptable en els territoris on és pròpia. Si aprens valencià, no cal que la imites: reconéixer-la ja t’ajuda a entendre la gent.",
+            "es": "Es aceptable en los territorios donde es propia. Si aprendes valenciano, no hace falta que la imites: reconocerla ya te ayuda a entender a la gente.",
+            "en": "It is accepted where it is native. As a learner you need not imitate it: recognising it already helps you understand people."
+          },
+          "transfer": "La tela és nova.",
+          "id": "parlars-3",
+          "minimal": false,
+          "avl": "a",
+          "ref": "EOV 2.2.3.2"
+        },
+        {
+          "items": [
+            [
+              "caixa",
+              "[ˈkajʃa]",
+              "caixa, amb i"
+            ],
+            [
+              "caixa",
+              "[ˈkaʃa]",
+              "caixa, sense i"
+            ]
+          ],
+          "answer": 1,
+          "prompt": {
+            "va": "Quina és la variant local?",
+            "es": "¿Cuál es la variante local?",
+            "en": "Which one is the local variant?"
+          },
+          "hint": {
+            "va": "En alguns parlars la i del grup ix no sona. És acceptable on és natural.",
+            "es": "En algunas hablas la i del grupo ix no suena. Es aceptable donde es natural.",
+            "en": "In some varieties the i of ix is silent. It is accepted where it is native."
+          },
+          "transfer": "Abaixa la caixa.",
+          "id": "parlars-4",
+          "minimal": false,
+          "avl": "a",
+          "ref": "EOV 2.2.3.2"
         }
+      ],
+      "practiceWord": "pilota"
+    }
+  ],
+  "families": [
+    {
+      "id": "mod-vocals",
+      "title": {
+        "va": "Vocals obertes i tancades",
+        "es": "Vocales abiertas y cerradas",
+        "en": "Open and close vowels"
+      },
+      "art": "boca",
+      "lessons": [
+        "vocals",
+        "vocals-o"
+      ]
+    },
+    {
+      "id": "mod-consonants",
+      "title": {
+        "va": "Consonants sonores i sordes",
+        "es": "Consonantes sonoras y sordas",
+        "en": "Voiced and voiceless consonants"
+      },
+      "art": "orella",
+      "lessons": [
+        "sonoritat",
+        "labials"
+      ]
+    },
+    {
+      "id": "mod-palatals",
+      "title": {
+        "va": "TJ/TG, LL i I",
+        "es": "TJ/TG, LL e I",
+        "en": "TJ/TG, LL and I"
+      },
+      "art": "bafarada",
+      "lessons": [
+        "africades",
+        "palatals",
+        "ela"
+      ]
+    },
+    {
+      "id": "mod-enllac",
+      "title": {
+        "va": "Parla enllaçada",
+        "es": "Habla encadenada",
+        "en": "Connected speech"
+      },
+      "art": "cadena",
+      "lessons": [
+        "enllac",
+        "contacte"
+      ]
+    },
+    {
+      "id": "mod-parla",
+      "title": {
+        "va": "Parla local",
+        "es": "Habla local",
+        "en": "Local varieties"
+      },
+      "art": "palmeres",
+      "lessons": [
+        "dubtes",
+        "parlars"
       ],
       "subtitle": {
         "va": "Marina Baixa i altres",
         "es": "Marina Baixa y otras",
         "en": "Marina Baixa and beyond"
-      },
-      "practiceWord": "pilota"
+      }
     }
-  ]
+  ],
+  "itineraries": {
+    "es": [
+      "vocals",
+      "sonoritat",
+      "palatals",
+      "vocals-o",
+      "africades",
+      "ela",
+      "enllac",
+      "labials",
+      "contacte",
+      "dubtes",
+      "parlars"
+    ],
+    "other": [
+      "palatals",
+      "vocals",
+      "sonoritat",
+      "africades",
+      "vocals-o",
+      "enllac",
+      "ela",
+      "labials",
+      "contacte",
+      "dubtes",
+      "parlars"
+    ],
+    "va": [
+      "dubtes",
+      "enllac",
+      "contacte",
+      "sonoritat",
+      "africades",
+      "ela",
+      "vocals",
+      "vocals-o",
+      "palatals",
+      "labials",
+      "parlars"
+    ]
+  }
 }

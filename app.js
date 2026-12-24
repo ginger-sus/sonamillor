@@ -62,14 +62,15 @@ function render() {
   document.documentElement.dataset.motion = String(state.motion);
   document.title = translate('title', state.lang);
   $('#skip').textContent = translate('skip', state.lang);
-  const section = {'':'home', home:'home', reptes:'reptes', diagnose:'reptes', practice:'practice', sheet:'practice', perfil:'perfil', discover:'home'}[page] ;
-  document.body.dataset.page = page && page !== 'home' ? (id && page === 'practice' || page === 'reptes' ? 'run' : page) : 'home';
+  const section = {'':'home', home:'home', reptes:'reptes', diagnose:'reptes', practice:'practice', mod:'practice', sheet:'practice', perfil:'perfil', discover:'home'}[page] ;
+  document.body.dataset.page = page && page !== 'home' ? (id && page === 'practice' || page === 'reptes' ? 'run' : page === 'mod' ? 'practice' : page) : 'home';
   $('#nav').setAttribute('aria-label', translate('mainNav', state.lang));
   $('#nav').innerHTML = [['home','home'],['reptes','challenges'],['practice','path'],['perfil','profile']].map(([key,label]) =>
     `<a href="#${key}" id="nav-${key}" ${section === key ? 'aria-current="page"' : ''}>${icon(key)}<span>${t(label)}</span></a>`).join('');
   const selected = catalogue?.lessons.find(lesson => lesson.id === id);
   const screens = {
     practice: () => selected ? exercise() : modules(),
+    mod: () => family(id),
     sheet: () => selected ? practice(selected) : modules(),
     reptes: exercise,
     progress,
@@ -92,8 +93,7 @@ const shortcutIcons = {
   soundChallenge: '<path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>'
 };
 function home() {
-  const next = catalogue.lessons.find(lesson => lesson.id === (state.last ?? state.preferred)) ??
-    catalogue.lessons.find(approved) ?? catalogue.lessons[0];
+  const next = nextLesson();
   const shortcuts = [
     ['pronounce', lessonLink(next)],
     ['journey', 'practice'],
@@ -109,7 +109,7 @@ function home() {
         <h1 class="visually-hidden">SonaMillor · ${t('heroListen')} ${t('heroSpeak')}</h1>
         <img src="./imatges/logotip.webp" width="960" height="640" alt="">
       </div>
-      <a class="hero-start" href="#${lessonLink(next)}"><span aria-hidden="true"></span>${t(state.last ? 'resume' : 'start')}</a>
+      <a class="hero-start" href="#${lessonLink(next)}"><span aria-hidden="true"></span>${t('start')}</a>
     </div>
     <nav class="hero-shortcuts" aria-label="${t('homeActions')}">
       ${shortcuts.map(([label,route]) => `<a href="#${route}" class="shortcut shortcut-${label}">
@@ -128,7 +128,7 @@ function discover() {
         <p>${ui(place.descripcio)}</p>
         <a href="${place.font}" target="_blank" rel="noopener noreferrer">${t('placeSource')} <span lang="ca-valencia">· ${place.nom}</span></a></div>
       </article>`).join('')}</div>
-    <div class="actions">${nav('practice','practice/parlars','secondary')}${nav('home','home','secondary')}</div>`;
+    <div class="actions">${nav('practice','mod/mod-parla','secondary')}${nav('home','home','secondary')}</div>`;
 }
 function diagnose() {
   const playable = catalogue.lessons.find(lesson => approved(lesson) && lesson.questions.some(q => q.diagnostic));
@@ -157,7 +157,18 @@ const icons = {
   bars: '<path d="M3 12.500h4.500v9H3zM11 7.500h4.500v14H11zM19 2.500h4.500v19H19z"/>'
 };
 const icon = name => `<svg class="icon" viewBox="0 0 26 24" aria-hidden="true">${icons[name]}</svg>`;
-const art = {vocals:'boca', sonoritat:'orella', palatals:'bafarada', enllac:'cadena', parlars:'palmeres'};
+const lessonById = id => catalogue.lessons.find(lesson => lesson.id === id);
+const familyOf = lesson => catalogue.families.find(entry => entry.lessons.includes(lesson.id));
+const artOf = lesson => familyOf(lesson)?.art ?? 'boca';
+/* L’itinerari ordena les lliçons segons la llengua de partida. */
+const profileKey = () => state.first === 'va' ? 'va' : ['en','other'].includes(state.first) ? 'other' : 'es';
+const orderedLessons = () => catalogue.itineraries[profileKey()].map(lessonById).filter(Boolean);
+const finished = lesson => stars(lesson).every(Boolean);
+function nextLesson() {
+  const order = orderedLessons();
+  const pending = [state.last,state.preferred].map(id => order.find(lesson => lesson.id === id)).find(lesson => lesson && !finished(lesson));
+  return pending ?? order.find(lesson => !finished(lesson)) ?? order[0];
+}
 
 /* Les estrelles compten activitats fetes. No puntuen la pronunciació. */
 const stars = lesson => [
@@ -166,8 +177,9 @@ const stars = lesson => [
   Boolean(state.completed[lesson.id])
 ];
 const starPath = 'M12 1.800l3.100 6.300 7 1-5 4.900 1.200 6.900L12 17.600l-6.300 3.300 1.200-6.900-5-4.900 7-1z';
-function starRow(lesson) {
-  const count = stars(lesson).filter(Boolean).length;
+const starCount = lessons => Math.floor(lessons.reduce((sum,lesson) => sum + stars(lesson).filter(Boolean).length, 0) / lessons.length);
+function starRow(...lessons) {
+  const count = starCount(lessons);
   return `<span class="stars"><span class="visually-hidden">${count} ${t('starsOf')}</span>${[0,1,2].map(i =>
     `<svg viewBox="0 0 24 23" aria-hidden="true" class="${i < count ? 'on' : ''}"><path d="${starPath}"/></svg>`).join('')}</span>`;
 }
@@ -185,12 +197,34 @@ function portrait(next) {
     <a class="place" href="#discover" lang="ca-valencia"><strong>${portada.nom}</strong> · ${portada.comarca}</a>
   </section>`;
 }
-const modules = () => `<div class="path-head"><img src="./imatges/mapa.webp" alt=""><h1>${t('pathTitle1')}<br>${t('pathTitle2')}</h1></div>
-  <ol class="path">${catalogue.lessons.map((lesson,i) => `<li class="module m${i + 1}"><a href="#${lessonLink(lesson)}">
+const pathHead = title => `<div class="path-head"><img src="./imatges/mapa.webp" alt=""><h1>${title}</h1></div>`;
+function modules() {
+  const next = nextLesson();
+  return `${pathHead(t('pathTitle1') + '<br>' + t('pathTitle2'))}
+  <ol class="path">${catalogue.families.map((entry,i) => `<li class="module m${i + 1}"><a href="#mod/${entry.id}">
     <span class="number" aria-hidden="true">${i + 1}</span>
-    <span class="module-text"><strong>${ui(lesson.title)}</strong>${lesson.subtitle ? `<small>${ui(lesson.subtitle)}</small>` : ''}${starRow(lesson)}</span>
-    <img src="./imatges/${art[lesson.id] ?? 'boca'}.webp" alt=""></a></li>`).join('')}</ol>
+    <span class="module-text"><strong>${ui(entry.title)}</strong>${entry.subtitle ? `<small>${ui(entry.subtitle)}</small>` : ''}${starRow(...entry.lessons.map(lessonById))}</span>
+    <img src="./imatges/${entry.art}.webp" alt=""></a></li>`).join('')}</ol>
+  <section class="route"><h2 id="route-title">${t('profileTitle')}</h2>
+    <div class="profiles" role="group" aria-labelledby="route-title">${['es','other','va'].map(key =>
+      `<button type="button" id="profile-${key}" data-action="profile" data-value="${key}" aria-pressed="${profileKey() === key}">${t('profile-' + key)}</button>`).join('')}</div>
+    <p>${t('why-' + profileKey())}</p>
+    <a class="next-up" href="#${lessonLink(next)}"><span>${t('nextUp')}</span><strong>${ui(next.title)}</strong>${icon('forward')}</a>
+    <details><summary>${t('fullOrder')}</summary><ol class="order">${orderedLessons().map(lesson =>
+      `<li><a href="#${lessonLink(lesson)}">${ui(lesson.title)}</a>${finished(lesson) ? ` <span class="done">${t('doneShort')}</span>` : ''}</li>`).join('')}</ol></details>
+  </section>
   <p class="small">${t('starsHelp')}</p>`;
+}
+function family(id) {
+  const index = catalogue.families.findIndex(entry => entry.id === id);
+  const entry = catalogue.families[index];
+  if (!entry) return modules();
+  return `<div class="run-head"><a class="back" href="#practice" aria-label="${t('back')}">${icon('back')}</a><h1>${ui(entry.title)}</h1></div>
+  <ol class="path lessons">${entry.lessons.map(lessonById).map((lesson,i) => `<li class="module m${index + 1}"><a href="#${lessonLink(lesson)}">
+    <span class="number" aria-hidden="true">${i + 1}</span>
+    <span class="module-text"><strong>${ui(lesson.title)}</strong><small>${ui(lesson.objective)}</small>${starRow(lesson)}</span></a></li>`).join('')}</ol>
+  <img class="family-art" src="./imatges/${entry.art}.webp" alt="">`;
+}
 
 /* Un recorregut és una seqüència de preguntes i pràctiques en veu alta. */
 let run = null;
@@ -217,6 +251,7 @@ function startRun(page) {
   /* Quan hi haja preses aprovades amb bank «<id>-A» i «<id>-B», la pregunta passa a ser d’escolta. */
   for (const step of run.steps) {
     if (step.kind !== 'question') continue;
+    step.order = Math.random() < .5 ? [0,1] : [1,0];
     const clips = ['A','B'].map(side => step.lesson.review.status === 'approved' &&
       step.lesson.samples.find(sample => sample.bank === step.q.id + '-' + side && usableSample(sample)));
     step.answer = clips.every(Boolean) ? Math.floor(Math.random() * 2) : step.q.answer;
@@ -231,7 +266,7 @@ function exercise() {
   const title = step.kind === 'voice' ? t('practiseCompare') : ui(step.lesson.title);
   const total = run.steps.length;
   return `<div class="run">
-    <div class="run-head"><a class="back" id="run-back" href="#${run.challenge ? 'home' : 'practice'}" aria-label="${t('back')}">${icon('back')}</a><h1>${title}</h1></div>
+    <div class="run-head"><a class="back" id="run-back" href="#${run.challenge ? 'home' : 'mod/' + familyOf(activeLesson).id}" aria-label="${t('back')}">${icon('back')}</a><h1>${title}</h1></div>
     <div class="steps"><progress max="${total}" value="${run.i + 1}" aria-label="${t('step')} ${run.i + 1}/${total}"></progress><span aria-hidden="true">${run.i + 1}/${total}</span></div>
     ${step.kind === 'voice' ? voiceStep(step) : questionStep(step)}
   </div>`;
@@ -249,13 +284,14 @@ function questionStep(step) {
       <button type="button" class="speaker" data-action="play-item" aria-label="${t(sound ? 'audio' : 'pendingAudio')}" ${sound ? '' : 'disabled'}>${icon('speaker')}</button>
       ${idleWave('blue')}${sound ? '' : `<span class="soon">${t('pendingAudio')}</span>`}
     </div>
-    <div class="choices">${q.items.map(([word,ipa,context],i) => {
+    <div class="choices">${step.order.map((i,place) => {
+      const [word,ipa,context] = q.items[i];
       const reveal = answered || sound;
       const mark = !answered ? '' : i === answer && right ? 'right' : i === picked ? 'wrong' : '';
-      return `<button type="button" id="choice-${i}" data-action="choose" data-value="${i}" class="choice c${i} ${mark} ${context.length > 6 ? 'long' : ''}" ${answered ? 'disabled' : ''} lang="ca-valencia">
+      return `<button type="button" id="choice-${place}" data-action="choose" data-value="${i}" class="choice c${place} ${mark} ${context.length > 6 ? 'long' : ''}" ${answered ? 'disabled' : ''} lang="ca-valencia">
         <strong>${escape(context)}</strong>${reveal ? `<span class="ipa">${context === word ? '' : escape(word) + ' '}${escape(ipa)}</span>` : ''}</button>`;
     }).join('')}</div>
-    <div class="tip"><img src="./imatges/pista.webp" alt=""><div><h3>${t('tip')}</h3><p id="feedback" tabindex="-1" role="status">${answered ? `<strong>${t(right ? 'check' : 'notYet')}</strong> ` : ''}<span lang="${language[state.help]}">${help(tip)}</span></p></div></div>
+    <div class="tip"><img src="./imatges/pista.webp" alt=""><div><h3>${t('tip')}</h3><p id="feedback" tabindex="-1" role="status">${answered ? `<strong>${t(right ? 'check' : 'notYet')}</strong> ` : ''}<span lang="${language[state.help]}">${help(tip)}</span>${answered && q.avl !== undefined ? `<small class="avl">${q.avl ? t('avl-' + q.avl) : ''}${q.avl ? ' · ' : ''}${escape(q.ref).replace('EOV ', t('oralStandard') + ', § ')}</small>` : ''}</p></div></div>
     <div class="run-actions">${button('retry','again',`id="again" ${answered && !right ? '' : 'disabled'}`,'outline')}
     ${nextButton(answered)}</div>
     <audio id="player" hidden></audio>`;
@@ -266,7 +302,7 @@ function voiceStep(step) {
     lesson.samples.find(sample => sample.role !== 'quiz' && usableSample(sample) && sample.transcript === text);
   step.sound = reference || null;
   return `<div class="say"><div class="bubble ${phrase ? 'phrase' : ''}"><p>${t(phrase ? 'repeatPhrase' : 'repeatWord')}</p><strong lang="ca-valencia">${escape(text)}</strong></div>
-      <img src="./imatges/${step.image ?? art[lesson.id] ?? 'boca'}.webp" alt=""></div>
+      <img src="./imatges/${step.image ?? artOf(lesson)}.webp" alt=""></div>
     <div class="track reference"><button type="button" data-action="play-item" aria-label="${t('audio')}: ${t('reference')}" ${reference ? '' : 'disabled'}>${icon('play')}</button>
       <span>${t('reference')}</span>${idleWave('blue')}${reference ? '' : `<small>${t('pendingShort')}</small>`}</div>
     <div class="track mine"><button type="button" data-action="play-take" aria-label="${t('audio')}: ${t('yourTake')}" ${attemptURL ? '' : 'disabled'}>${icon('play')}</button>
@@ -438,8 +474,8 @@ function progress() {
   const total = catalogue.lessons.length * 3;
   const got = catalogue.lessons.reduce((sum,lesson) => sum + stars(lesson).filter(Boolean).length, 0);
   const pct = Math.round(got / total * 100);
-  const by = id => stars(catalogue.lessons.find(lesson => lesson.id === id)).every(Boolean);
-  const done = [catalogue.lessons.some(lesson => stars(lesson)[0]), catalogue.lessons.some(lesson => stars(lesson)[1]), by('palatals'), by('parlars')];
+  const by = id => catalogue.families.find(entry => entry.id === id).lessons.map(lessonById).every(finished);
+  const done = [catalogue.lessons.some(lesson => stars(lesson)[0]), catalogue.lessons.some(lesson => stars(lesson)[1]), by('mod-palatals'), by('mod-parla')];
   return `<div class="progress-head"><img src="./imatges/crono.webp" alt=""><h1>${t('yourProgress')}</h1></div>
   <div class="ring"><svg viewBox="0 0 240 150" aria-hidden="true">
       <g fill="#ffc21a"><path d="M6 34q-6-9 4-11 17 3 27 20 2 6-4 4zM33 14q0-9 8-5 10 9 12 20-1 6-6 2zM9 66q-3-7 5-8 11-1 17 3 4 4-1 6-11 4-21-1zM6 100q-3-9 9-13 13-4 20-3 5 3 1 8-12 12-24 14-5 0-6-6zM32 104q0-7 6-9 5 0 3 6-4 7-9 3z"/>
@@ -450,8 +486,8 @@ function progress() {
     </svg><img class="crown" src="./imatges/corona.webp" alt="">
     <p><strong>${pct}%</strong><span>${t('global')}</span></p></div>
   <section class="level"><img src="./imatges/medalla.webp" alt=""><div><h2>${t('level')} ${1 + Math.floor(got / 3)}</h2><p>${t('keepGoing')}</p></div></section>
-  <section class="achievements"><h2>${t('achievements')}</h2><div>${done.map((ok,i) =>
-    `<button type="button" data-action="achievement" data-value="${i + 1}" class="${ok ? 'on' : ''}"><img src="./imatges/h${i + 1}.webp" alt="${t(ok ? 'earned' : 'toEarn')}. ${t('ach' + (i + 1))}"></button>`).join('')}</div></section>
+  ${state.rewards ? `<section class="achievements"><h2>${t('achievements')}</h2><div>${done.map((ok,i) =>
+    `<button type="button" data-action="achievement" data-value="${i + 1}" class="${ok ? 'on' : ''}"><img src="./imatges/h${i + 1}.webp" alt="${t(ok ? 'earned' : 'toEarn')}. ${t('ach' + (i + 1))}"></button>`).join('')}</div></section>` : ''}
   <p class="small">${t('globalHelp')}</p>
   <details class="panel"><summary>${t('moreData')}</summary>
   <dl class="data">${views.map(([label,value]) => `<div><dt>${t(label)}</dt><dd>${value}</dd></div>`).join('')}</dl>
@@ -650,6 +686,13 @@ document.addEventListener('click', async event => {
   try {
     switch (action) {
       case 'achievement': say('ach' + value); break;
+      case 'profile':
+        state.first = value;
+        state.last = null;
+        state.preferred = null;
+        persist();
+        render();
+        break;
       case 'choose': choose(Number(value)); break;
       case 'again': run.picked = null; render(); $('#choice-0')?.focus(); break;
       case 'next-step': await nextStep(); break;
@@ -796,7 +839,11 @@ async function init() {
     render();
     return;
   }
-  worker?.register('./sw.js').catch(() => {});
+  /* Quan arriba una versió nova, es recarrega només fora dels exercicis. */
+  if (worker?.controller) worker.addEventListener('controllerchange', () => {
+    if (!activeLesson && !recorder && !asking) window.location.reload();
+  }, {once:true});
+  worker?.register('./sw.js',{updateViaCache:'none'}).catch(() => {});
   await route(false);
 }
 init();

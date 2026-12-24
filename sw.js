@@ -1,4 +1,4 @@
-const shell = 'pronunciacio-shell-v7';
+const shell = 'pronunciacio-shell-v8';
 const packets = 'pronunciacio-packets-v1';
 const root = new URL('./', self.location);
 const assets = [
@@ -11,7 +11,7 @@ const assets = [
   './contingut/llicons.json'
 ];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(shell).then(cache => cache.addAll(assets)));
+  event.waitUntil(caches.open(shell).then(cache => cache.addAll(assets.map(url => new Request(url,{cache:'reload'})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
