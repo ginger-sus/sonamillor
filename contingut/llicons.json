@@ -2510,15 +2510,15 @@
             "en": "Where is the stress in Vicentet?"
           },
           "hint": {
-            "va": "El diminutiu porta la força a -tet i la c sona [s]. En la parla espontània també es pot sentir [a] en la segona síl·laba: ho tenim pendent de documentar.",
-            "es": "El diminutivo lleva la fuerza a -tet y la c suena [s]. En el habla espontánea también puede oírse [a] en la segunda sílaba: está pendiente de documentar.",
-            "en": "The diminutive moves stress to -tet and c is [s]. You may also hear [a] in the second syllable: we have yet to document it."
+            "va": "El diminutiu porta la força a -tet i la c sona [s]. En la parla espontània també es pot sentir [a] en la segona síl·laba, com en el títol El virgo de Visanteta (1845).",
+            "es": "El diminutivo lleva la fuerza a -tet y la c suena [s]. En el habla espontánea también puede oírse [a] en la segunda sílaba, como en el título El virgo de Visanteta (1845).",
+            "en": "The diminutive moves stress to -tet and c is [s]. You may also hear [a] in the second syllable, as in the 1845 play El virgo de Visanteta."
           },
           "transfer": "Vicentet puja a l’escala.",
           "id": "dubtes-6",
           "minimal": false,
           "avl": "",
-          "ref": "Pendent de documentar",
+          "ref": "Bernat i Baldoví, 1845",
           "audio": "model",
           "takes": [
             {
