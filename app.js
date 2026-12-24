@@ -254,8 +254,11 @@ function startRun(page) {
     step.order = Math.random() < .5 ? [0,1] : [1,0];
     const clips = ['A','B'].map(side => step.lesson.review.status === 'approved' &&
       step.lesson.samples.find(sample => sample.bank === step.q.id + '-' + side && usableSample(sample)));
-    step.answer = clips.every(Boolean) ? Math.floor(Math.random() * 2) : step.q.answer;
-    if (clips.every(Boolean)) step.sound = clips[step.answer];
+    /* «contrast»: es pregunta què ha sonat. «model»: s’escolta la forma bona després de respondre. */
+    const listening = step.q.audio === 'contrast' && clips.every(Boolean);
+    step.answer = listening ? Math.floor(Math.random() * 2) : step.q.answer;
+    if (listening) step.sound = clips[step.answer];
+    else if (step.q.audio === 'model') step.models = clips.filter(Boolean);
   }
 }
 const idleWave = kind => `<svg class="wave ${kind}" viewBox="0 0 124 36" aria-hidden="true">${Array.from({length:18},(_,i) =>
@@ -279,10 +282,12 @@ function questionStep(step) {
   const answered = picked !== null;
   const right = picked === answer;
   const tip = answered ? q.hint : step.lesson.hint;
+  const models = step.models?.length ? step.models : null;
+  const label = sound ? null : models ? answered ? 'hearModel' : 'modelAfter' : 'pendingAudio';
   return `<div class="ask">${icon('phones')}<h2>${sound ? t('listenPick') : ui(q.prompt)}</h2></div>
     <div class="listen">
-      <button type="button" class="speaker" data-action="play-item" aria-label="${t(sound ? 'audio' : 'pendingAudio')}" ${sound ? '' : 'disabled'}>${icon('speaker')}</button>
-      ${idleWave('blue')}${sound ? '' : `<span class="soon">${t('pendingAudio')}</span>`}
+      <button type="button" class="speaker" id="speaker" data-action="play-item" aria-label="${t(label ?? 'audio')}" ${sound || models && answered ? '' : 'disabled'}>${icon('speaker')}</button>
+      ${idleWave('blue')}${label ? `<span class="soon">${t(label)}</span>` : ''}
     </div>
     <div class="choices">${step.order.map((i,place) => {
       const [word,ipa,context] = q.items[i];
@@ -638,6 +643,13 @@ async function playReference(sample) {
   try { await player.play(); heard.add(sample.id); }
   catch { if (livePlayer === player) say('playError'); }
 }
+async function playStep(step) {
+  const [first,second] = step.sound ? [step.sound] : step.models ?? [];
+  await playReference(first);
+  if (second && livePlayer) livePlayer.addEventListener('ended', () => {
+    if (run?.steps[run.i] === step) playReference(second);
+  }, {once:true});
+}
 function packet(type,id,files) {
   return new Promise(resolve => {
     const controller = worker?.controller;
@@ -701,7 +713,7 @@ document.addEventListener('click', async event => {
         persist();
         say('aloudDone');
         break;
-      case 'play-item': await playReference(run.steps[run.i].sound); break;
+      case 'play-item': await playStep(run.steps[run.i]); break;
       case 'play-take': {
         const player = $('#take');
         if (!player) break;

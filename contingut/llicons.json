@@ -105,7 +105,22 @@
           "id": "vocals-0",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 2.1.2"
+          "ref": "EOV 2.1.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "vocals-0-A",
+              "text": "mel",
+              "ipa": "[mɛl]",
+              "note": ""
+            },
+            {
+              "id": "vocals-0-B",
+              "text": "més",
+              "ipa": "[mes]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -135,7 +150,22 @@
           "id": "vocals-1",
           "minimal": true,
           "avl": "p",
-          "ref": "EOV 2.1.3.1"
+          "ref": "EOV 2.1.3.1",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "vocals-1-A",
+              "text": "deu",
+              "ipa": "[dɛw]",
+              "note": "el número 10"
+            },
+            {
+              "id": "vocals-1-B",
+              "text": "déu",
+              "ipa": "[dew]",
+              "note": "Zeus"
+            }
+          ]
         },
         {
           "items": [
@@ -165,7 +195,22 @@
           "id": "vocals-3",
           "minimal": true,
           "avl": "p",
-          "ref": "EOV 2.1.2"
+          "ref": "EOV 2.1.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "vocals-3-A",
+              "text": "set",
+              "ipa": "[sɛt]",
+              "note": "el número 7"
+            },
+            {
+              "id": "vocals-3-B",
+              "text": "set",
+              "ipa": "[set]",
+              "note": "tinc set"
+            }
+          ]
         },
         {
           "items": [
@@ -195,10 +240,35 @@
           "id": "vocals-4",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 2.1.3.1"
+          "ref": "EOV 2.1.3.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "vocals-4-A",
+              "text": "terra",
+              "ipa": "[ˈtɛra]",
+              "note": ""
+            },
+            {
+              "id": "vocals-4-B",
+              "text": "València",
+              "ipa": "[vaˈlensia]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "mel"
+      "practiceWord": "mel",
+      "reference": [
+        {
+          "id": "vocals-0-A",
+          "text": "mel"
+        },
+        {
+          "id": "vocals-frase",
+          "text": "Posa mel al pa."
+        }
+      ]
     },
     {
       "id": "vocals-o",
@@ -281,7 +351,22 @@
           "id": "vocals-5",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 2.1.2"
+          "ref": "EOV 2.1.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "vocals-5-A",
+              "text": "cor",
+              "ipa": "[kɔɾ]",
+              "note": ""
+            },
+            {
+              "id": "vocals-5-B",
+              "text": "dolç",
+              "ipa": "[dols]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -311,7 +396,22 @@
           "id": "vocals-6",
           "minimal": true,
           "avl": "p",
-          "ref": "EOV 2.1.2"
+          "ref": "EOV 2.1.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "vocals-6-A",
+              "text": "dona",
+              "ipa": "[ˈdɔna]",
+              "note": "la dona"
+            },
+            {
+              "id": "vocals-6-B",
+              "text": "dóna",
+              "ipa": "[ˈdona]",
+              "note": "ella dóna"
+            }
+          ]
         },
         {
           "items": [
@@ -341,7 +441,22 @@
           "id": "vocals-2",
           "minimal": true,
           "avl": "p",
-          "ref": "EOV 2.1.3.2"
+          "ref": "EOV 2.1.3.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "vocals-2-A",
+              "text": "sou",
+              "ipa": "[sɔw]",
+              "note": "el sou, els diners"
+            },
+            {
+              "id": "vocals-2-B",
+              "text": "sou",
+              "ipa": "[sow]",
+              "note": "vosaltres sou"
+            }
+          ]
         },
         {
           "items": [
@@ -371,10 +486,35 @@
           "id": "vocals-7",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 2.1.3.2"
+          "ref": "EOV 2.1.3.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "vocals-7-A",
+              "text": "pilota",
+              "ipa": "[piˈlɔta]",
+              "note": ""
+            },
+            {
+              "id": "vocals-7-B",
+              "text": "bota",
+              "ipa": "[ˈbota]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "porta"
+      "practiceWord": "porta",
+      "reference": [
+        {
+          "id": "vocals-o-paraula",
+          "text": "porta"
+        },
+        {
+          "id": "vocals-o-frase",
+          "text": "Tanca la porta."
+        }
+      ]
     },
     {
       "id": "sonoritat",
@@ -455,8 +595,23 @@
           "transfer": "Parlem de la caça a casa.",
           "id": "sonoritat-1",
           "minimal": true,
-          "avl": "n",
-          "ref": "EOV 3.2.3.2"
+          "avl": "p",
+          "ref": "EOV 3.2.3.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "sonoritat-1-A",
+              "text": "caça",
+              "ipa": "[ˈkasa]",
+              "note": ""
+            },
+            {
+              "id": "sonoritat-1-B",
+              "text": "casa",
+              "ipa": "[ˈkaza]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -486,7 +641,16 @@
           "id": "sonoritat-3",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 3.2.3.2"
+          "ref": "EOV 3.2.3.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "sonoritat-3-A",
+              "text": "zero",
+              "ipa": "[ˈzɛɾo]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -516,7 +680,16 @@
           "id": "sonoritat-4",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 3.2.3.2"
+          "ref": "EOV 3.2.3.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "sonoritat-4-A",
+              "text": "comissió",
+              "ipa": "[komisiˈo]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -546,10 +719,29 @@
           "id": "sonoritat-5",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 3.2.3.1"
+          "ref": "EOV 3.2.3.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "sonoritat-5-A",
+              "text": "analitzar",
+              "ipa": "[analiˈzaɾ]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "casa"
+      "practiceWord": "casa",
+      "reference": [
+        {
+          "id": "sonoritat-1-B",
+          "text": "casa"
+        },
+        {
+          "id": "sonoritat-frase",
+          "text": "Torna a casa."
+        }
+      ]
     },
     {
       "id": "labials",
@@ -631,7 +823,22 @@
           "id": "labials-1",
           "minimal": true,
           "avl": "e",
-          "ref": "Llibre d’estil"
+          "ref": "Llibre d’estil",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "labials-1-A",
+              "text": "vell",
+              "ipa": "[veʎ]",
+              "note": ""
+            },
+            {
+              "id": "labials-1-B",
+              "text": "bell",
+              "ipa": "[beʎ]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -661,7 +868,22 @@
           "id": "labials-2",
           "minimal": true,
           "avl": "e",
-          "ref": "Llibre d’estil"
+          "ref": "Llibre d’estil",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "labials-2-A",
+              "text": "vena",
+              "ipa": "[ˈvena]",
+              "note": ""
+            },
+            {
+              "id": "labials-2-B",
+              "text": "bena",
+              "ipa": "[ˈbena]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -691,7 +913,16 @@
           "id": "labials-3",
           "minimal": false,
           "avl": "a",
-          "ref": "EOV 3.2.2.1"
+          "ref": "EOV 3.2.2.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "labials-3-A",
+              "text": "viure",
+              "ipa": "[ˈviwɾe]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -721,10 +952,29 @@
           "id": "labials-4",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 3.2.2.2"
+          "ref": "EOV 3.2.2.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "labials-4-A",
+              "text": "parlaves",
+              "ipa": "[paɾˈlaves]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "vell"
+      "practiceWord": "vell",
+      "reference": [
+        {
+          "id": "labials-1-A",
+          "text": "vell"
+        },
+        {
+          "id": "labials-frase",
+          "text": "Vicent ven el bar vell."
+        }
+      ]
     },
     {
       "id": "africades",
@@ -807,8 +1057,23 @@
           "transfer": "El cotxe passa per la platja.",
           "id": "sonoritat-2",
           "minimal": false,
-          "avl": "n",
-          "ref": "EOV 3.2.4.3"
+          "avl": "p",
+          "ref": "EOV 3.2.4.3",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "sonoritat-2-A",
+              "text": "cotxe",
+              "ipa": "[ˈkotʃe]",
+              "note": ""
+            },
+            {
+              "id": "sonoritat-2-B",
+              "text": "fetge",
+              "ipa": "[ˈfedʒe]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -838,7 +1103,16 @@
           "id": "africades-1",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 3.2.4.3"
+          "ref": "EOV 3.2.4.3",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "africades-1-A",
+              "text": "gelat",
+              "ipa": "[dʒeˈlat]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -868,7 +1142,16 @@
           "id": "africades-2",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 3.2.4.3"
+          "ref": "EOV 3.2.4.3",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "africades-2-A",
+              "text": "caixa",
+              "ipa": "[ˈkajʃa]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -898,11 +1181,30 @@
           "id": "africades-3",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 3.2.4.3"
+          "ref": "EOV 3.2.4.3",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "africades-3-A",
+              "text": "Xàtiva",
+              "ipa": "[ˈʃativa]",
+              "note": ""
+            }
+          ]
         }
       ],
       "practiceWord": "cotxe",
-      "practiceImage": "cotxe"
+      "practiceImage": "cotxe",
+      "reference": [
+        {
+          "id": "sonoritat-2-A",
+          "text": "cotxe"
+        },
+        {
+          "id": "africades-frase",
+          "text": "El cotxe està a la platja."
+        }
+      ]
     },
     {
       "id": "palatals",
@@ -985,7 +1287,22 @@
           "id": "palatals-1",
           "minimal": false,
           "avl": "",
-          "ref": "Descripció articulatòria"
+          "ref": "Descripció articulatòria",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "palatals-1-A",
+              "text": "platja",
+              "ipa": "[ˈpladʒa]",
+              "note": ""
+            },
+            {
+              "id": "palatals-1-B",
+              "text": "palla",
+              "ipa": "[ˈpaʎa]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1015,7 +1332,22 @@
           "id": "palatals-3",
           "minimal": false,
           "avl": "",
-          "ref": "Descripció articulatòria"
+          "ref": "Descripció articulatòria",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "palatals-3-A",
+              "text": "all",
+              "ipa": "[aʎ]",
+              "note": ""
+            },
+            {
+              "id": "palatals-3-B",
+              "text": "lluna",
+              "ipa": "[ˈʎuna]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1045,7 +1377,16 @@
           "id": "palatals-4",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 3.2.5.3"
+          "ref": "EOV 3.2.5.3",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "palatals-4-A",
+              "text": "cavall",
+              "ipa": "[kaˈvaʎ]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1075,10 +1416,29 @@
           "id": "palatals-5",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 3.2.4.1"
+          "ref": "EOV 3.2.4.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "palatals-5-A",
+              "text": "ja",
+              "ipa": "[ja]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "cavall"
+      "practiceWord": "cavall",
+      "reference": [
+        {
+          "id": "palatals-4-A",
+          "text": "cavall"
+        },
+        {
+          "id": "palatals-frase",
+          "text": "El cavall blanc corre."
+        }
+      ]
     },
     {
       "id": "ela",
@@ -1163,7 +1523,16 @@
           "id": "ela-1",
           "minimal": false,
           "avl": "e",
-          "ref": "Llibre d’estil"
+          "ref": "Llibre d’estil",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "ela-1-A",
+              "text": "sal",
+              "ipa": "[saɫ]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1193,7 +1562,22 @@
           "id": "ela-2",
           "minimal": true,
           "avl": "",
-          "ref": "Descripció articulatòria"
+          "ref": "Descripció articulatòria",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "ela-2-A",
+              "text": "mal",
+              "ipa": "[maɫ]",
+              "note": ""
+            },
+            {
+              "id": "ela-2-B",
+              "text": "mall",
+              "ipa": "[maʎ]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1223,7 +1607,16 @@
           "id": "ela-3",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 3.2.5.1"
+          "ref": "EOV 3.2.5.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "ela-3-A",
+              "text": "ametla",
+              "ipa": "[aˈmella]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1253,7 +1646,16 @@
           "id": "ela-4",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 3.2.5.1"
+          "ref": "EOV 3.2.5.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "ela-4-A",
+              "text": "bitllet",
+              "ipa": "[biˈʎet]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1283,10 +1685,29 @@
           "id": "ela-5",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 3.2.5.1"
+          "ref": "EOV 3.2.5.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "ela-5-A",
+              "text": "novel·la",
+              "ipa": "[noˈvɛla]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "pardal"
+      "practiceWord": "pardal",
+      "reference": [
+        {
+          "id": "ela-paraula",
+          "text": "pardal"
+        },
+        {
+          "id": "ela-frase",
+          "text": "El pardal vola molt alt."
+        }
+      ]
     },
     {
       "id": "enllac",
@@ -1367,7 +1788,22 @@
           "id": "enllac-1",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 4.2.2"
+          "ref": "EOV 4.2.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "enllac-1-A",
+              "text": "dos … amics",
+              "ipa": "[s]",
+              "note": "amb pausa"
+            },
+            {
+              "id": "enllac-1-B",
+              "text": "dos amics",
+              "ipa": "[z]",
+              "note": "tot seguit"
+            }
+          ]
         },
         {
           "items": [
@@ -1397,7 +1833,22 @@
           "id": "enllac-2",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 4.2.2"
+          "ref": "EOV 4.2.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "enllac-2-A",
+              "text": "roig encés",
+              "ipa": "[ˈrɔdʒ enˈses]",
+              "note": ""
+            },
+            {
+              "id": "enllac-2-B",
+              "text": "roig",
+              "ipa": "[rɔtʃ]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1427,7 +1878,22 @@
           "id": "enllac-3",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 4.2.2"
+          "ref": "EOV 4.2.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "enllac-3-A",
+              "text": "peix al forn",
+              "ipa": "[ˈpejʒ al ˈfoɾn]",
+              "note": ""
+            },
+            {
+              "id": "enllac-3-B",
+              "text": "peix fregit",
+              "ipa": "[ˈpejʃ fɾeˈdʒit]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1457,10 +1923,35 @@
           "id": "enllac-4",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 4.2.2"
+          "ref": "EOV 4.2.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "enllac-4-A",
+              "text": "mig any",
+              "ipa": "[ˈmidʒ ˈaɲ]",
+              "note": ""
+            },
+            {
+              "id": "enllac-4-B",
+              "text": "mig quilo",
+              "ipa": "[ˈmitʃ ˈkilo]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "dos‿amics"
+      "practiceWord": "dos‿amics",
+      "reference": [
+        {
+          "id": "enllac-1-B",
+          "text": "dos‿amics"
+        },
+        {
+          "id": "enllac-frase",
+          "text": "Tinc dos amics ací."
+        }
+      ]
     },
     {
       "id": "contacte",
@@ -1543,7 +2034,16 @@
           "id": "contacte-1",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 4.1"
+          "ref": "EOV 4.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "contacte-1-A",
+              "text": "una escala",
+              "ipa": "[ˌunasˈkala]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1573,7 +2073,16 @@
           "id": "contacte-2",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 4.1"
+          "ref": "EOV 4.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "contacte-2-A",
+              "text": "no ho sé",
+              "ipa": "[now ˈse]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1603,7 +2112,22 @@
           "id": "contacte-3",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 4.2.1"
+          "ref": "EOV 4.2.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "contacte-3-A",
+              "text": "club d’amics",
+              "ipa": "[ˈklub daˈmiks]",
+              "note": ""
+            },
+            {
+              "id": "contacte-3-B",
+              "text": "club animat",
+              "ipa": "[ˈklup aniˈmat]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1633,7 +2157,16 @@
           "id": "contacte-4",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 4.2.1"
+          "ref": "EOV 4.2.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "contacte-4-A",
+              "text": "quant és",
+              "ipa": "[ˈkwant ˈes]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1663,10 +2196,29 @@
           "id": "contacte-5",
           "minimal": false,
           "avl": "n",
-          "ref": "EOV 4.2.3"
+          "ref": "EOV 4.2.3",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "contacte-5-A",
+              "text": "portar-li",
+              "ipa": "[poɾˈtaɾli]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "una‿escala"
+      "practiceWord": "una‿escala",
+      "reference": [
+        {
+          "id": "contacte-1-A",
+          "text": "una‿escala"
+        },
+        {
+          "id": "contacte-frase",
+          "text": "Puja per una escala."
+        }
+      ]
     },
     {
       "id": "dubtes",
@@ -1753,7 +2305,16 @@
           "id": "dubtes-1",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 3.2.6.1"
+          "ref": "EOV 3.2.6.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "dubtes-1-A",
+              "text": "prendre",
+              "ipa": "[ˈpendɾe]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1783,7 +2344,22 @@
           "id": "dubtes-2",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 3.2.6.1"
+          "ref": "EOV 3.2.6.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "dubtes-2-A",
+              "text": "arbre",
+              "ipa": "[ˈaɾbɾe]",
+              "note": "sonen les dos r"
+            },
+            {
+              "id": "dubtes-2-B",
+              "text": "arbre",
+              "ipa": "[ˈabɾe]",
+              "note": "sense la primera r"
+            }
+          ]
         },
         {
           "items": [
@@ -1813,7 +2389,22 @@
           "id": "dubtes-3",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 2.2.3.1"
+          "ref": "EOV 2.2.3.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "dubtes-3-A",
+              "text": "llençol",
+              "ipa": "[ʎenˈsɔl]",
+              "note": "amb e"
+            },
+            {
+              "id": "dubtes-3-B",
+              "text": "llençol",
+              "ipa": "[ʎanˈsɔl]",
+              "note": "amb a"
+            }
+          ]
         },
         {
           "items": [
@@ -1843,7 +2434,16 @@
           "id": "dubtes-4",
           "minimal": false,
           "avl": "p",
-          "ref": "EOV 2.2.3.1"
+          "ref": "EOV 2.2.3.1",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "dubtes-4-A",
+              "text": "Josep",
+              "ipa": "[dʒuˈzɛp]",
+              "note": ""
+            }
+          ]
         },
         {
           "items": [
@@ -1873,7 +2473,22 @@
           "id": "dubtes-5",
           "minimal": false,
           "avl": "e",
-          "ref": "Llibre d’estil"
+          "ref": "Llibre d’estil",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "dubtes-5-A",
+              "text": "escala",
+              "ipa": "[esˈkala]",
+              "note": "amb e"
+            },
+            {
+              "id": "dubtes-5-B",
+              "text": "escala",
+              "ipa": "[asˈkala]",
+              "note": "amb a"
+            }
+          ]
         },
         {
           "items": [
@@ -1903,10 +2518,29 @@
           "id": "dubtes-6",
           "minimal": false,
           "avl": "",
-          "ref": "Pendent de documentar"
+          "ref": "Pendent de documentar",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "dubtes-6-A",
+              "text": "Vicentet",
+              "ipa": "[visenˈtet]",
+              "note": ""
+            }
+          ]
         }
       ],
-      "practiceWord": "arbre"
+      "practiceWord": "arbre",
+      "reference": [
+        {
+          "id": "dubtes-2-A",
+          "text": "arbre"
+        },
+        {
+          "id": "dubtes-frase",
+          "text": "L’arbre fa ombra."
+        }
+      ]
     },
     {
       "id": "parlars",
@@ -1991,7 +2625,22 @@
           "id": "parlars-1",
           "minimal": false,
           "avl": "a",
-          "ref": "EOV 2.2.3.2"
+          "ref": "EOV 2.2.3.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "parlars-1-A",
+              "text": "terra",
+              "ipa": "[ˈtɛrɛ]",
+              "note": "amb harmonia"
+            },
+            {
+              "id": "parlars-1-B",
+              "text": "terra",
+              "ipa": "[ˈtɛra]",
+              "note": "sense harmonia"
+            }
+          ]
         },
         {
           "items": [
@@ -2021,7 +2670,22 @@
           "id": "parlars-2",
           "minimal": false,
           "avl": "a",
-          "ref": "EOV 2.2.3.2"
+          "ref": "EOV 2.2.3.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "parlars-2-A",
+              "text": "pilota",
+              "ipa": "[piˈlɔta]",
+              "note": "sense harmonia"
+            },
+            {
+              "id": "parlars-2-B",
+              "text": "pilota",
+              "ipa": "[piˈlɔtɔ]",
+              "note": "amb harmonia"
+            }
+          ]
         },
         {
           "items": [
@@ -2051,7 +2715,16 @@
           "id": "parlars-3",
           "minimal": false,
           "avl": "a",
-          "ref": "EOV 2.2.3.2"
+          "ref": "EOV 2.2.3.2",
+          "audio": "model",
+          "takes": [
+            {
+              "id": "parlars-3-A",
+              "text": "tela",
+              "ipa": "[ˈtɛlɛ]",
+              "note": "amb harmonia"
+            }
+          ]
         },
         {
           "items": [
@@ -2081,10 +2754,35 @@
           "id": "parlars-4",
           "minimal": false,
           "avl": "a",
-          "ref": "EOV 2.2.3.2"
+          "ref": "EOV 2.2.3.2",
+          "audio": "contrast",
+          "takes": [
+            {
+              "id": "parlars-4-A",
+              "text": "caixa",
+              "ipa": "[ˈkajʃa]",
+              "note": "amb i"
+            },
+            {
+              "id": "parlars-4-B",
+              "text": "caixa",
+              "ipa": "[ˈkaʃa]",
+              "note": "sense i"
+            }
+          ]
         }
       ],
-      "practiceWord": "pilota"
+      "practiceWord": "pilota",
+      "reference": [
+        {
+          "id": "parlars-2-A",
+          "text": "pilota"
+        },
+        {
+          "id": "parlars-frase",
+          "text": "La pilota és a terra."
+        }
+      ]
     }
   ],
   "families": [

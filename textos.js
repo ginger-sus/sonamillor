@@ -1,4 +1,6 @@
 const rows = {
+  hearModel: 'Escolta el model|Escucha el modelo|Hear the model',
+  modelAfter: 'Respon i escolta|Responde y escucha|Answer, then listen',
   oralStandard: 'L’estàndard oral valencià|L’estàndard oral valencià|L’estàndard oral valencià',
   'profileTitle': 'D’on partixes?|¿De dónde partes?|Where are you starting from?',
   'profile-es': 'Vinc del castellà|Vengo del castellano|From Spanish',

@@ -17,7 +17,7 @@ Entra a **Perfil** per a canviar la llengua de la interfície i la de les ajudes
 Inici, Itinerari, Exercici, Practica i compara i Progrés seguixen la maqueta mòbil aprovada. En pantalles amples, la portada usa la composició panoràmica amb Pau, Laia i Mèu. La fitxa anterior, amb totes les paraules, la prova de dos àudios locals i la descàrrega, s’obri des de **Obri la fitxa completa**.
 
 - **Estrelles i percentatge.** Cada mòdul té tres estrelles. Una per resoldre les preguntes, una per practicar en veu alta i una per acabar el mòdul. No puntuen la pronunciació.
-- **Veu en els exercicis.** Quan una lliçó està aprovada, una pregunta es convertix en exercici d’escolta si `samples` té dues preses amb `role: "quiz"` i `bank` igual a l’identificador de la pregunta més `-A` i `-B`, com ara `"sonoritat-1-A"` i `"sonoritat-1-B"`. La comparació usa la presa amb `role: "reference"` i un `transcript` idèntic a la paraula o la frase de la pantalla.
+- **Veu en els exercicis.** Cada pregunta porta `takes`, amb el text i el nom de cada gravació. Si `audio` és `contrast`, la persona escolta i tria què ha sentit. Si és `model`, escolta la forma bona després de respondre. `eines/incorpora_veus.py` comprova els noms, convertix els fitxers i omple `samples`. Les veus sonen quan la lliçó està aprovada.
 - **Lletra.** Fredoka per a la interfície i Noto Sans per a les transcripcions fonètiques, servides des de `lletra/` amb llicència OFL.
 
 ## Inventari de contingut
