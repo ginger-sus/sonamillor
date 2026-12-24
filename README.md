@@ -18,7 +18,7 @@ Inici, Itinerari, Exercici, Practica i compara i Progrés seguixen la maqueta m�
 
 - **Estrelles i percentatge.** Cada mòdul té tres estrelles. Una per resoldre les preguntes, una per practicar en veu alta i una per acabar el mòdul. No puntuen la pronunciació.
 - **Veu en els exercicis.** Quan una lliçó està aprovada, una pregunta es convertix en exercici d’escolta si `samples` té dues preses amb `role: "quiz"` i `bank` igual a l’identificador de la pregunta més `-A` i `-B`, com ara `"sonoritat-1-A"` i `"sonoritat-1-B"`. La comparació usa la presa amb `role: "reference"` i un `transcript` idèntic a la paraula o la frase de la pantalla.
-- **Lletra.** Noto Sans, servida des de `lletra/` amb llicència OFL.
+- **Lletra.** Fredoka per a la interfície i Noto Sans per a les transcripcions fonètiques, servides des de `lletra/` amb llicència OFL.
 
 ## Inventari de contingut
 
