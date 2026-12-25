@@ -16,6 +16,7 @@ let blocs = [], fetes = new Map(), roïnes = [];
 const PRIMER = 'sonoritat';
 async function carrega() {
   const d = await (await fetch('../contingut/llicons.json')).json();
+  repetir = await fetch('../contingut/repetir.json').then(r => r.json()).catch(() => ({}));
   const vistes = new Set();
   blocs = d.lessons.map((l, i) => {
     const files = l.bank.flatMap(q => q.takes.map((p, k) => ({...p, parella:q.audio === 'contrast' ? k + 1 : 0, altra:q.audio === 'contrast' ? q.takes[1 - k] : null})));
@@ -27,6 +28,9 @@ const visibles = () => blocs.filter(b => b.id !== 'parlars' || persona()?.harmon
 const saltada = f => persona().saltades?.includes(f.id);
 const pendents = b => b.files.filter(f => !fetes.has(f.id) && !saltada(f));
 const següentBloc = () => { const v = visibles().filter(b => pendents(b).length); return v.find(b => b.id === PRIMER) ?? v[0]; };
+/* Preses que la revisió demana repetir. L'anterior es conserva fins que se'n grava una altra. */
+let repetir = {};
+const consell = id => { const r = repetir[conf.activa]; return !fetes.has(id) && r?.preses[id] || ''; };
 /* Massa fluixa: menys d'una octava part del volum habitual d'esta veu. */
 function fluixa(id, pic) {
   const pics = [...fetes.values()].filter(p => p.id !== id && p.pic).map(p => p.pic).sort((a, b) => a - b);
@@ -34,6 +38,8 @@ function fluixa(id, pic) {
 }
 async function recarrega() {
   fetes = new Map((conf.activa ? await preses(conf.activa) : []).map(p => [p.id, p]));
+  const r = repetir[conf.activa];
+  if (r) for (const id of Object.keys(r.preses)) if (fetes.get(id)?.data < r.abans) fetes.delete(id);
   /* Les preses anteriors a esta comprovació es miren una vegada. Si tenen un tall, es tornen a demanar. */
   roïnes = [];
   for (const p of [...fetes.values()].filter(p => !p.mirada)) {
@@ -66,10 +72,11 @@ function inici() {
   if (!persona()) return alta();
   document.body.dataset.vista = 'inici';
   const v = visibles(), total = v.reduce((s,b) => s + b.files.filter(f => !saltada(f)).length, 0), n = v.reduce((s,b) => s + b.files.filter(f => fetes.has(f.id)).length, 0);
-  const b = següentBloc(), altres = Object.entries(conf.persones).filter(([k]) => k !== conf.activa);
+  const revisio = v.flatMap(x => pendents(x)).filter(f => consell(f.id)), b = següentBloc(), altres = Object.entries(conf.persones).filter(([k]) => k !== conf.activa);
   pinta(`<h1>Hola, ${net(persona().nom)}</h1>
   <p class="compte"><progress max="${total}" value="${n}" aria-label="Gravacions fetes"></progress><span>${n} de ${total}</span></p>
   ${roïnes.length ? `<p class="targeta" role="status"><strong>Cal repetir ${roïnes.map(x => '«' + net(x) + '»').join(', ')}.</strong> No es ${roïnes.length > 1 ? 'van' : 'va'} gravar bé.</p>` : ''}
+  ${revisio.length ? `<p class="targeta" role="status"><strong>La revisió demana repetir ${revisio.map(f => '«' + net(f.text) + '»').join(', ')}.</strong> En cada una voràs un consell.</p>` : ''}
   ${b ? `<button class="gran" data-fes="grava" data-bloc="${b.id}">${n ? 'Continua' : 'Comença'}<small>Bloc ${b.número}. ${net(b.títol)}: ${pendents(b).length === 1 ? 'en falta 1' : 'en falten ' + pendents(b).length}</small></button>`
     : '<p class="targeta èxit"><strong>Ja ho tens tot gravat.</strong> Prova-ho en l’app i envia-ho.</p>'}
   ${n ? `<div class="dos"><button data-fes="prova">Escolta’t en l’app</button><button data-fes="envia">Envia les gravacions</button></div>` : ''}
@@ -220,7 +227,7 @@ async function una(b, f, i, total, meu) {
   <section class="cartell">
     ${f.parella ? `<p class="parella">${f.parella === 1 ? 'Parella: ara la primera' : `Parella: abans, «${net(f.altra.text)}»${f.altra.note ? ` (${net(f.altra.note)})` : ''}`}</p>` : ''}
     <h1 class="${llarg ? 'llarg' : ''}">${net(f.text)}</h1>
-    ${f.note ? `<p class="com">${net(f.note)}</p>` : ''}${f.ipa ? `<p class="afi">${net(f.ipa)}</p>` : ''}
+    ${consell(f.id) || f.note ? `<p class="com">${net(consell(f.id) || f.note)}</p>` : ''}${f.ipa ? `<p class="afi">${net(f.ipa)}</p>` : ''}
   </section>
   <div id="micro" class="micro" data-estat="prepara"><span id="nivell"></span><svg viewBox="0 0 26 24" aria-hidden="true"><rect x="9" y="1.5" width="8" height="13" rx="4" fill="currentColor"/><path d="M5.500 10.500a7.500 7.500 0 0 0 15 0M13 18v4M9 22h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
   <p id="estat" class="gros" role="status">${TEXTOS.prepara}</p>

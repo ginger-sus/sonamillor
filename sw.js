@@ -1,4 +1,4 @@
-const shell = 'pronunciacio-shell-v16';
+const shell = 'pronunciacio-shell-v17';
 const packets = 'pronunciacio-packets-v1';
 const root = new URL('./', self.location);
 const assets = [
@@ -8,7 +8,7 @@ const assets = [
   './imatges/penyiscola.webp', './imatges/morella.webp', './imatges/calp.webp', './imatges/personatges.webp', './imatges/logotip.webp',
   './lletra/fredoka.woff2', './lletra/noto-base.woff2', './lletra/noto-afi.woff2',
   './imatges/benidorm.webp', './imatges/boca.webp', './imatges/orella.webp', './imatges/bafarada.webp', './imatges/cadena.webp', './imatges/palmeres.webp', './imatges/mapa.webp', './imatges/pista.webp', './imatges/cotxe.webp', './imatges/gat.webp', './imatges/h1.webp', './imatges/h2.webp', './imatges/h3.webp', './imatges/h4.webp', './imatges/corona.webp', './imatges/medalla.webp', './imatges/crono.webp',
-  './contingut/llicons.json',
+  './contingut/llicons.json', './contingut/repetir.json',
   './estudi/', './estudi/estudi.css', './estudi/estudi.js', './estudi/captura.js', './estudi/magatzem.js', './estudi/so.js'
 ];
 self.addEventListener('install', event => {

@@ -2510,15 +2510,15 @@
             "en": "Where is the stress in Vicentet?"
           },
           "hint": {
-            "va": "El diminutiu porta la força a -tet i la c sona [s]. En la parla espontània també es pot sentir [a] en la segona síl·laba, com en el títol El virgo de Visanteta (1845). Passa igual en Miquelet i el Micalet.",
-            "es": "El diminutivo lleva la fuerza a -tet y la c suena [s]. En el habla espontánea también puede oírse [a] en la segunda sílaba, como en el título El virgo de Visanteta (1845). Ocurre igual en Miquelet y el Micalet.",
-            "en": "The diminutive moves stress to -tet and c is [s]. You may also hear [a] in the second syllable, as in the 1845 play El virgo de Visanteta. The same happens in Miquelet and el Micalet."
+            "va": "La força va al final: vicenTET. La c sona [s]. En la parla popular també es diu amb [a], com en Visanteta i en el Micalet.",
+            "es": "La fuerza va al final: vicenTET. La c suena [s]. En el habla popular también se dice con [a], como en Visanteta y en el Micalet.",
+            "en": "The stress falls at the end: vicenTET. The c is [s]. In popular speech it is also said with [a], as in Visanteta and el Micalet."
           },
           "transfer": "Vicentet puja a l’escala.",
           "id": "dubtes-6",
           "minimal": false,
           "avl": "",
-          "ref": "Bernat i Baldoví, 1845",
+          "ref": "El virgo de Visanteta, 1845",
           "audio": "model",
           "takes": [
             {
