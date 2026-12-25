@@ -36,7 +36,9 @@ export const usableSample = s => s?.local ? s.file.startsWith('blob:') : allowed
 export function approved(lesson) {
   const { review, samples, questions } = lesson;
   if (review.status !== 'approved' || !review.reviewer || !review.date || !review.ipa ||
-      !samples.length || !samples.every(usableSample) || !questions.length) return false;
+      !samples.length || !samples.every(usableSample)) return false;
+  if (lesson.bank) return lesson.bank.every(q => q.takes.every(take => samples.some(s => s.bank === take.id)));
+  if (!questions.length) return false;
   const ids = new Set(samples.map(s => s.id));
   const options = q => new Set(q.options.map(o => o.id));
   return ids.size === samples.length && questions.every(q =>

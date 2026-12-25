@@ -58,10 +58,10 @@
       ],
       "focus": "[ɛ] · [e]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[ɛ] · [e]"
       },
       "kind": "model",
       "sources": [
@@ -71,7 +71,114 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/vocals-0-a.mp3",
+          "transcript": "mel",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-0-A",
+          "role": "quiz",
+          "bank": "vocals-0-A",
+          "ipa": "[mɛl]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-0-b.mp3",
+          "transcript": "més",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-0-B",
+          "role": "quiz",
+          "bank": "vocals-0-B",
+          "ipa": "[mes]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-1-a.mp3",
+          "transcript": "deu",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-1-A",
+          "role": "quiz",
+          "bank": "vocals-1-A",
+          "ipa": "[dɛw]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-1-b.mp3",
+          "transcript": "déu",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-1-B",
+          "role": "quiz",
+          "bank": "vocals-1-B",
+          "ipa": "[dew]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-3-a.mp3",
+          "transcript": "set",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-3-A",
+          "role": "quiz",
+          "bank": "vocals-3-A",
+          "ipa": "[sɛt]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-3-b.mp3",
+          "transcript": "set",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-3-B",
+          "role": "quiz",
+          "bank": "vocals-3-B",
+          "ipa": "[set]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-4-a.mp3",
+          "transcript": "terra",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-4-A",
+          "role": "quiz",
+          "bank": "vocals-4-A",
+          "ipa": "[ˈtɛra]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-4-b.mp3",
+          "transcript": "València",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-4-B",
+          "role": "quiz",
+          "bank": "vocals-4-B",
+          "ipa": "[vaˈlensia]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-0-a.mp3",
+          "transcript": "mel",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/vocals-frase.mp3",
+          "transcript": "Posa mel al pa.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -304,10 +411,10 @@
       ],
       "focus": "[ɔ] · [o]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[ɔ] · [o]"
       },
       "kind": "model",
       "sources": [
@@ -317,7 +424,114 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/vocals-5-a.mp3",
+          "transcript": "cor",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-5-A",
+          "role": "quiz",
+          "bank": "vocals-5-A",
+          "ipa": "[kɔɾ]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-5-b.mp3",
+          "transcript": "dolç",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-5-B",
+          "role": "quiz",
+          "bank": "vocals-5-B",
+          "ipa": "[dols]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-6-a.mp3",
+          "transcript": "dona",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-6-A",
+          "role": "quiz",
+          "bank": "vocals-6-A",
+          "ipa": "[ˈdɔna]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-6-b.mp3",
+          "transcript": "dóna",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-6-B",
+          "role": "quiz",
+          "bank": "vocals-6-B",
+          "ipa": "[ˈdona]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-2-a.mp3",
+          "transcript": "sou",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-2-A",
+          "role": "quiz",
+          "bank": "vocals-2-A",
+          "ipa": "[sɔw]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-2-b.mp3",
+          "transcript": "sou",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-2-B",
+          "role": "quiz",
+          "bank": "vocals-2-B",
+          "ipa": "[sow]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-7-a.mp3",
+          "transcript": "pilota",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-7-A",
+          "role": "quiz",
+          "bank": "vocals-7-A",
+          "ipa": "[piˈlɔta]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-7-b.mp3",
+          "transcript": "bota",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-vocals-7-B",
+          "role": "quiz",
+          "bank": "vocals-7-B",
+          "ipa": "[ˈbota]"
+        },
+        {
+          "file": "./audio/pepetps/vocals-o-paraula.mp3",
+          "transcript": "porta",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/vocals-o-frase.mp3",
+          "transcript": "Tanca la porta.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -549,10 +763,10 @@
       ],
       "focus": "[s] · [z]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[s] · [z]"
       },
       "kind": "model",
       "sources": [
@@ -562,7 +776,81 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/sonoritat-1-a.mp3",
+          "transcript": "caça",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-sonoritat-1-A",
+          "role": "quiz",
+          "bank": "sonoritat-1-A",
+          "ipa": "[ˈkasa]"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-1-b.mp3",
+          "transcript": "casa",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-sonoritat-1-B",
+          "role": "quiz",
+          "bank": "sonoritat-1-B",
+          "ipa": "[ˈkaza]"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-3-a.mp3",
+          "transcript": "zero",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-sonoritat-3-A",
+          "role": "quiz",
+          "bank": "sonoritat-3-A",
+          "ipa": "[ˈzɛɾo]"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-4-a.mp3",
+          "transcript": "comissió",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-sonoritat-4-A",
+          "role": "quiz",
+          "bank": "sonoritat-4-A",
+          "ipa": "[komisiˈo]"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-5-a.mp3",
+          "transcript": "analitzar",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-sonoritat-5-A",
+          "role": "quiz",
+          "bank": "sonoritat-5-A",
+          "ipa": "[analiˈzaɾ]"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-1-b.mp3",
+          "transcript": "casa",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-frase.mp3",
+          "transcript": "Torna a casa.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -776,10 +1064,10 @@
       ],
       "focus": "[v] · [b]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[v] · [b]"
       },
       "kind": "model",
       "sources": [
@@ -789,7 +1077,92 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/labials-1-a.mp3",
+          "transcript": "vell",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-labials-1-A",
+          "role": "quiz",
+          "bank": "labials-1-A",
+          "ipa": "[veʎ]"
+        },
+        {
+          "file": "./audio/pepetps/labials-1-b.mp3",
+          "transcript": "bell",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-labials-1-B",
+          "role": "quiz",
+          "bank": "labials-1-B",
+          "ipa": "[beʎ]"
+        },
+        {
+          "file": "./audio/pepetps/labials-2-a.mp3",
+          "transcript": "vena",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-labials-2-A",
+          "role": "quiz",
+          "bank": "labials-2-A",
+          "ipa": "[ˈvena]"
+        },
+        {
+          "file": "./audio/pepetps/labials-2-b.mp3",
+          "transcript": "bena",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-labials-2-B",
+          "role": "quiz",
+          "bank": "labials-2-B",
+          "ipa": "[ˈbena]"
+        },
+        {
+          "file": "./audio/pepetps/labials-3-a.mp3",
+          "transcript": "viure",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-labials-3-A",
+          "role": "quiz",
+          "bank": "labials-3-A",
+          "ipa": "[ˈviwɾe]"
+        },
+        {
+          "file": "./audio/pepetps/labials-4-a.mp3",
+          "transcript": "parlaves",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-labials-4-A",
+          "role": "quiz",
+          "bank": "labials-4-A",
+          "ipa": "[paɾˈlaves]"
+        },
+        {
+          "file": "./audio/pepetps/labials-1-a.mp3",
+          "transcript": "vell",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/labials-frase.mp3",
+          "transcript": "Vicent ven el bar vell.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -1011,10 +1384,10 @@
       ],
       "focus": "[dʒ] · [tʃ] · [ʃ]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[dʒ] · [tʃ] · [ʃ]"
       },
       "kind": "model",
       "sources": [
@@ -1024,7 +1397,81 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/sonoritat-2-a.mp3",
+          "transcript": "cotxe",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-sonoritat-2-A",
+          "role": "quiz",
+          "bank": "sonoritat-2-A",
+          "ipa": "[ˈkotʃe]"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-2-b.mp3",
+          "transcript": "fetge",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-sonoritat-2-B",
+          "role": "quiz",
+          "bank": "sonoritat-2-B",
+          "ipa": "[ˈfedʒe]"
+        },
+        {
+          "file": "./audio/pepetps/africades-1-a.mp3",
+          "transcript": "gelat",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-africades-1-A",
+          "role": "quiz",
+          "bank": "africades-1-A",
+          "ipa": "[dʒeˈlat]"
+        },
+        {
+          "file": "./audio/pepetps/africades-2-a.mp3",
+          "transcript": "caixa",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-africades-2-A",
+          "role": "quiz",
+          "bank": "africades-2-A",
+          "ipa": "[ˈkajʃa]"
+        },
+        {
+          "file": "./audio/pepetps/africades-3-a.mp3",
+          "transcript": "Xàtiva",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-africades-3-A",
+          "role": "quiz",
+          "bank": "africades-3-A",
+          "ipa": "[ˈʃativa]"
+        },
+        {
+          "file": "./audio/pepetps/sonoritat-2-a.mp3",
+          "transcript": "cotxe",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/africades-frase.mp3",
+          "transcript": "El cotxe està a la platja.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -1240,10 +1687,10 @@
       ],
       "focus": "[ʎ] · [j]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[ʎ] · [j]"
       },
       "kind": "model",
       "sources": [
@@ -1253,7 +1700,92 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/palatals-1-a.mp3",
+          "transcript": "platja",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-palatals-1-A",
+          "role": "quiz",
+          "bank": "palatals-1-A",
+          "ipa": "[ˈpladʒa]"
+        },
+        {
+          "file": "./audio/pepetps/palatals-1-b.mp3",
+          "transcript": "palla",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-palatals-1-B",
+          "role": "quiz",
+          "bank": "palatals-1-B",
+          "ipa": "[ˈpaʎa]"
+        },
+        {
+          "file": "./audio/pepetps/palatals-3-a.mp3",
+          "transcript": "all",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-palatals-3-A",
+          "role": "quiz",
+          "bank": "palatals-3-A",
+          "ipa": "[aʎ]"
+        },
+        {
+          "file": "./audio/pepetps/palatals-3-b.mp3",
+          "transcript": "lluna",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-palatals-3-B",
+          "role": "quiz",
+          "bank": "palatals-3-B",
+          "ipa": "[ˈʎuna]"
+        },
+        {
+          "file": "./audio/pepetps/palatals-4-a.mp3",
+          "transcript": "cavall",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-palatals-4-A",
+          "role": "quiz",
+          "bank": "palatals-4-A",
+          "ipa": "[kaˈvaʎ]"
+        },
+        {
+          "file": "./audio/pepetps/palatals-5-a.mp3",
+          "transcript": "ja",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-palatals-5-A",
+          "role": "quiz",
+          "bank": "palatals-5-A",
+          "ipa": "[ja]"
+        },
+        {
+          "file": "./audio/pepetps/palatals-4-a.mp3",
+          "transcript": "cavall",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/palatals-frase.mp3",
+          "transcript": "El cavall blanc corre.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -1475,10 +2007,10 @@
       ],
       "focus": "[ɫ] · [ll] · [ʎ]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[ɫ] · [ll] · [ʎ]"
       },
       "kind": "model",
       "sources": [
@@ -1489,7 +2021,92 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/ela-1-a.mp3",
+          "transcript": "sal",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ela-1-A",
+          "role": "quiz",
+          "bank": "ela-1-A",
+          "ipa": "[saɫ]"
+        },
+        {
+          "file": "./audio/pepetps/ela-2-a.mp3",
+          "transcript": "mal",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ela-2-A",
+          "role": "quiz",
+          "bank": "ela-2-A",
+          "ipa": "[maɫ]"
+        },
+        {
+          "file": "./audio/pepetps/ela-2-b.mp3",
+          "transcript": "mall",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ela-2-B",
+          "role": "quiz",
+          "bank": "ela-2-B",
+          "ipa": "[maʎ]"
+        },
+        {
+          "file": "./audio/pepetps/ela-3-a.mp3",
+          "transcript": "ametla",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ela-3-A",
+          "role": "quiz",
+          "bank": "ela-3-A",
+          "ipa": "[aˈmella]"
+        },
+        {
+          "file": "./audio/pepetps/ela-4-a.mp3",
+          "transcript": "bitllet",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ela-4-A",
+          "role": "quiz",
+          "bank": "ela-4-A",
+          "ipa": "[biˈʎet]"
+        },
+        {
+          "file": "./audio/pepetps/ela-5-a.mp3",
+          "transcript": "novel·la",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ela-5-A",
+          "role": "quiz",
+          "bank": "ela-5-A",
+          "ipa": "[noˈvɛla]"
+        },
+        {
+          "file": "./audio/pepetps/ela-paraula.mp3",
+          "transcript": "pardal",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/ela-frase.mp3",
+          "transcript": "El pardal vola molt alt.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -1741,10 +2358,10 @@
       ],
       "focus": "[s]→[z] · [ʃ]→[ʒ] · [tʃ]→[dʒ]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[s]→[z] · [ʃ]→[ʒ] · [tʃ]→[dʒ]"
       },
       "kind": "model",
       "sources": [
@@ -1754,7 +2371,114 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/enllac-1-a.mp3",
+          "transcript": "dos … amics",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-1-A",
+          "role": "quiz",
+          "bank": "enllac-1-A",
+          "ipa": "[dos]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-1-b.mp3",
+          "transcript": "dos amics",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-1-B",
+          "role": "quiz",
+          "bank": "enllac-1-B",
+          "ipa": "[doz aˈmiks]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-2-a.mp3",
+          "transcript": "roig encés",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-2-A",
+          "role": "quiz",
+          "bank": "enllac-2-A",
+          "ipa": "[ˈrɔdʒ enˈses]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-2-b.mp3",
+          "transcript": "roig",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-2-B",
+          "role": "quiz",
+          "bank": "enllac-2-B",
+          "ipa": "[rɔtʃ]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-3-a.mp3",
+          "transcript": "peix al forn",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-3-A",
+          "role": "quiz",
+          "bank": "enllac-3-A",
+          "ipa": "[ˈpejʒ al ˈfoɾn]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-3-b.mp3",
+          "transcript": "peix fregit",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-3-B",
+          "role": "quiz",
+          "bank": "enllac-3-B",
+          "ipa": "[ˈpejʃ fɾeˈdʒit]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-4-a.mp3",
+          "transcript": "mig any",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-4-A",
+          "role": "quiz",
+          "bank": "enllac-4-A",
+          "ipa": "[ˈmidʒ ˈaɲ]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-4-b.mp3",
+          "transcript": "mig quilo",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-enllac-4-B",
+          "role": "quiz",
+          "bank": "enllac-4-B",
+          "ipa": "[ˈmitʃ ˈkilo]"
+        },
+        {
+          "file": "./audio/pepetps/enllac-1-b.mp3",
+          "transcript": "dos‿amics",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/enllac-frase.mp3",
+          "transcript": "Tinc dos amics ací.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -1987,10 +2711,10 @@
       ],
       "focus": "V+V · [p]→[b]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "V+V · [p]→[b]"
       },
       "kind": "model",
       "sources": [
@@ -2000,7 +2724,92 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/contacte-1-a.mp3",
+          "transcript": "una escala",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-contacte-1-A",
+          "role": "quiz",
+          "bank": "contacte-1-A",
+          "ipa": "[ˌunasˈkala]"
+        },
+        {
+          "file": "./audio/pepetps/contacte-2-a.mp3",
+          "transcript": "no ho sé",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-contacte-2-A",
+          "role": "quiz",
+          "bank": "contacte-2-A",
+          "ipa": "[now ˈse]"
+        },
+        {
+          "file": "./audio/pepetps/contacte-3-a.mp3",
+          "transcript": "club d’amics",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-contacte-3-A",
+          "role": "quiz",
+          "bank": "contacte-3-A",
+          "ipa": "[ˈklub daˈmiks]"
+        },
+        {
+          "file": "./audio/pepetps/contacte-3-b.mp3",
+          "transcript": "club animat",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-contacte-3-B",
+          "role": "quiz",
+          "bank": "contacte-3-B",
+          "ipa": "[ˈklup aniˈmat]"
+        },
+        {
+          "file": "./audio/pepetps/contacte-4-a.mp3",
+          "transcript": "quant és",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-contacte-4-A",
+          "role": "quiz",
+          "bank": "contacte-4-A",
+          "ipa": "[ˈkwant ˈes]"
+        },
+        {
+          "file": "./audio/pepetps/contacte-5-a.mp3",
+          "transcript": "portar-li",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-contacte-5-A",
+          "role": "quiz",
+          "bank": "contacte-5-A",
+          "ipa": "[poɾˈtaɾli]"
+        },
+        {
+          "file": "./audio/pepetps/contacte-1-a.mp3",
+          "transcript": "una‿escala",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/contacte-frase.mp3",
+          "transcript": "Puja per una escala.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -2257,10 +3066,10 @@
       ],
       "focus": "(r) · e~a · o→[u]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "(r) · e~a · o→[u]"
       },
       "kind": "model",
       "sources": [
@@ -2271,7 +3080,136 @@
       "variety": null,
       "locality": null,
       "investigation": [],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/dubtes-1-a.mp3",
+          "transcript": "prendre",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-1-A",
+          "role": "quiz",
+          "bank": "dubtes-1-A",
+          "ipa": "[ˈpendɾe]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-2-a.mp3",
+          "transcript": "arbre",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-2-A",
+          "role": "quiz",
+          "bank": "dubtes-2-A",
+          "ipa": "[ˈaɾbɾe]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-2-b.mp3",
+          "transcript": "arbre",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-2-B",
+          "role": "quiz",
+          "bank": "dubtes-2-B",
+          "ipa": "[ˈabɾe]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-3-a.mp3",
+          "transcript": "llençol",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-3-A",
+          "role": "quiz",
+          "bank": "dubtes-3-A",
+          "ipa": "[ʎenˈsɔl]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-3-b.mp3",
+          "transcript": "llençol",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-3-B",
+          "role": "quiz",
+          "bank": "dubtes-3-B",
+          "ipa": "[ʎanˈsɔl]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-4-a.mp3",
+          "transcript": "Josep",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-4-A",
+          "role": "quiz",
+          "bank": "dubtes-4-A",
+          "ipa": "[dʒuˈzɛp]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-5-a.mp3",
+          "transcript": "escala",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-5-A",
+          "role": "quiz",
+          "bank": "dubtes-5-A",
+          "ipa": "[esˈkala]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-5-b.mp3",
+          "transcript": "escala",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-5-B",
+          "role": "quiz",
+          "bank": "dubtes-5-B",
+          "ipa": "[asˈkala]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-6-a.mp3",
+          "transcript": "Vicentet",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-6-A",
+          "role": "quiz",
+          "bank": "dubtes-6-A",
+          "ipa": "[visenˈtet]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-6-b.mp3",
+          "transcript": "Vicentet",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-dubtes-6-B",
+          "role": "quiz",
+          "bank": "dubtes-6-B",
+          "ipa": "[visanˈtet]"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-2-a.mp3",
+          "transcript": "arbre",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/dubtes-frase.mp3",
+          "transcript": "L’arbre fa ombra.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",
@@ -2579,10 +3517,10 @@
       ],
       "focus": "[ɛ…ɛ] · [ɔ…ɔ]",
       "review": {
-        "status": "pending",
-        "reviewer": null,
-        "date": null,
-        "ipa": null
+        "status": "approved",
+        "reviewer": "Professora de Valencià",
+        "date": "2026-12-25",
+        "ipa": "[ɛ…ɛ] · [ɔ…ɔ]"
       },
       "kind": "variants",
       "sources": [
@@ -2597,7 +3535,103 @@
         "Benidorm",
         "Marina Baixa"
       ],
-      "samples": [],
+      "samples": [
+        {
+          "file": "./audio/pepetps/parlars-1-a.mp3",
+          "transcript": "terra",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-parlars-1-A",
+          "role": "quiz",
+          "bank": "parlars-1-A",
+          "ipa": "[ˈtɛrɛ]"
+        },
+        {
+          "file": "./audio/pepetps/parlars-1-b.mp3",
+          "transcript": "terra",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-parlars-1-B",
+          "role": "quiz",
+          "bank": "parlars-1-B",
+          "ipa": "[ˈtɛra]"
+        },
+        {
+          "file": "./audio/pepetps/parlars-2-a.mp3",
+          "transcript": "pilota",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-parlars-2-A",
+          "role": "quiz",
+          "bank": "parlars-2-A",
+          "ipa": "[piˈlɔta]"
+        },
+        {
+          "file": "./audio/pepetps/parlars-2-b.mp3",
+          "transcript": "pilota",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-parlars-2-B",
+          "role": "quiz",
+          "bank": "parlars-2-B",
+          "ipa": "[piˈlɔtɔ]"
+        },
+        {
+          "file": "./audio/pepetps/parlars-3-a.mp3",
+          "transcript": "tela",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-parlars-3-A",
+          "role": "quiz",
+          "bank": "parlars-3-A",
+          "ipa": "[ˈtɛlɛ]"
+        },
+        {
+          "file": "./audio/pepetps/parlars-4-a.mp3",
+          "transcript": "caixa",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-parlars-4-A",
+          "role": "quiz",
+          "bank": "parlars-4-A",
+          "ipa": "[ˈkajʃa]"
+        },
+        {
+          "file": "./audio/pepetps/parlars-4-b.mp3",
+          "transcript": "caixa",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-parlars-4-B",
+          "role": "quiz",
+          "bank": "parlars-4-B",
+          "ipa": "[ˈkaʃa]"
+        },
+        {
+          "file": "./audio/pepetps/parlars-2-a.mp3",
+          "transcript": "pilota",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-0",
+          "role": "reference"
+        },
+        {
+          "file": "./audio/pepetps/parlars-frase.mp3",
+          "transcript": "La pilota és a terra.",
+          "locality": "Benidorm",
+          "rights": "Pepetps: Autoritze l’ús de la meua veu en l’app gratuïta SonaMillor, inclosa la distribució pública dels fitxers i l’ús sense connexió. Sé que, si retire el permís, la veu es llevarà de l’app, però en poden quedar còpies ja descarregades i en l’historial públic del projecte. Acceptat el 2026-12-24.",
+          "speakerId": "pepetps",
+          "id": "pepetps-ref-1",
+          "role": "reference"
+        }
+      ],
       "questions": [],
       "acceptedVariants": [],
       "estimatedMinutes": "3–5",

@@ -589,13 +589,15 @@ async function route(shiftFocus = true) {
   render();
   if (shiftFocus) $('#main').focus();
   if (!activeLesson) return;
+  const lesson = activeLesson;
   const version = requestVersion;
   try {
     const blob = await takes('readonly', store => store.get(id));
     if (blob && requestVersion === version && !attempt && !asking && !recorder) { setAttempt(blob,true); render(); }
   } catch { /* Storage is optional for an unsaved attempt. */ }
   if (worker?.controller) {
-    const available = await packet('has',id,[]);
+    /* La primera vegada que s’obri una lliçó, se’n guarden les veus per a usar-la sense connexió. */
+    const available = await packet('has',id,[]) || (approved(lesson) && await packet('download',id,packFiles(lesson)));
     if (available && requestVersion === version) {
       offlineStatus = 'offlineReady';
       const target = $('#offline-state');
