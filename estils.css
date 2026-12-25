@@ -312,3 +312,9 @@ body[data-page=practice] .run-head { margin-bottom:calc(14*var(--u)); }
 .avl { display:block; margin-top:6px; padding-top:6px; border-top:1px solid #c99a4d; font-size:13px; font-weight:650; }
 .ipa { font-family:var(--ipa); }
 .small,.lessons .module small,.avl { font-weight:450; }
+
+.theory { margin-top:8px; }
+.theory summary { min-height:44px; display:flex; align-items:center; gap:8px; cursor:pointer; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.theory summary::after { content:""; width:8px; height:8px; border:solid; border-width:0 2px 2px 0; transform:rotate(45deg) translateY(-2px); }
+.theory[open] summary::after { transform:rotate(-135deg) translate(-2px,-2px); }
+.theory p { margin-bottom:8px; font-stretch:90%; font-size:15px; line-height:1.4; }

@@ -3933,5 +3933,647 @@
       "labials",
       "parlars"
     ]
-  }
+  },
+  "theory": [
+    {
+      "id": "e-tonica",
+      "questions": [
+        "vocals-0",
+        "vocals-3"
+      ],
+      "rule": {
+        "va": "El valencià té dos es tòniques: l’oberta [ɛ] i la tancada [e]. El canvi pot distingir paraules: set, el número, i set, les ganes de beure.",
+        "es": "El valenciano tiene dos es tónicas: la abierta [ɛ] y la cerrada [e]. El cambio puede distinguir palabras: set, el número, y set, las ganas de beber.",
+        "en": "Valencian has two stressed e sounds: open [ɛ] and close [e]. Swapping them can change the word: set, the number, and set, thirst."
+      },
+      "how": {
+        "va": "Per a [ɛ], baixa més la mandíbula i la llengua. Per a [e], puja-les un poc.",
+        "es": "Para [ɛ], baja más la mandíbula y la lengua. Para [e], súbelas un poco.",
+        "en": "For [ɛ], lower your jaw and tongue. For [e], raise them slightly."
+      },
+      "examples": "oberta: mel, cel, verd · tancada: més, València"
+    },
+    {
+      "id": "eu",
+      "questions": [
+        "vocals-1"
+      ],
+      "rule": {
+        "va": "En el diftong eu, la e sol ser oberta. Algunes paraules se n’ixen, com creu, greu, meu i déu.",
+        "es": "En el diptongo eu, la e suele ser abierta. Algunas palabras se salen de la regla, como creu, greu, meu y déu.",
+        "en": "In the diphthong eu, the e is usually open. Some words are exceptions, such as creu, greu, meu and déu."
+      },
+      "how": {
+        "va": "Comença amb la boca oberta i acaba arredonint els llavis: [ɛw].",
+        "es": "Empieza con la boca abierta y acaba redondeando los labios: [ɛw].",
+        "en": "Start with your mouth open and finish by rounding your lips: [ɛw]."
+      },
+      "examples": "oberta: deu, preu, peu · tancada: déu, creu, meu"
+    },
+    {
+      "id": "e-accent",
+      "questions": [
+        "vocals-4"
+      ],
+      "rule": {
+        "va": "Davant de l, ll i rr, la e tònica sol ser oberta. L’accent no sempre et guia: València, què, perquè i època s’escriuen amb è, però es diuen amb [e].",
+        "es": "Ante l, ll y rr, la e tónica suele ser abierta. La tilde no siempre te orienta: València, què, perquè y època se escriben con è, pero se dicen con [e].",
+        "en": "Before l, ll and rr, stressed e is usually open. The accent mark is not always a guide: València, què, perquè and època are written with è but said with [e]."
+      },
+      "how": {
+        "va": "Digues terra amb la boca ben oberta i València amb la boca més tancada.",
+        "es": "Di terra con la boca bien abierta y València con la boca más cerrada.",
+        "en": "Say terra with a wide mouth and València with a narrower one."
+      },
+      "examples": "oberta: terra, serra, mel · tancada: València, època"
+    },
+    {
+      "id": "o-tonica",
+      "questions": [
+        "vocals-5",
+        "vocals-6"
+      ],
+      "rule": {
+        "va": "També hi ha dos os tòniques: l’oberta [ɔ] i la tancada [o]. Poden distingir paraules: dona, el nom, i dóna, del verb donar.",
+        "es": "También hay dos oes tónicas: la abierta [ɔ] y la cerrada [o]. Pueden distinguir palabras: dona, el nombre, y dóna, del verbo donar.",
+        "en": "There are also two stressed o sounds: open [ɔ] and close [o]. They can tell words apart: dona, woman, and dóna, from the verb donar."
+      },
+      "how": {
+        "va": "Per a [ɔ], baixa la mandíbula. Per a [o], puja-la i tanca més el cercle dels llavis.",
+        "es": "Para [ɔ], baja la mandíbula. Para [o], súbela y cierra más el círculo de los labios.",
+        "en": "For [ɔ], lower your jaw. For [o], raise it and round your lips more tightly."
+      },
+      "examples": "oberta: cor, dona, porta · tancada: dolç, dóna"
+    },
+    {
+      "id": "ou",
+      "questions": [
+        "vocals-2"
+      ],
+      "rule": {
+        "va": "En el diftong ou, la o sol ser oberta. La forma sou del verb ser té la o tancada.",
+        "es": "En el diptongo ou, la o suele ser abierta. La forma sou del verbo ser tiene la o cerrada.",
+        "en": "In the diphthong ou, the o is usually open. The verb form sou, from ser, has a close o."
+      },
+      "how": {
+        "va": "En els dos casos acaba amb els llavis redons. El que canvia és l’obertura del principi.",
+        "es": "En los dos casos acaba con los labios redondos. Lo que cambia es la apertura del principio.",
+        "en": "Both end with rounded lips. What changes is how open you start."
+      },
+      "examples": "oberta: sou (salari), ou, bou · tancada: vosaltres sou"
+    },
+    {
+      "id": "ota",
+      "questions": [
+        "vocals-7"
+      ],
+      "rule": {
+        "va": "Hi ha terminacions que solen portar la o oberta, com -ota. La bota de calçar és una excepció.",
+        "es": "Hay terminaciones que suelen llevar la o abierta, como -ota. La bota de calzar es una excepción.",
+        "en": "Some endings usually have an open o, such as -ota. Bota, the footwear, is an exception."
+      },
+      "how": {
+        "va": "Aprén la regla amb pilota i recorda bota a banda.",
+        "es": "Aprende la regla con pilota y recuerda bota aparte.",
+        "en": "Learn the rule with pilota and remember bota separately."
+      },
+      "examples": "oberta: pilota, granota · tancada: bota"
+    },
+    {
+      "id": "s-sonora",
+      "questions": [
+        "sonoritat-1"
+      ],
+      "rule": {
+        "va": "Una s sola entre vocals es diu sonora, [z]. Per a escriure el so sord [s] entre vocals s’usa ss, ç, o c davant de e i i.",
+        "es": "Una s sola entre vocales se dice sonora, [z]. Para escribir el sonido sordo [s] entre vocales se usa ss, ç, o c ante e e i.",
+        "en": "A single s between vowels is voiced, [z]. Voiceless [s] between vowels is written ss, ç, or c before e and i."
+      },
+      "how": {
+        "va": "Posa’t la mà a la gola i allarga la consonant. En [z] ha de vibrar; en [s], no.",
+        "es": "Ponte la mano en la garganta y alarga la consonante. En [z] debe vibrar; en [s], no.",
+        "en": "Put your hand on your throat and hold the consonant. It should buzz for [z] but not for [s]."
+      },
+      "examples": "sonora: casa, posar, rosa · sorda: caça, passa"
+    },
+    {
+      "id": "z",
+      "questions": [
+        "sonoritat-3"
+      ],
+      "rule": {
+        "va": "La lletra z representa el so sonor [z]. Dir-la com una s sorda no és recomanable en l’estàndard.",
+        "es": "La letra z representa el sonido sonoro [z]. Decirla como una s sorda no es recomendable en el estándar.",
+        "en": "The letter z stands for voiced [z]. Saying it as a voiceless s is not recommended in the standard."
+      },
+      "how": {
+        "va": "Comença amb un zumzeig, com el d’una abella, i enllaça’l amb la vocal.",
+        "es": "Empieza con un zumbido, como el de una abeja, y enlázalo con la vocal.",
+        "en": "Start with a buzz, like a bee, and run it into the vowel."
+      },
+      "examples": "zero, zona, onze, dotze"
+    },
+    {
+      "id": "ss",
+      "questions": [
+        "sonoritat-4"
+      ],
+      "rule": {
+        "va": "La grafia ss sempre representa una s sorda. Fer sonora la de comissió és una ultracorrecció: aplicar una regla on no toca.",
+        "es": "La grafía ss siempre representa una s sorda. Hacer sonora la de comissió es una ultracorrección: aplicar una regla donde no toca.",
+        "en": "The spelling ss always stands for voiceless s. Voicing it in comissió is a hypercorrection: a rule applied in the wrong place."
+      },
+      "how": {
+        "va": "Deixa eixir l’aire sense fer vibrar la gola.",
+        "es": "Deja salir el aire sin hacer vibrar la garganta.",
+        "en": "Let the air out without buzzing your throat."
+      },
+      "examples": "comissió, passar, tassa, professora"
+    },
+    {
+      "id": "itzar",
+      "questions": [
+        "sonoritat-5"
+      ],
+      "rule": {
+        "va": "En els verbs acabats en -itzar, les lletres tz es pronuncien com una [z] simple. En altres paraules, com dotze, sí que es diu [dz].",
+        "es": "En los verbos acabados en -itzar, las letras tz se pronuncian como una [z] simple. En otras palabras, como dotze, sí se dice [dz].",
+        "en": "In verbs ending in -itzar, the letters tz are said as a simple [z]. In other words, such as dotze, they are [dz]."
+      },
+      "how": {
+        "va": "No talles l’aire abans de la z: passa directament de la i al zumzeig.",
+        "es": "No cortes el aire antes de la z: pasa directamente de la i al zumbido.",
+        "en": "Do not stop the air before the z: go straight from i to the buzz."
+      },
+      "examples": "analitzar, organitzar, realitzar"
+    },
+    {
+      "id": "v-b",
+      "questions": [
+        "labials-1",
+        "labials-2",
+        "labials-3"
+      ],
+      "rule": {
+        "va": "La v es diu amb les dents i el llavi, [v]. La b es diu amb els dos llavis, [b]. En alguns parlars tot sona [b] i és acceptable, però en l’estàndard és preferible distingir-les.",
+        "es": "La v se dice con los dientes y el labio, [v]. La b se dice con los dos labios, [b]. En algunas hablas todo suena [b] y es aceptable, pero en el estándar es preferible distinguirlas.",
+        "en": "V is made with teeth and lip, [v]. B is made with both lips, [b]. Some varieties use [b] for both, which is acceptable, but the standard prefers to keep them apart."
+      },
+      "how": {
+        "va": "Per a [v], recolza les dents de dalt en el llavi de baix i fes vibrar la gola.",
+        "es": "Para [v], apoya los dientes de arriba en el labio de abajo y haz vibrar la garganta.",
+        "en": "For [v], rest your top teeth on your lower lip and buzz your throat."
+      },
+      "examples": "v: vell, vena, viure · b: bell, bena, bou"
+    },
+    {
+      "id": "aves",
+      "questions": [
+        "labials-4"
+      ],
+      "rule": {
+        "va": "En l’imperfet dels verbs en -ar, la v s’ha de sentir. Fer-la caure, com en parlaes, no és recomanable en l’estàndard.",
+        "es": "En el imperfecto de los verbos en -ar, la v debe oírse. Perderla, como en parlaes, no es recomendable en el estándar.",
+        "en": "In the imperfect of -ar verbs, the v must be heard. Dropping it, as in parlaes, is not recommended in the standard."
+      },
+      "how": {
+        "va": "Toca el llavi amb les dents entre les dos vocals: parla-ves.",
+        "es": "Toca el labio con los dientes entre las dos vocales: parla-ves.",
+        "en": "Touch your lip with your teeth between the two vowels: parla-ves."
+      },
+      "examples": "parlava, cantaves, estàvem"
+    },
+    {
+      "id": "tj-tx",
+      "questions": [
+        "sonoritat-2",
+        "africades-1"
+      ],
+      "rule": {
+        "va": "En l’estàndard, g davant de e i i, j, tg i tj es diuen [dʒ], amb vibració. La grafia tx es diu [tʃ], sense vibració.",
+        "es": "En el estándar, g ante e e i, j, tg y tj se dicen [dʒ], con vibración. La grafía tx se dice [tʃ], sin vibración.",
+        "en": "In the standard, g before e and i, j, tg and tj are [dʒ], with voicing. The spelling tx is [tʃ], without it."
+      },
+      "how": {
+        "va": "La boca fa el mateix en els dos sons. Per a [dʒ], afig-hi la vibració de la gola.",
+        "es": "La boca hace lo mismo en los dos sonidos. Para [dʒ], añade la vibración de la garganta.",
+        "en": "Your mouth does the same for both. For [dʒ], add the buzz in your throat."
+      },
+      "examples": "[dʒ]: gelat, jugar, fetge, platja · [tʃ]: cotxe"
+    },
+    {
+      "id": "ix",
+      "questions": [
+        "africades-2"
+      ],
+      "rule": {
+        "va": "Després de vocal, el grup ix es diu amb [ʃ], un so que el castellà estàndard no té. En l’estàndard també sol sonar la i: [jʃ]. Canviar-lo per una s no és recomanable.",
+        "es": "Después de vocal, el grupo ix se dice con [ʃ], un sonido que el castellano estándar no tiene. En el estándar también suele sonar la i: [jʃ]. Cambiarlo por una s no es recomendable.",
+        "en": "After a vowel, the group ix is said with [ʃ], like English sh. In the standard the i is usually heard too: [jʃ]. Replacing it with s is not recommended."
+      },
+      "how": {
+        "va": "Tira la llengua un poc arrere i avança els llavis, com quan demanes silenci.",
+        "es": "Echa la lengua un poco atrás y adelanta los labios, como cuando pides silencio.",
+        "en": "Pull your tongue back a little and push your lips forward, as when you ask for silence."
+      },
+      "examples": "caixa, peix, cuixa, deixar"
+    },
+    {
+      "id": "x-inicial",
+      "questions": [
+        "africades-3"
+      ],
+      "rule": {
+        "va": "Al principi de paraula, la x pot ser [ʃ], com en Xàtiva, o [tʃ], com en xiquet. Afegir una vocal davant de [ʃ] no és recomanable en l’estàndard.",
+        "es": "Al principio de palabra, la x puede ser [ʃ], como en Xàtiva, o [tʃ], como en xiquet. Añadir una vocal ante [ʃ] no es recomendable en el estándar.",
+        "en": "At the start of a word, x can be [ʃ], as in Xàtiva, or [tʃ], as in xiquet. Adding a vowel before [ʃ] is not recommended in the standard."
+      },
+      "how": {
+        "va": "Prepara la boca per a demanar silenci i comença directament amb eixe so.",
+        "es": "Prepara la boca para pedir silencio y empieza directamente con ese sonido.",
+        "en": "Set your mouth as if to say sh and start straight on that sound."
+      },
+      "examples": "[ʃ]: Xàtiva · [tʃ]: xiquet, xic"
+    },
+    {
+      "id": "ll",
+      "questions": [
+        "palatals-1",
+        "palatals-3",
+        "palatals-4"
+      ],
+      "rule": {
+        "va": "La ll és un so lateral, [ʎ]: l’aire ix pels costats de la llengua. Pot anar al principi, al mig o al final. Convertir-la en una i no és recomanable en l’estàndard.",
+        "es": "La ll es un sonido lateral, [ʎ]: el aire sale por los lados de la lengua. Puede ir al principio, en medio o al final. Convertirla en una i no es recomendable en el estándar.",
+        "en": "Ll is a lateral sound, [ʎ]: air flows past the sides of the tongue. It can come first, in the middle or last. Turning it into a y sound is not recommended in the standard."
+      },
+      "how": {
+        "va": "Apega el centre de la llengua al paladar i no la soltes fins que acabe el so.",
+        "es": "Pega el centro de la lengua al paladar y no la sueltes hasta que acabe el sonido.",
+        "en": "Press the middle of your tongue to the palate and hold it until the sound ends."
+      },
+      "examples": "lluna, palla, all, ull, cavall"
+    },
+    {
+      "id": "ja",
+      "questions": [
+        "palatals-5"
+      ],
+      "rule": {
+        "va": "La j sol ser [dʒ], però en ja i jo es diu [j], com una i breu. Són dos paraules molt usades que cal aprendre a banda.",
+        "es": "La j suele ser [dʒ], pero en ja y jo se dice [j], como una i breve. Son dos palabras muy usadas que hay que aprender aparte.",
+        "en": "J is usually [dʒ], but in ja and jo it is [j], like English y. They are two very common words to learn separately."
+      },
+      "how": {
+        "va": "Comença amb una i molt curta i obri de seguida la boca.",
+        "es": "Empieza con una i muy corta y abre enseguida la boca.",
+        "en": "Start with a very short y and open your mouth straight away."
+      },
+      "examples": "[j]: ja, jo · [dʒ]: jugar, jove"
+    },
+    {
+      "id": "ela",
+      "questions": [
+        "ela-1",
+        "ela-2"
+      ],
+      "rule": {
+        "va": "La ela valenciana és velar, [ɫ]: a més de la punta, també treballa la part de darrere de la llengua. Es nota sobretot a final de paraula. No s’ha de confondre amb la [ʎ] de mall.",
+        "es": "La ele valenciana es velar, [ɫ]: además de la punta, también trabaja la parte de atrás de la lengua. Se nota sobre todo a final de palabra. No debe confundirse con la [ʎ] de mall.",
+        "en": "Valencian l is velar, [ɫ]: the back of the tongue works as well as the tip. It is clearest at the end of a word. Do not confuse it with the [ʎ] in mall."
+      },
+      "how": {
+        "va": "Toca darrere de les dents amb la punta i, alhora, acosta la part de darrere al vel del paladar.",
+        "es": "Toca detrás de los dientes con la punta y, a la vez, acerca la parte de atrás al velo del paladar.",
+        "en": "Touch behind your teeth with the tip and, at the same time, raise the back of your tongue."
+      },
+      "examples": "[ɫ]: sal, mal, pardal · [ʎ]: mall, all"
+    },
+    {
+      "id": "tl",
+      "questions": [
+        "ela-3"
+      ],
+      "rule": {
+        "va": "En paraules tradicionals com ametla o guatla, la t no sona com a t. L’estàndard preferix una ela llarga, [ll], i també admet la simple. En cultismes com atlàntic es diu [dl].",
+        "es": "En palabras tradicionales como ametla o guatla, la t no suena como t. El estándar prefiere una ele larga, [ll], y también admite la simple. En cultismos como atlàntic se dice [dl].",
+        "en": "In traditional words such as ametla or guatla, the t is not said as t. The standard prefers a long l, [ll], and also accepts a single one. In learned words such as atlàntic it is [dl]."
+      },
+      "how": {
+        "va": "Posa la llengua per a la ela i mantín-la-hi un instant més.",
+        "es": "Pon la lengua para la ele y mantenla ahí un instante más.",
+        "en": "Place your tongue for l and hold it there a moment longer."
+      },
+      "examples": "[ll]: ametla, guatla · [dl]: atlàntic, atleta"
+    },
+    {
+      "id": "tll",
+      "questions": [
+        "ela-4"
+      ],
+      "rule": {
+        "va": "El grup tll es diu com una [ʎ] simple. No cal fer sentir la t ni allargar el so.",
+        "es": "El grupo tll se dice como una [ʎ] simple. No hace falta que se oiga la t ni alargar el sonido.",
+        "en": "The group tll is said as a single [ʎ]. The t is not heard and the sound is not lengthened."
+      },
+      "how": {
+        "va": "Passa de la vocal a la ll directament, sense parar l’aire.",
+        "es": "Pasa de la vocal a la ll directamente, sin parar el aire.",
+        "en": "Go from the vowel straight to ll without stopping the air."
+      },
+      "examples": "bitllet, ratlla, rotllo"
+    },
+    {
+      "id": "l-geminada",
+      "questions": [
+        "ela-5"
+      ],
+      "rule": {
+        "va": "La l·l no és una ll: representa una ela. En l’estàndard es diu normalment simple, i allargar-la és propi dels registres molt formals.",
+        "es": "La l·l no es una ll: representa una ele. En el estándar se dice normalmente simple, y alargarla es propio de los registros muy formales.",
+        "en": "L·l is not ll: it stands for an l sound. In the standard it is normally single, and lengthening it belongs to very formal speech."
+      },
+      "how": {
+        "va": "Usa la punta de la llengua, no el centre.",
+        "es": "Usa la punta de la lengua, no el centro.",
+        "en": "Use the tip of your tongue, not the middle."
+      },
+      "examples": "novel·la, il·lusió, col·legi"
+    },
+    {
+      "id": "s-enllac",
+      "questions": [
+        "enllac-1"
+      ],
+      "rule": {
+        "va": "La s final sola és sorda. Si la paraula següent comença per vocal o consonant sonora i no fas pausa, es torna sonora: [z].",
+        "es": "La s final sola es sorda. Si la palabra siguiente empieza por vocal o consonante sonora y no haces pausa, se vuelve sonora: [z].",
+        "en": "On its own, final s is voiceless. If the next word starts with a vowel or a voiced consonant and you do not pause, it becomes voiced: [z]."
+      },
+      "how": {
+        "va": "Digues dos amics com si fora una paraula: do-za-mics.",
+        "es": "Di dos amics como si fuera una palabra: do-za-mics.",
+        "en": "Say dos amics as one word: do-za-mics."
+      },
+      "examples": "[z]: dos amics, els ulls, les mans · [s]: dos, els peus"
+    },
+    {
+      "id": "ig-enllac",
+      "questions": [
+        "enllac-2",
+        "enllac-4"
+      ],
+      "rule": {
+        "va": "El dígraf -ig final sona [tʃ] davant de pausa o de consonant sorda. Davant de vocal o de consonant sonora es fa [dʒ].",
+        "es": "El dígrafo -ig final suena [tʃ] ante pausa o consonante sorda. Ante vocal o consonante sonora se hace [dʒ].",
+        "en": "Final -ig is [tʃ] before a pause or a voiceless consonant. Before a vowel or a voiced consonant it becomes [dʒ]."
+      },
+      "how": {
+        "va": "No separes les paraules i mantín la vibració de la gola fins a la vocal.",
+        "es": "No separes las palabras y mantén la vibración de la garganta hasta la vocal.",
+        "en": "Do not split the words, and keep your throat buzzing until the vowel."
+      },
+      "examples": "[dʒ]: roig encés, mig any · [tʃ]: roig, mig quilo"
+    },
+    {
+      "id": "ix-enllac",
+      "questions": [
+        "enllac-3"
+      ],
+      "rule": {
+        "va": "La [ʃ] final seguix la mateixa regla que la s. Davant de vocal o de consonant sonora es fa [ʒ]; davant de consonant sorda es queda en [ʃ].",
+        "es": "La [ʃ] final sigue la misma regla que la s. Ante vocal o consonante sonora se hace [ʒ]; ante consonante sorda se queda en [ʃ].",
+        "en": "Final [ʃ] follows the same rule as s. Before a vowel or a voiced consonant it becomes [ʒ]; before a voiceless consonant it stays [ʃ]."
+      },
+      "how": {
+        "va": "Mantín la boca de [ʃ] i posa en marxa la gola: [ʒ].",
+        "es": "Mantén la boca de [ʃ] y pon en marcha la garganta: [ʒ].",
+        "en": "Keep your mouth in the [ʃ] position and switch on your throat: [ʒ]."
+      },
+      "examples": "[ʒ]: peix al forn, el mateix any · [ʃ]: peix fregit"
+    },
+    {
+      "id": "vocals-contacte",
+      "questions": [
+        "contacte-1"
+      ],
+      "rule": {
+        "va": "Quan dos vocals àtones es toquen entre paraules, en la parla fluida sovint només se’n sent una. Si parles a poc a poc o fas pausa, sonen les dos.",
+        "es": "Cuando dos vocales átonas se tocan entre palabras, en el habla fluida a menudo solo se oye una. Si hablas despacio o haces pausa, suenan las dos.",
+        "en": "When two unstressed vowels meet across words, fluent speech often keeps only one. If you speak slowly or pause, both are heard."
+      },
+      "how": {
+        "va": "Llig el grup d’una tirada, sense tornar a arrancar la veu en la segona paraula.",
+        "es": "Lee el grupo de un tirón, sin volver a arrancar la voz en la segunda palabra.",
+        "en": "Read the group in one go, without restarting your voice on the second word."
+      },
+      "examples": "una escala, mitja hora, onze anys"
+    },
+    {
+      "id": "no-ho",
+      "questions": [
+        "contacte-2"
+      ],
+      "rule": {
+        "va": "El pronom ho canvia segons el lloc. Darrere de no s’unix a la vocal i forma un diftong: [now]. Darrere d’un verb es diu [o], com en portar-ho.",
+        "es": "El pronombre ho cambia según el lugar. Detrás de no se une a la vocal y forma un diptongo: [now]. Detrás de un verbo se dice [o], como en portar-ho.",
+        "en": "The pronoun ho changes with its position. After no it joins the vowel and forms a diphthong: [now]. After a verb it is [o], as in portar-ho."
+      },
+      "how": {
+        "va": "Digues nou i, sense parar, sé.",
+        "es": "Di nou y, sin parar, sé.",
+        "en": "Say nou and, without stopping, sé."
+      },
+      "examples": "no ho sé, no ho vull, portar-ho"
+    },
+    {
+      "id": "oclusives",
+      "questions": [
+        "contacte-3"
+      ],
+      "rule": {
+        "va": "Les consonants finals p, t i c, i també b, d i g, són sordes davant de pausa, de vocal o de consonant sorda. Només es fan sonores davant d’una consonant sonora. En això són diferents de la s.",
+        "es": "Las consonantes finales p, t y c, y también b, d y g, son sordas ante pausa, vocal o consonante sorda. Solo se hacen sonoras ante una consonante sonora. En eso son diferentes de la s.",
+        "en": "Final p, t and c, and also b, d and g, are voiceless before a pause, a vowel or a voiceless consonant. They only become voiced before a voiced consonant. In this they differ from s."
+      },
+      "how": {
+        "va": "En club animat, acaba en [p]. En club d’amics, la d ja t’obliga a fer vibrar la gola.",
+        "es": "En club animat, acaba en [p]. En club d’amics, la d ya te obliga a hacer vibrar la garganta.",
+        "en": "In club animat, end on [p]. In club d’amics, the d already makes your throat buzz."
+      },
+      "examples": "[b]: club d’amics · [p]: club, club animat"
+    },
+    {
+      "id": "t-final",
+      "questions": [
+        "contacte-4"
+      ],
+      "rule": {
+        "va": "En l’estàndard, la t final del grup nt s’ha de sentir davant de vocal. Si cau, quant és es pot confondre amb quan és.",
+        "es": "En el estándar, la t final del grupo nt debe oírse ante vocal. Si cae, quant és se puede confundir con quan és.",
+        "en": "In the standard, the final t of nt must be heard before a vowel. If it drops, quant és can be mistaken for quan és."
+      },
+      "how": {
+        "va": "Enganxa la t a la vocal següent: quan-tés.",
+        "es": "Pega la t a la vocal siguiente: quan-tés.",
+        "en": "Attach the t to the next vowel: quan-tés."
+      },
+      "examples": "quant és, sant Antoni, vint anys"
+    },
+    {
+      "id": "r-pronom",
+      "questions": [
+        "contacte-5"
+      ],
+      "rule": {
+        "va": "La r final de l’infinitiu ha de sonar quan darrere va un pronom feble. Fer-la caure, com en portà-li, no és recomanable en l’estàndard.",
+        "es": "La r final del infinitivo debe sonar cuando detrás va un pronombre débil. Perderla, como en portà-li, no es recomendable en el estándar.",
+        "en": "The final r of the infinitive must be heard when a weak pronoun follows. Dropping it, as in portà-li, is not recommended in the standard."
+      },
+      "how": {
+        "va": "Fes un colp curt amb la punta de la llengua i passa al pronom.",
+        "es": "Haz un golpe corto con la punta de la lengua y pasa al pronombre.",
+        "en": "Give one quick tap with the tip of your tongue and move on to the pronoun."
+      },
+      "examples": "portar-li, canviar-lo, dir-me"
+    },
+    {
+      "id": "prendre",
+      "questions": [
+        "dubtes-1"
+      ],
+      "rule": {
+        "va": "En prendre i els seus compostos, la primera r s’escriu però no sona en l’infinitiu, el futur i el condicional. En altres formes, com pren, la r sí que sona.",
+        "es": "En prendre y sus compuestos, la primera r se escribe pero no suena en el infinitivo, el futuro y el condicional. En otras formas, como pren, la r sí suena.",
+        "en": "In prendre and its compounds, the first r is written but silent in the infinitive, future and conditional. In other forms, such as pren, the r is heard."
+      },
+      "how": {
+        "va": "Passa directament de la p a la e: pen-dre.",
+        "es": "Pasa directamente de la p a la e: pen-dre.",
+        "en": "Go straight from p to e: pen-dre."
+      },
+      "examples": "sense r: prendre, aprendre, sorprendre · amb r: pren"
+    },
+    {
+      "id": "arbre",
+      "questions": [
+        "dubtes-2"
+      ],
+      "rule": {
+        "va": "En arbre, marbre, diners i dimarts, la r de la primera síl·laba, o la d’abans de la s, pot sonar o no. Les dos pronúncies són pròpies de l’estàndard.",
+        "es": "En arbre, marbre, diners y dimarts, la r de la primera sílaba, o la de antes de la s, puede sonar o no. Las dos pronunciaciones son propias del estándar.",
+        "en": "In arbre, marbre, diners and dimarts, the r in the first syllable, or the one before s, may be heard or not. Both pronunciations belong to the standard."
+      },
+      "how": {
+        "va": "Tria la que et siga natural i sigues constant. No cal forçar la r.",
+        "es": "Elige la que te resulte natural y sé constante. No hace falta forzar la r.",
+        "en": "Pick the one that comes naturally and stick to it. There is no need to force the r."
+      },
+      "examples": "arbre, marbre, perdre, diners, dimarts"
+    },
+    {
+      "id": "e-atona",
+      "questions": [
+        "dubtes-3"
+      ],
+      "rule": {
+        "va": "En algunes paraules, la e d’abans de la síl·laba forta pot sonar [e] o [a]. Les dos són pròpies de l’estàndard. No passa en totes: cal aprendre quines són.",
+        "es": "En algunas palabras, la e de antes de la sílaba fuerte puede sonar [e] o [a]. Las dos son propias del estándar. No pasa en todas: hay que aprender cuáles son.",
+        "en": "In some words, the e before the stressed syllable can be [e] or [a]. Both belong to the standard. It does not happen in every word: you have to learn which."
+      },
+      "how": {
+        "va": "Mantín la força en l’última síl·laba: llen-ÇOL. La primera vocal és breu.",
+        "es": "Mantén la fuerza en la última sílaba: llen-ÇOL. La primera vocal es breve.",
+        "en": "Keep the stress on the last syllable: llen-ÇOL. The first vowel is short."
+      },
+      "examples": "llençol, sencer, lleuger, terròs, albergina"
+    },
+    {
+      "id": "josep",
+      "questions": [
+        "dubtes-4"
+      ],
+      "rule": {
+        "va": "En Josep i Joan, la o àtona sona [u]. En Josep, a més, la s entre vocals és sonora i la e és oberta.",
+        "es": "En Josep y Joan, la o átona suena [u]. En Josep, además, la s entre vocales es sonora y la e es abierta.",
+        "en": "In Josep and Joan, unstressed o is [u]. In Josep, the s between vowels is also voiced and the e is open."
+      },
+      "how": {
+        "va": "Digues ju-ZEP, amb zumzeig en la s i la boca oberta en la e.",
+        "es": "Di ju-ZEP, con zumbido en la s y la boca abierta en la e.",
+        "en": "Say ju-ZEP, with a buzz on the s and an open mouth on the e."
+      },
+      "examples": "Josep, Joan"
+    },
+    {
+      "id": "es-en",
+      "questions": [
+        "dubtes-5"
+      ],
+      "rule": {
+        "va": "En paraules que comencen per en-, em- o es-, la e inicial es pot dir [e] o [a]. L’AVL dona exemples com enveja i espenta. A escala li apliquem la mateixa regla.",
+        "es": "En palabras que empiezan por en-, em- o es-, la e inicial se puede decir [e] o [a]. La AVL da ejemplos como enveja y espenta. A escala le aplicamos la misma regla.",
+        "en": "In words starting with en-, em- or es-, the first e can be [e] or [a]. The AVL gives examples such as enveja and espenta. We apply the same rule to escala."
+      },
+      "how": {
+        "va": "No canvies l’escriptura: s’escriu sempre amb e.",
+        "es": "No cambies la escritura: se escribe siempre con e.",
+        "en": "Do not change the spelling: it is always written with e."
+      },
+      "examples": "escala, enveja, espenta, estimar"
+    },
+    {
+      "id": "vicentet",
+      "questions": [
+        "dubtes-6"
+      ],
+      "rule": {
+        "va": "En afegir -et, la força passa al final: Vicent, Vicentet. La e queda àtona i, en la parla popular, sovint es diu [a]. Miquelet i Micalet mostren el mateix canvi.",
+        "es": "Al añadir -et, la fuerza pasa al final: Vicent, Vicentet. La e queda átona y, en el habla popular, a menudo se dice [a]. Miquelet y Micalet muestran el mismo cambio.",
+        "en": "Adding -et moves the stress to the end: Vicent, Vicentet. The e becomes unstressed and, in popular speech, is often said [a]. Miquelet and Micalet show the same change."
+      },
+      "how": {
+        "va": "Carrega l’última síl·laba: vi-cen-TET.",
+        "es": "Carga la última sílaba: vi-cen-TET.",
+        "en": "Stress the last syllable: vi-cen-TET."
+      },
+      "examples": "Vicentet, Visanteta, Micalet"
+    },
+    {
+      "id": "harmonia",
+      "questions": [
+        "parlars-1",
+        "parlars-2",
+        "parlars-3"
+      ],
+      "rule": {
+        "va": "En alguns parlars, la a final copia el timbre d’una e o una o oberta tònica: terra sona [ˈtɛrɛ] i pilota, [piˈlɔtɔ]. És l’harmonia vocàlica, acceptable on és pròpia.",
+        "es": "En algunas hablas, la a final copia el timbre de una e o una o abierta tónica: terra suena [ˈtɛrɛ] y pilota, [piˈlɔtɔ]. Es la armonía vocálica, aceptable donde es propia.",
+        "en": "In some varieties, final a copies the quality of a stressed open e or o: terra is [ˈtɛrɛ] and pilota is [piˈlɔtɔ]. This is vowel harmony, accepted where it is native."
+      },
+      "how": {
+        "va": "Per a sentir-la, compara la primera vocal i l’última: si són iguals, hi ha harmonia.",
+        "es": "Para oírla, compara la primera vocal y la última: si son iguales, hay armonía.",
+        "en": "To hear it, compare the stressed vowel with the last one: if they match, there is harmony."
+      },
+      "examples": "terra, tela, serra · pilota, cosa, porta"
+    },
+    {
+      "id": "ix-local",
+      "questions": [
+        "parlars-4"
+      ],
+      "rule": {
+        "va": "En alguns parlars, la i del grup ix no se sent: caixa es diu [ˈkaʃa]. És acceptable on és natural. La forma general de l’estàndard és [ˈkajʃa].",
+        "es": "En algunas hablas, la i del grupo ix no se oye: caixa se dice [ˈkaʃa]. Es aceptable donde es natural. La forma general del estándar es [ˈkajʃa].",
+        "en": "In some varieties, the i of ix is not heard: caixa is [ˈkaʃa]. It is accepted where it is native. The general standard form is [ˈkajʃa]."
+      },
+      "how": {
+        "va": "En [ˈkajʃa], la llengua passa per una i breu abans de [ʃ]. En [ˈkaʃa], hi va directa.",
+        "es": "En [ˈkajʃa], la lengua pasa por una i breve antes de [ʃ]. En [ˈkaʃa], va directa.",
+        "en": "In [ˈkajʃa], your tongue passes through a short y before [ʃ]. In [ˈkaʃa], it goes straight there."
+      },
+      "examples": "caixa, peix, cuixa"
+    }
+  ]
 }

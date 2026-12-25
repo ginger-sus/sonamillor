@@ -298,6 +298,13 @@ function exercise() {
 }
 const nextButton = (enabled = true) => button(run.i + 1 < run.steps.length ? 'continue' : 'finish','next-step',`id="next-step" ${enabled ? '' : 'disabled'}`,'next')
   .replace('</button>', icon('forward') + '</button>');
+function theory(id) {
+  const entry = catalogue.theory?.find(item => item.questions.includes(id));
+  if (!entry) return '';
+  return `<details class="theory"><summary>${t('theory')}</summary><div lang="${language[state.help]}"><p>${help(entry.rule)}</p>
+    <p><strong>${t('theoryHow')}</strong> ${help(entry.how)}</p>
+    <p><strong>${t('theoryMore')}</strong> <span lang="ca-valencia">${escape(entry.examples)}</span></p></div></details>`;
+}
 function questionStep(step) {
   const {q,sound,answer} = step;
   const picked = run.picked;
@@ -318,7 +325,7 @@ function questionStep(step) {
       return `<button type="button" id="choice-${place}" data-action="choose" data-value="${i}" class="choice c${place} ${mark} ${context.length > 6 ? 'long' : ''}" ${answered ? 'disabled' : ''} lang="ca-valencia">
         <strong>${escape(context)}</strong>${reveal ? `<span class="ipa">${context === word ? '' : escape(word) + ' '}${escape(ipa)}</span>` : ''}</button>`;
     }).join('')}</div>
-    <div class="tip"><img src="./imatges/pista.webp" alt=""><div><h3>${t('tip')}</h3><p id="feedback" tabindex="-1" role="status">${answered ? `<strong>${t(right ? 'check' : 'notYet')}</strong> ` : ''}<span lang="${language[state.help]}">${help(tip)}</span>${answered && q.avl !== undefined ? `<small class="avl">${q.avl ? t('avl-' + q.avl) : ''}${q.avl ? ' · ' : ''}${escape(q.ref).replace('EOV ', t('oralStandard') + ', § ')}</small>` : ''}</p></div></div>
+    <div class="tip"><img src="./imatges/pista.webp" alt=""><div><h3>${t('tip')}</h3><p id="feedback" tabindex="-1" role="status">${answered ? `<strong>${t(right ? 'check' : 'notYet')}</strong> ` : ''}<span lang="${language[state.help]}">${help(tip)}</span>${answered && q.avl !== undefined ? `<small class="avl">${q.avl ? t('avl-' + q.avl) : ''}${q.avl ? ' · ' : ''}${escape(q.ref).replace('EOV ', t('oralStandard') + ', § ')}</small>` : ''}</p>${answered ? theory(q.id) : ''}</div></div>
     <div class="run-actions">${button('retry','again',`id="again" ${answered && !right ? '' : 'disabled'}`,'outline')}
     ${nextButton(answered)}</div>
     <audio id="player" hidden></audio>`;
